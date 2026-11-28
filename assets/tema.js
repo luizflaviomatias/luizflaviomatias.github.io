@@ -68,9 +68,6 @@
     document.addEventListener("click", function (e) {
       if (!topo.contains(e.target)) definirMenu(false);
     });
-    window.addEventListener("resize", function () {
-      if (window.innerWidth >= 860) definirMenu(false);
-    });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar);

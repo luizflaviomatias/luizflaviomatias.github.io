@@ -89,11 +89,8 @@ img { max-width: 100%; }
 .nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--text); }
 .nav a { white-space: nowrap; }
-@media (min-width: 860px) { .nav { display: flex; } }
-/* Com 8 itens, o menu só cabe em uma linha entre 860 e 1100px se ficar um pouco mais compacto */
-@media (min-width: 860px) and (max-width: 1099.98px) { .nav { gap: 14px; } .nav a { font-size: 13px; } }
 
-/* Menu para celular e tablet (abaixo de 860px) */
+/* Menu hambúrguer em todas as larguras: no celular ocupa a largura toda; no PC abre como painel à direita */
 .menu-toggle {
   display: inline-grid; place-items: center; width: 38px; height: 38px; padding: 0;
   border: 1px solid var(--border); background: var(--surface); color: var(--text);
@@ -108,17 +105,20 @@ img { max-width: 100%; }
 .menu-aberto .menu-toggle span { background: transparent; }
 .menu-aberto .menu-toggle span::before { transform: translateY(5px) rotate(45deg); }
 .menu-aberto .menu-toggle span::after { transform: translateY(-5px) rotate(-45deg); }
-@media (max-width: 859.98px) {
-  .menu-aberto .nav {
-    display: flex; flex-direction: column; gap: 0;
-    position: absolute; top: 60px; left: 0; right: 0;
-    background: var(--surface); border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
-    padding: 8px 16px 16px;
-  }
-  .menu-aberto .nav a { font-size: 16px; padding: 12px 4px; border-bottom: 1px solid var(--border); }
-  .menu-aberto .nav a:last-child { border-bottom: 0; }
+.menu-aberto .nav {
+  display: flex; flex-direction: column; gap: 0;
+  position: absolute; top: 60px; left: 0; right: 0;
+  background: var(--surface); border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
+  padding: 8px 16px 16px;
 }
-@media (min-width: 860px) { .menu-toggle { display: none; } }
+.menu-aberto .nav a { font-size: 16px; padding: 12px 4px; border-bottom: 1px solid var(--border); }
+.menu-aberto .nav a:last-child { border-bottom: 0; }
+@media (min-width: 720px) {
+  .menu-aberto .nav {
+    left: auto; right: max(32px, calc((100vw - var(--max)) / 2 + 32px)); width: 280px;
+    border: 1px solid var(--border); border-top: 0; border-radius: 0 0 14px 14px;
+  }
+}
 /* Telas estreitas (celulares pequenos): controles mais compactos para caber tudo no topo */
 @media (max-width: 400px) {
   .topbar .container { gap: 8px; }
