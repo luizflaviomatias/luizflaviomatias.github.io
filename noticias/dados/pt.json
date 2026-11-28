@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-11-26T21:06:12.143Z",
+  "atualizadoEm": "2026-11-28T17:23:37.094Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Huawei pode lançar antes uma das principais mudanças do iPhone 20",
-          "link": "https://tecnoblog.net/noticias/huawei-pode-lancar-antes-uma-das-principais-mudancas-do-iphone-20/",
+          "titulo": "Como a inteligência artificial está acelerando ports não oficiais de jogos",
+          "link": "https://canaltech.com.br/games/como-a-inteligencia-artificial-esta-acelerando-ports-nao-oficiais-de-jogos/",
+          "fonte": "Canaltech",
+          "data": "2026-11-28T17:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Metaphor: ReFantazio com SteelBook para Switch 2 cai 41% no PIX na Amazon",
+          "link": "https://canaltech.com.br/games/metaphor-refantazio-com-steelbook-para-switch-2-cai-41-no-pix-na-amazon/",
+          "fonte": "Canaltech",
+          "data": "2026-11-28T16:55:12.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Deepfakes sexuais com IA atingem escolas e têm meninas como principais vítimas",
+          "link": "https://olhardigital.com.br/2026/11/28/inteligencia-artificial/deepfakes-sexuais-com-ia-atingem-escolas-e-tem-meninas-como-principais-vitimas/",
+          "fonte": "Olhar Digital",
+          "data": "2026-11-28T16:36:10.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Caiu aí? Usuários relatam problemas no aplicativo da Caixa",
+          "link": "https://olhardigital.com.br/2026/11/28/internet-e-redes-sociais/caiu-ai-usuarios-relatam-problemas-no-aplicativo-da-caixa/",
+          "fonte": "Olhar Digital",
+          "data": "2026-11-28T15:03:53.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Linux Mint 27 está a caminho e estas são as novidades",
+          "link": "https://tecnoblog.net/noticias/linux-mint-27-esta-a-caminho-e-estas-sao-as-novidades/",
           "fonte": "Tecnoblog",
-          "data": "2026-11-26T21:03:19.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Take-Two derruba mais de 3 mil ports de GTA 6 para PC no GitHub",
-          "link": "https://canaltech.com.br/games/take-two-derruba-mais-de-3-mil-ports-de-gta-6-para-pc-no-github/",
-          "fonte": "Canaltech",
-          "data": "2026-11-26T20:46:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Claude agora cria programas reais para PC no plano grátis",
-          "link": "https://canaltech.com.br/inteligencia-artificial/claude-agora-cria-programas-reais-para-pc-no-plano-gratis/",
-          "fonte": "Canaltech",
-          "data": "2026-11-26T20:32:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Brasil lidera ranking de vítimas de ransomware; veja os números",
-          "link": "https://olhardigital.com.br/2026/11/26/seguranca/brasil-lidera-ranking-de-vitimas-de-ransomware-veja-os-numeros/",
-          "fonte": "Olhar Digital",
-          "data": "2026-11-26T20:12:21.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "The Witcher 4 sairá em todas as plataformas ao mesmo tempo, e Cyberpunk 2 chega a 199 devs",
-          "link": "https://olhardigital.com.br/2026/11/26/games-e-consoles/the-witcher-4-multiplataforma-cyberpunk-2-199-devs/",
-          "fonte": "Olhar Digital",
-          "data": "2026-11-26T20:00:00.000Z",
+          "data": "2026-11-27T20:01:15.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Eles ainda estão aprendendo a ler e já vão projetar a biblioteca da escola: 'O que muda é o como'",
-          "link": "https://exame.com/carreira/eles-ainda-estao-aprendendo-a-ler-e-ja-vao-projetar-a-biblioteca-da-escola-o-que-muda-e-o-como/",
+          "titulo": "Quer vender mais? Talvez o problema não esteja nos seus vendedores",
+          "link": "https://exame.com/negocios/quer-vender-mais-talvez-o-problema-nao-esteja-nos-seus-vendedores/",
           "fonte": "Exame",
-          "data": "2026-11-26T21:00:29.000Z",
+          "data": "2026-11-28T13:55:44.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Um robô humanoide pelo preço de um carro elétrico? Essa é a nova aposta da chinesa Xpeng",
-          "link": "https://neofeed.com.br/inovacao/um-robo-humanoide-pelo-preco-de-um-carro-eletrico-essa-e-a-nova-aposta-da-chinesa-xpeng/",
-          "fonte": "NeoFeed",
-          "data": "2026-11-26T20:35:29.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "O currículo ficou mais bonito com a IA. E os recrutadores passaram a confiar menos nele",
-          "link": "https://exame.com/carreira/o-curriculo-ficou-mais-bonito-com-a-ia-e-os-recrutadores-passaram-a-confiar-menos-nele/",
+          "titulo": "Refinaria do homem mais rico da África pode protagonizar IPO histórico de US$ 47 bilhões",
+          "link": "https://exame.com/negocios/refinaria-do-homem-mais-rico-da-africa-pode-protagonizar-ipo-historico-de-us-47-bilhoes/",
           "fonte": "Exame",
-          "data": "2026-11-26T20:26:41.000Z",
+          "data": "2026-11-28T12:32:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Mercado sem concorrência: o canto da sereia do founder",
-          "link": "https://startups.com.br/coluna/mercado-sem-concorrencia-o-canto-da-sereia-do-founder/",
+          "titulo": "Sebrae avança com o Programa de Educação Empreendedora pelo país",
+          "link": "https://agenciasebrae.com.br/cultura-empreendedora/sebrae-avanca-com-o-programa-de-educacao-empreendedora-pelo-pais/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-11-28T11:36:13.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Stoque traz novos executivos em meio à expansão da Zeev",
+          "link": "https://startups.com.br/danca-das-cadeiras/stoque-traz-novos-executivos-em-meio-a-expansao-da-zeev/",
           "fonte": "Startups",
-          "data": "2026-11-26T20:00:00.000Z",
+          "data": "2026-11-27T21:03:24.000Z",
           "fontes": 1
         },
         {
-          "titulo": "“Efeito Trabuco” é correção de exagero do mercado, diz CEO do BNP Paribas no Brasil",
-          "link": "https://neofeed.com.br/negocios/efeito-trabuco-e-correcao-de-exagero-do-mercado-diz-ceo-do-bnp-paribas-no-brasil/",
-          "fonte": "NeoFeed",
-          "data": "2026-11-26T18:45:30.000Z",
+          "titulo": "Pertencimento e futuro: como oito municípios brasileiros reinventaram as salas de aula com o Sebrae",
+          "link": "https://agenciasebrae.com.br/cultura-empreendedora/pertencimento-e-futuro-como-oito-municipios-brasileiros-reinventaram-as-salas-de-aula-com-o-sebrae/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-11-27T20:24:12.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Comissão Mista aprova relatório preliminar do Orçamento de 2027",
-          "link": "https://www.camara.leg.br/noticias/1323430-comissao-mista-aprova-relatorio-preliminar-do-orcamento-de-2027",
-          "fonte": "Agência Câmara",
-          "data": "2026-11-26T19:44:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Senado aprova projeto que proíbe fiança em caso de morte no trânsito causada por embriaguez ao volante",
-          "link": "https://g1.globo.com/politica/noticia/2026/11/26/senado-aprova-projeto-que-proibe-fianca-em-caso-de-morte-no-transito-causada-por-embriaguez-ao-volante.ghtml",
+          "titulo": "'Preciso trazer um top', diz Lula sobre escolha de Trabuco para Fazenda",
+          "link": "https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml",
           "fonte": "g1",
-          "data": "2026-11-26T18:12:48.000Z",
+          "data": "2026-11-28T15:58:04.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Câmara aprova marco regulatório da educação em tempo integral",
-          "link": "https://www.camara.leg.br/noticias/1322878-camara-aprova-marco-regulatorio-da-educacao-em-tempo-integral",
-          "fonte": "Agência Câmara",
-          "data": "2026-11-25T22:11:00.000Z",
+          "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
+          "fonte": "Agência Brasil",
+          "data": "2026-11-27T20:41:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "STF decide que aplicação piso nacional de professores depende de lei aprovada em estados e municípios",
-          "link": "https://g1.globo.com/politica/noticia/2026/11/26/stf-decide-que-aplicacao-piso-nacional-de-professores-depende-de-lei-aprovada-em-estados-e-municipios.ghtml",
-          "fonte": "g1",
-          "data": "2026-11-26T21:00:17.000Z",
+          "titulo": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso",
+          "fonte": "Agência Brasil",
+          "data": "2026-11-28T16:19:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Projeto afasta hipóteses que relativizam crime de estupro de vulnerável",
-          "link": "https://www12.senado.leg.br/noticias/audios/2026/11/projeto-afasta-hipoteses-que-relativizam-crime-de-estupro-de-vulneravel",
-          "fonte": "Agência Senado",
-          "data": "2026-11-26T20:39:04.000Z",
+          "titulo": "Ministro da Educação diz que Pé-de-Meia Universitário começa em março",
+          "link": "https://g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml",
+          "fonte": "g1",
+          "data": "2026-11-28T15:01:40.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Vencedores do concurso Eu e a Lei são premiados na Câmara",
+          "link": "https://www.camara.leg.br/noticias/1323889-vencedores-do-concurso-eu-e-a-lei-sao-premiados-na-camara",
+          "fonte": "Agência Câmara",
+          "data": "2026-11-27T21:43:00.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Espanha avalia risco ambiental após navio-tanque com 7 mil toneladas de diesel virar perto de Ibiza",
-          "link": "https://www.bbc.com/portuguese/articles/c60ev94d02jlo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-11-26T16:08:49.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Custo de vida e migração dominam campanha eleitoral na Espanha",
-          "link": "https://www.dw.com/pt-br/custo-de-vida-e-migração-dominam-campanha-eleitoral-na-espanha/a-80052698?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Venda de carros elétricos dispara na Alemanha",
+          "link": "https://www.dw.com/pt-br/venda-de-carros-elétricos-dispara-na-alemanha/a-80086671?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-11-26T20:17:00.000Z",
+          "data": "2026-11-28T15:25:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "EUA divulgam arquivos oficiais sobre Pé-Grande e reacendem mistério",
-          "link": "https://www.dw.com/pt-br/eua-divulgam-arquivos-oficiais-sobre-pé-grande-e-reacendem-mistério/a-80062113?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Argentina fracassa ao barrar exploração de petróleo nas Ilhas Malvinas",
+          "link": "https://www.dw.com/pt-br/argentina-fracassa-ao-barrar-exploração-de-petróleo-nas-ilhas-malvinas/a-80086282?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-11-26T17:00:00.000Z",
+          "data": "2026-11-28T15:14:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Os cabo-verdianos abraçaram a ideia do desenvolvimento, diz chefe da ONU no país",
-          "link": "https://news.un.org/feed/view/pt/story/2026/11/1855012",
-          "fonte": "ONU News",
-          "data": "2026-11-26T12:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "China: questões comerciais com EUA devem ser resolvidas com diálogo",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/china-questoes-comerciais-com-eua-devem-ser-resolvidas-com-dialogo",
+          "titulo": "Brasil quer aproximar Mercosul de mercados do Caribe e América Central",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-quer-aproximar-mercosul-de-mercados-do-caribe-e-america-central",
           "fonte": "Agência Brasil",
-          "data": "2026-11-26T11:54:00.000Z",
+          "data": "2026-11-27T20:57:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Desfigurada aos 15 anos: as vidas devastadas por uma década de conflito em Camarões",
+          "link": "https://www.bbc.com/portuguese/articles/cjlydlky7wl7o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-11-27T20:51:08.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Governo avalia que novo tarifaço dos EUA busca proteger big techs",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/governo-avalia-que-novo-tarifaco-dos-eua-busca-proteger-big-techs",
+          "fonte": "Agência Brasil",
+          "data": "2026-11-27T19:20:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-prorroga-subsidio-de-r-212-ao-diesel-por-mais-30-dias",
+          "titulo": "Dólar cai quase 4% e fecha em R$ 5,51, após anúncio de Trabuco",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco",
           "fonte": "Agência Brasil",
-          "data": "2026-11-26T19:31:00.000Z",
+          "data": "2026-11-27T22:47:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Alckmin trata possível tarifa a aviões do Brasil como “descabida”",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/alckmin-trata-possivel-tarifa-avioes-do-brasil-como-descabida",
+          "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro",
           "fonte": "Agência Brasil",
-          "data": "2026-11-26T17:46:00.000Z",
+          "data": "2026-11-27T22:29:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Ibovespa salta 6% com notícia de ida de Trabuco a Brasília para encontrar Lula",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-salta-3-e-supera-os-172-mil-pontos-com-possibilidade-de-trabuco-na-fazenda/",
+          "titulo": "Musk diz que Google quer alugar mais capacidade computacional da SpaceX",
+          "link": "https://www.infomoney.com.br/mercados/musk-diz-que-google-quer-alugar-mais-capacidade-computacional-da-spacex/",
           "fonte": "InfoMoney",
-          "data": "2026-11-26T20:56:42.000Z",
+          "data": "2026-11-28T16:40:55.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Taxas caem com expectativa de Trabuco na Fazenda e IPCA-15 abaixo do esperado",
-          "link": "https://www.infomoney.com.br/mercados/taxas-caem-com-expectativa-de-trabuco-na-fazenda-e-ipca-15-abaixo-do-esperado/",
+          "titulo": "Ceron vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal",
+          "link": "https://www.infomoney.com.br/economia/ceron-vai-comandar-transicao-com-trabuco-e-discutir-agenda-alem-do-ajuste-fiscal/",
           "fonte": "InfoMoney",
-          "data": "2026-11-26T20:25:47.000Z",
+          "data": "2026-11-28T16:39:44.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Durigan diz que discutirá novas medidas fiscais com Lula: 'Mostrar claramente o caminho para 2027'",
-          "link": "https://g1.globo.com/economia/noticia/2026/11/26/durigan-diz-que-discutira-novas-medidas-fiscais-com-lula-mostrar-claramente-o-caminho-para-2027.ghtml",
+          "titulo": "Governo prorroga subvenção ao diesel por mais 30 dias",
+          "link": "https://g1.globo.com/economia/noticia/2026/11/28/governo-prorroga-subvencao-ao-diesel-por-mais-30-dias.ghtml",
           "fonte": "g1",
-          "data": "2026-11-26T19:08:44.000Z",
+          "data": "2026-11-28T12:40:37.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "‘O que mais você sabe?’: headhunter fala sobre as ‘invisible skills’ como fator para futuros líderes",
-          "link": "https://exame.com/carreira/o-que-mais-voce-sabe-headhunter-fala-sobre-as-invisible-skills-como-fator-para-futuros-lideres/",
-          "fonte": "Exame",
-          "data": "2026-11-26T20:08:12.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "Previram 34 dias e levaram 55: por que quase todo mundo erra o prazo das próprias tarefas",
-          "link": "https://exame.com/carreira/previram-34-dias-e-levaram-55-por-que-quase-todo-mundo-erra-o-prazo-das-proprias-tarefas/",
-          "fonte": "Exame",
-          "data": "2026-11-26T19:58:42.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "Por que GTA 6 tem consequências reais para os crimes? Rockstar explica",
-          "link": "https://canaltech.com.br/games/por-que-gta-6-tem-consequencias-reais-para-os-crimes-rockstar-explica/",
+          "titulo": "Como funciona o treinamento de uma IA?",
+          "link": "https://canaltech.com.br/inteligencia-artificial/como-funciona-o-treinamento-de-uma-ia/",
           "fonte": "Canaltech",
-          "data": "2026-11-26T19:16:00.000Z",
+          "data": "2026-11-28T14:30:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "6 pontos de atenção na montagem do novo ministério de Lula",
-          "link": "https://www.nexojornal.com.br/expresso/2026/11/26/ministerio-ministros-governo-lula-4-anuncio",
+          "titulo": "Review Fiat Toro MHEV: \"ajuda\" elétrica basta para se manter líder?",
+          "link": "https://canaltech.com.br/carros/review-fiat-toro-mhev-ajuda-eletrica-basta-para-se-manter-lider/",
+          "fonte": "Canaltech",
+          "data": "2026-11-28T12:01:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "'Carne dopada': por que Macron implica tanto com o agro brasileiro?",
+          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/28/carne-dopada-por-que-macron-implica-tanto-com-o-agro-brasileiro.ghtml",
+          "fonte": "g1",
+          "data": "2026-11-28T07:00:00.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "Palavras Cruzadas do ‘Nexo’: os ministros da Fazenda do PT",
+          "link": "https://www.nexojornal.com.br/interativo/2026/11/27/palavras-cruzadas-nexo-ministros-fazenda-governos-pt",
           "fonte": "Nexo",
-          "data": "2026-11-26T17:07:18.000Z",
+          "data": "2026-11-27T23:01:40.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "Por que os matemáticos ainda não conseguem ler a prova de Riemann feita por IA?",
-          "link": "https://super.abril.com.br/ciencia/por-que-os-matematicos-ainda-nao-conseguem-ler-a-prova-de-riemann-feita-por-ia/",
-          "fonte": "Superinteressante",
-          "data": "2026-11-26T17:00:19.000Z",
+          "titulo": "O que Trabuco repete de outros ministros da Fazenda do PT",
+          "link": "https://www.nexojornal.com.br/expresso/2026/11/27/luiz-carlos-trabuco-novo-ministro-da-fazenda-pt-governo-lula",
+          "fonte": "Nexo",
+          "data": "2026-11-27T22:05:16.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "politica-nacional"
         }
       ]
     }
