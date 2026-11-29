@@ -1,16 +1,23 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-11-28T17:23:37.094Z",
+  "atualizadoEm": "2026-11-29T17:27:36.490Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-11-28T11:35:34.000Z",
-          "fontes": 2
+          "titulo": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+          "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+          "fonte": "The Guardian",
+          "data": "2026-11-29T15:47:03.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+          "link": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+          "fonte": "The Guardian",
+          "data": "2026-11-29T13:00:11.000Z",
+          "fontes": 1
         },
         {
           "titulo": "Pensions and benefits services still down after 'cyber incident'",
@@ -32,13 +39,6 @@
           "fonte": "NPR",
           "data": "2026-11-28T12:39:26.000Z",
           "fontes": 1
-        },
-        {
-          "titulo": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-          "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-          "fonte": "Ars Technica",
-          "data": "2026-11-28T12:00:20.000Z",
-          "fontes": 1
         }
       ]
     },
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Being scammed is 'such a challenge to overcome'",
-          "link": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
+          "titulo": "Why solo dining is a rising self-care trend",
+          "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-11-28T15:05:00.000Z",
+          "data": "2026-11-29T14:37:52.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Christmas market 'absolutely vital' for businesses",
-          "link": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-11-28T12:09:09.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Can luxury save Macy's?",
-          "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
+          "titulo": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
           "fonte": "NPR",
-          "data": "2026-11-27T10:01:00.000Z",
+          "data": "2026-11-29T13:31:15.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Poundland closure 'big loss' for former mining town",
-          "link": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
+          "titulo": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+          "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-11-28T12:07:08.000Z",
+          "data": "2026-11-29T08:54:20.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Butcher blames costs for closure after 127 years",
-          "link": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+          "fonte": "NPR",
+          "data": "2026-11-29T02:03:19.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Independent shops pin hopes on Christmas events",
+          "link": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-11-28T07:18:47.000Z",
+          "data": "2026-11-29T07:36:49.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Live updates: Postponed Macy's parade ends; Democrats prepare for Congress takeover",
-          "link": "https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/",
+          "titulo": "Supreme Court gears up for massive fight over assault weapons bans",
+          "link": "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/",
           "fonte": "The Hill",
-          "data": "2026-11-28T17:07:53.000Z",
-          "fontes": 1
+          "data": "2026-11-29T17:00:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Libraries are the last bastion of affordability",
-          "link": "https://thehill.com/opinion/congress-blog/economy-budget/6245553-public-library-funding-threatened/",
+          "titulo": "Bream doubles down on saying 'AI' over 'SI' after Trump callout",
+          "link": "https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si/",
           "fonte": "The Hill",
-          "data": "2026-11-28T17:00:00.000Z",
+          "data": "2026-11-29T17:17:23.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
+          "titulo": "Utah Democrats’ race to replace Mike Lee is on",
+          "link": "https://www.politico.com/news/2026/11/29/utah-democrats-challenge-mike-lee-2028-01183565",
+          "fonte": "Politico",
+          "data": "2026-11-29T14:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
           "fonte": "NPR",
-          "data": "2026-11-28T12:39:24.000Z",
+          "data": "2026-11-29T13:06:18.000Z",
           "fontes": 1
         },
         {
-          "titulo": "New wave of Democratic attorneys general may reshape the justice system",
-          "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
+          "titulo": "5 ways states could expand voting access after Democrats' election gains",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
           "fonte": "NPR",
-          "data": "2026-11-28T10:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership",
-          "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-trumps-new-tariffs-nvidias-future-and-democratic-leadership",
-          "fonte": "PBS NewsHour",
-          "data": "2026-11-27T23:40:22.000Z",
+          "data": "2026-11-29T10:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -126,17 +126,31 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "How Burnham’s 10-year plan can turn more happiness into higher growth",
-          "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+          "titulo": "Labour must go further in tackling child poverty, UK voters say",
+          "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
           "fonte": "The Guardian",
-          "data": "2026-11-28T16:00:43.000Z",
+          "data": "2026-11-29T15:16:13.000Z",
           "fontes": 1
         },
         {
-          "titulo": "‘The key is pricing realistically’: how to sell your home in a falling market",
-          "link": "https://www.theguardian.com/money/2026/nov/28/how-to-sell-your-home-in-a-falling-market-house-prices",
+          "titulo": "What's behind the recent stock market swings, and what's coming next?",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054115/whats-behind-the-recent-stock-market-swings-and-whats-coming-next",
+          "fonte": "NPR",
+          "data": "2026-11-29T13:31:17.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Why the US government is increasingly acquiring stakes in private companies",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies",
+          "fonte": "NPR",
+          "data": "2026-11-29T13:31:09.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+          "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
           "fonte": "The Guardian",
-          "data": "2026-11-28T07:00:32.000Z",
+          "data": "2026-11-29T11:26:44.000Z",
           "fontes": 1
         },
         {
@@ -145,20 +159,6 @@
           "fonte": "CNBC",
           "data": "2026-11-28T06:00:01.000Z",
           "fontes": 1
-        },
-        {
-          "titulo": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
-          "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-          "fonte": "CNBC",
-          "data": "2026-11-27T21:45:41.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
-          "link": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
-          "fonte": "CNBC",
-          "data": "2026-11-27T08:47:36.000Z",
-          "fontes": 1
         }
       ]
     },
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Black girls and women showed for the election. When will America show up for us?",
-          "link": "https://thehill.com/opinion/campaign/6242970-black-girls-voting-needs/",
-          "fonte": "The Hill",
-          "data": "2026-11-28T14:00:00.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-          "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-11-28T01:30:50.000Z",
+          "titulo": "Who will reap the riches of the AI Gilded Age?",
+          "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+          "fonte": "The Guardian",
+          "data": "2026-11-29T11:00:07.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "With Abbott out, what does the future look like for data centers in Texas?",
-          "link": "https://www.npr.org/2026/11/27/nx-s1-6048749/with-abbott-out-what-does-the-future-look-like-for-data-centers-in-texas",
-          "fonte": "NPR",
-          "data": "2026-11-27T22:20:33.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Will new energy fixes cost more in January?",
-          "link": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
+          "titulo": "How to cut the cost of Christmas, from dinners to days out",
+          "link": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-11-27T16:05:32.000Z",
+          "data": "2026-11-29T07:08:06.000Z",
           "fontes": 1,
           "tema": "negocios"
         },
         {
-          "titulo": "It’s the biggest ever month for video games – so why am I playing a title from 2006? | Dominik Diamond",
-          "link": "https://www.theguardian.com/games/2026/nov/27/legend-zelda-ocarina-of-time-grand-theft-auto-vi-six-dominik-diamond",
+          "titulo": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
+          "link": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
           "fonte": "The Guardian",
-          "data": "2026-11-27T14:00:13.000Z",
+          "data": "2026-11-29T06:00:03.000Z",
           "fontes": 1,
           "tema": "tecnologia"
+        },
+        {
+          "titulo": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+          "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+          "fonte": "The Guardian",
+          "data": "2026-11-28T16:00:43.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "‘The key is pricing realistically’: how to sell your home in a falling market",
+          "link": "https://www.theguardian.com/money/2026/nov/28/how-to-sell-your-home-in-a-falling-market-house-prices",
+          "fonte": "The Guardian",
+          "data": "2026-11-28T07:00:32.000Z",
+          "fontes": 1,
+          "tema": "economia"
         }
       ]
     }
