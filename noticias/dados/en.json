@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-11-29T17:27:36.490Z",
+  "atualizadoEm": "2026-11-30T21:59:21.860Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-          "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-          "fonte": "The Guardian",
-          "data": "2026-11-29T15:47:03.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
-          "link": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
-          "fonte": "The Guardian",
-          "data": "2026-11-29T13:00:11.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Pensions and benefits services still down after 'cyber incident'",
-          "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-11-28T16:01:09.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
+          "titulo": "Anthropic has found a theoretical way to crack advanced encryption",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
           "fonte": "NPR",
-          "data": "2026-11-28T12:39:37.000Z",
+          "data": "2026-11-30T20:10:35.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+          "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+          "fonte": "Ars Technica",
+          "data": "2026-11-30T18:28:09.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Apple launches its first (RED) products in three years",
+          "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+          "fonte": "Ars Technica",
+          "data": "2026-11-30T21:27:12.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out",
-          "fonte": "NPR",
-          "data": "2026-11-28T12:39:26.000Z",
+          "titulo": "UK's Burnham confirms AI enabled hack on government - video",
+          "link": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
+          "fonte": "The Guardian",
+          "data": "2026-11-30T20:42:21.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+          "link": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+          "fonte": "The Guardian",
+          "data": "2026-11-30T19:48:14.000Z",
           "fontes": 1
         }
       ]
@@ -46,10 +46,17 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Why solo dining is a rising self-care trend",
-          "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+          "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-11-29T14:37:52.000Z",
+          "data": "2026-11-30T18:40:42.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "East Midlands Railway to enter public ownership in May",
+          "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-11-30T18:28:22.000Z",
           "fontes": 1
         },
         {
@@ -60,24 +67,17 @@
           "fontes": 1
         },
         {
-          "titulo": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-          "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Some Scots in higher council tax bands to get £100 energy payment",
+          "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-11-29T08:54:20.000Z",
+          "data": "2026-11-30T16:04:08.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-          "fonte": "NPR",
-          "data": "2026-11-29T02:03:19.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Independent shops pin hopes on Christmas events",
-          "link": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-11-29T07:36:49.000Z",
+          "data": "2026-11-30T15:11:54.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Supreme Court gears up for massive fight over assault weapons bans",
-          "link": "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/",
+          "titulo": "Supreme Court appears split over whether fired employees can sue Georgia university system under Title IX",
+          "link": "https://thehill.com/regulation/court-battles/6249491-supreme-court-title-ix-georgia-university-employees/",
           "fonte": "The Hill",
-          "data": "2026-11-29T17:00:00.000Z",
+          "data": "2026-11-30T20:51:26.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Bream doubles down on saying 'AI' over 'SI' after Trump callout",
-          "link": "https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si/",
+          "titulo": "Knicks bash 'biased left-wing' New York Times over report of skipping White House trip",
+          "link": "https://thehill.com/policy/sports-gaming/6249518-knicks-blast-ny-times-trump-white-house-story/",
           "fonte": "The Hill",
-          "data": "2026-11-29T17:17:23.000Z",
+          "data": "2026-11-30T21:11:24.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Utah Democrats’ race to replace Mike Lee is on",
-          "link": "https://www.politico.com/news/2026/11/29/utah-democrats-challenge-mike-lee-2028-01183565",
-          "fonte": "Politico",
-          "data": "2026-11-29T14:00:00.000Z",
+          "titulo": "Trump administration issues new warning to U.S. companies about risks in China",
+          "link": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
+          "fonte": "PBS NewsHour",
+          "data": "2026-11-30T21:07:46.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
+          "titulo": "RFK Jr. raised vaccine concerns in Samoa, but that wasn't why he visited, former leader says",
+          "link": "https://www.pbs.org/newshour/politics/rfk-jr-raised-vaccine-concerns-in-samoa-but-that-wasnt-why-he-visited-former-leader-says",
+          "fonte": "PBS NewsHour",
+          "data": "2026-11-30T20:58:45.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "These identical twins are making history, with one replacing the other in Congress",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
           "fonte": "NPR",
-          "data": "2026-11-29T13:06:18.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "5 ways states could expand voting access after Democrats' election gains",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-          "fonte": "NPR",
-          "data": "2026-11-29T10:00:00.000Z",
+          "data": "2026-11-30T20:45:23.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
+          "titulo": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
+          "link": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+          "fonte": "The Guardian",
+          "data": "2026-11-30T16:13:36.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "India’s economy expands 7.9%, making room for a central bank rate hike",
+          "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+          "fonte": "CNBC",
+          "data": "2026-11-30T11:06:32.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Holiday season spending expected to break records",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records",
+          "fonte": "NPR",
+          "data": "2026-11-30T09:38:09.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+          "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+          "fonte": "CNBC",
+          "data": "2026-11-30T06:43:14.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Labour must go further in tackling child poverty, UK voters say",
           "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
           "fonte": "The Guardian",
           "data": "2026-11-29T15:16:13.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "What's behind the recent stock market swings, and what's coming next?",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6054115/whats-behind-the-recent-stock-market-swings-and-whats-coming-next",
-          "fonte": "NPR",
-          "data": "2026-11-29T13:31:17.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Why the US government is increasingly acquiring stakes in private companies",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies",
-          "fonte": "NPR",
-          "data": "2026-11-29T13:31:09.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
-          "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
-          "fonte": "The Guardian",
-          "data": "2026-11-29T11:26:44.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-          "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-          "fonte": "CNBC",
-          "data": "2026-11-28T06:00:01.000Z",
           "fontes": 1
         }
       ]
@@ -166,42 +166,42 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Who will reap the riches of the AI Gilded Age?",
-          "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-          "fonte": "The Guardian",
-          "data": "2026-11-29T11:00:07.000Z",
+          "titulo": "Why Danny Trejo says he's stuck in controversial immigration film",
+          "link": "https://thehill.com/blogs/in-the-know/6247474-danny-trejo-controversy-pawn-shop-movie-ice-critics/",
+          "fonte": "The Hill",
+          "data": "2026-11-30T19:14:22.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "What does a Senate majority leader actually do anyway?",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
+          "fonte": "NPR",
+          "data": "2026-11-30T17:00:38.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Bipartisan candidates campaigned on childcare funding. Now that they've won, can they deliver?",
+          "link": "https://www.pbs.org/newshour/nation/bipartisan-candidates-campaigned-on-childcare-funding-now-that-theyve-won-can-they-deliver",
+          "fonte": "PBS NewsHour",
+          "data": "2026-11-30T16:41:32.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "A Mysterious Extra Planet Orbiting Beyond Neptune Might Be Shaping the Outer Solar System, Computer Models Suggest",
+          "link": "https://www.smithsonianmag.com/smart-news/a-mysterious-extra-planet-orbiting-beyond-neptune-might-be-shaping-the-outer-solar-system-computer-models-suggest-180989945/",
+          "fonte": "Smithsonian",
+          "data": "2026-11-30T15:00:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "How to cut the cost of Christmas, from dinners to days out",
-          "link": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-11-29T07:08:06.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
-          "link": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
-          "fonte": "The Guardian",
-          "data": "2026-11-29T06:00:03.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "How Burnham’s 10-year plan can turn more happiness into higher growth",
-          "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
-          "fonte": "The Guardian",
-          "data": "2026-11-28T16:00:43.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "‘The key is pricing realistically’: how to sell your home in a falling market",
-          "link": "https://www.theguardian.com/money/2026/nov/28/how-to-sell-your-home-in-a-falling-market-house-prices",
-          "fonte": "The Guardian",
-          "data": "2026-11-28T07:00:32.000Z",
+          "titulo": "US churches are closing at record rates. Some congregations are choosing a ‘good death’",
+          "link": "https://theconversation.com/us-churches-are-closing-at-record-rates-some-congregations-are-choosing-a-good-death-293649",
+          "fonte": "The Conversation",
+          "data": "2026-11-30T13:37:47.000Z",
           "fontes": 1,
           "tema": "economia"
         }

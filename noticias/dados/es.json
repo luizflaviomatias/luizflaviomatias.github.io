@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-11-29T17:27:36.490Z",
+  "atualizadoEm": "2026-11-30T21:59:21.860Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "China convierte la IA en material escolar: ya reparte tokens gratis en la universidad",
-          "link": "https://www.xataka.com/robotica-e-ia/china-convierte-ia-material-escolar-reparte-tokens-gratis-universidad",
+          "titulo": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA",
+          "link": "https://www.xataka.com/aplicaciones/microsoft-google-llevan-anos-dominando-ofimatica-amazon-acaba-presentar-sus-propias-alternativas-gran-apuesta-ia",
           "fonte": "Xataka",
-          "data": "2026-11-29T17:00:25.000Z",
+          "data": "2026-11-30T21:00:25.000Z",
           "fontes": 1
         },
         {
-          "titulo": "3 razones por las que deberías ver ‘Mosquito Bowl’ en Netflix",
-          "link": "https://hipertextual.com/cine-television/3-razones-por-las-que-deberias-ver-mosquito-bowl-en-netflix/",
-          "fonte": "Hipertextual",
-          "data": "2026-11-29T17:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Hisense quiere llevar sus televisores RGB MiniLED más allá del RGB: \"En el futuro podríamos trabajar con cinco o seis colores\"",
-          "link": "https://www.xataka.com/televisores/hisense-quiere-llevar-sus-televisores-rgb-miniled-alla-rgb-futuro-podriamos-trabajar-cinco-seis-colores",
+          "titulo": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
+          "link": "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
           "fonte": "Xataka",
-          "data": "2026-11-29T16:30:26.000Z",
+          "data": "2026-11-30T20:30:23.000Z",
           "fontes": 1
         },
         {
-          "titulo": "¿Qué viene ahora para ‘Los Juegos del Hambre’? 3 formas en las que la franquicia puede ampliarse aún más",
-          "link": "https://hipertextual.com/cine-television/que-viene-ahora-para-los-juegos-del-hambre-3-formas-en-las-que-la-franquicia-puede-ampliarse-aun-mas/",
+          "titulo": "El Motorola Razr Flex se deja ver en fotos reales: así es el próximo rival del iPhone Duo y el Galaxy Z Fold 8",
+          "link": "https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/",
           "fonte": "Hipertextual",
-          "data": "2026-11-29T16:00:00.000Z",
+          "data": "2026-11-30T20:24:25.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Christian Sarcuni, el inventor de PizzaBo: \"Millonario gracias a la aplicación para ordenar pizzas, me he arrepentido de haberla vendido. La idea nació de los volantes en el correo y del préstamo de un tío\"",
-          "link": "https://www.genbeta.com/internacional/christian-sarcuni-inventor-pizzabo-millonario-gracias-a-aplicacion-para-ordenar-pizzas-me-he-arrepentido-haberla-vendido-idea-nacio-volantes-correo-prestamo-tio",
-          "fonte": "Genbeta",
-          "data": "2026-11-29T09:00:31.000Z",
+          "titulo": "Mira el trepidante primer tráiler de ‘Star Wars: Starfighter’, con Ryan Gosling",
+          "link": "https://hipertextual.com/cine-television/primer-trailer-star-wars-starfighter/",
+          "fonte": "Hipertextual",
+          "data": "2026-11-30T17:19:49.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
+          "link": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
+          "fonte": "El País",
+          "data": "2026-11-30T15:38:32.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Los museos-marca tocan techo tras décadas de expansión internacional",
-          "link": "https://elpais.com/cultura/2026-11-29/los-museos-marca-tocan-techo-tras-decadas-de-expansion-internacional.html",
-          "fonte": "Cinco Días",
-          "data": "2026-11-29T04:30:01.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "De trabajar en banca a vivir del campo: los alimentos artesanos impulsan oportunidades de negocios",
-          "link": "https://cincodias.elpais.com/fortunas/2026-11-29/de-trabajar-en-banca-a-vivir-del-campo-los-alimentos-artesanos-impulsan-oportunidades-de-negocios.html",
-          "fonte": "Cinco Días",
-          "data": "2026-11-29T04:30:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "KKR acuerda con OTPP la compra de Logoplaste por 1.200 millones",
-          "link": "https://www.expansion.com/empresas/2026/11/28/kkr-acuerda-otpp-compra-logoplaste-1-200-millones.html",
+          "titulo": "Govern y Fira se dan dos meses de plazo para definir el futuro de Montmeló",
+          "link": "https://www.expansion.com/catalunya/2026/11/30/govern-fira-dan-dos-meses-plazo-definir-futuro-montmelo.html",
           "fonte": "Expansión",
-          "data": "2026-11-28T00:11:36.000Z",
+          "data": "2026-11-30T20:41:38.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Tesla y BYD apuntan a más de 40.000 coches eléctricos en España este año",
-          "link": "https://www.expansion.com/empresas/motor/2026/11/28/tesla-byd-apuntan-40-000-coches-electricos-espana-ano.html",
-          "fonte": "Expansión",
-          "data": "2026-11-28T00:10:03.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Economía prepara una herramienta para que empresas y autónomos se relacionen con la Administración a través de la IA",
-          "link": "https://elpais.com/economia/2026-11-28/economia-prepara-una-herramienta-para-que-empresas-y-autonomos-se-relacionen-con-la-administracion-a-traves-de-la-ia.html",
+          "titulo": "Los nombres del talento joven que marcan el futuro de España dentro y fuera de sus fronteras",
+          "link": "https://cincodias.elpais.com/fortunas/2026-11-30/los-nombres-del-talento-joven-que-marcan-el-futuro-de-espana-dentro-y-fuera-de-sus-fronteras.html",
           "fonte": "Cinco Días",
-          "data": "2026-11-28T04:30:01.000Z",
+          "data": "2026-11-30T19:26:52.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Anthropic retrasa su nuevo modelo de IA por seguridad",
+          "link": "https://www.expansion.com/tecnologia/2026/11/30/anthropic-retrasa-nuevo-modelo-ia-seguridad.html",
+          "fonte": "Expansión",
+          "data": "2026-11-30T18:11:35.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "SpaceX y Tesla aceleran hacia su fusión y negocian un intercambio de acciones",
+          "link": "https://elpais.com/economia/2026-11-30/spacex-y-tesla-aceleran-hacia-su-fusion-y-negocian-un-intercambio-de-acciones.html",
+          "fonte": "Cinco Días",
+          "data": "2026-11-30T16:54:08.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Las acciones de las tabacaleras desafían el culto del mercado al crecimiento sin rentabilidad",
+          "link": "https://www.expansion.com/economia/financial-times/2026/11/30/acciones-tabacaleras-desafian-culto-mercado-crecimiento-rentabilidad.html",
+          "fonte": "Expansión",
+          "data": "2026-11-30T18:07:54.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68%, récord histórico",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+          "titulo": "Sánchez dimite como líder del PSOE y no recogerá su acta de diputado",
+          "link": "https://www.abc.es/espana/sanchez-dimite-lider-psoe-20261130113604-nt.html",
+          "fonte": "ABC",
+          "data": "2026-11-30T21:18:43.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "Juanma Moreno, sobre la dimisión de Sánchez: «Es una decisión que yo respeto»",
+          "link": "https://www.abc.es/espana/andalucia/malaga/juanma-moreno-sobre-dimision-sanchez-decision-respeto-20261130194407-nts.html",
+          "fonte": "ABC",
+          "data": "2026-11-30T19:46:33.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "La izquierda se reordena: Frente Amplio pierde un millón de votos y los partidos soberanistas crecen en la misma medida",
+          "link": "https://www.eldiario.es/politica/izquierda-reordena-frente-amplio-pierde-millon-votos-partidos-soberanistas-crecen-medida_1_13705338.html",
+          "fonte": "elDiario.es",
+          "data": "2026-11-30T21:20:21.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "De la crisis con Podemos e IU al 29-N: el camino de Adelante Andalucía al Congreso",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-11-30/de-la-crisis-con-podemos-e-iu-al-29-n-el-camino-de-adelante-andalucia-al-congreso.html",
           "fonte": "El País",
-          "data": "2026-11-29T17:21:12.000Z",
-          "fontes": 3
+          "data": "2026-11-30T19:30:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Horario Elecciones Generales España: a qué hora abren los colegios electorales y hasta cuándo se puede votar",
-          "link": "https://www.abc.es/espana/horario-elecciones-generales-espana-hora-abren-colegios-20261129035251-nt.html",
-          "fonte": "ABC",
-          "data": "2026-11-29T17:03:51.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "MAPA | Consulta los datos de participación en las elecciones de 2026 a las 18.00, municipio a municipio",
-          "link": "https://www.eldiario.es/politica/mapa-consulta-datos-participacion-elecciones-2026-18-00-municipio-municipio_1_13700587.html",
-          "fonte": "elDiario.es",
-          "data": "2026-11-29T17:16:44.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Qué estudios tiene Feijóo y en qué trabajó antes de ser político: «No sé inglés, pero sé gobernar»",
-          "link": "https://www.abc.es/espana/estudios-feijoo-trabajo-politico-ingles-gobernar-20261129162132-nt.html",
-          "fonte": "ABC",
-          "data": "2026-11-29T17:10:56.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Tania Sánchez, denunciada ante la JEC por llevar una sudadera en apoyo al profesorado en un colegio electoral",
-          "link": "https://www.eldiario.es/politica/tania-sanchez-denunciada-jec-vestir-sudadera-apoyo-profesorado-huelga_1_13702993.html",
-          "fonte": "elDiario.es",
-          "data": "2026-11-29T15:22:48.000Z",
-          "fontes": 1
+          "titulo": "Una acusación del ‘caso Begoña Gómez’ pide que le retiren el pasaporte tras la dimisión de Sánchez",
+          "link": "https://elpais.com/espana/2026-11-30/una-acusacion-del-caso-begona-gomez-pide-que-le-retiren-el-pasaporte-tras-la-dimision-de-sanchez.html",
+          "fonte": "El País",
+          "data": "2026-11-30T14:00:39.000Z",
+          "fontes": 2
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Alex Karp, un activista de izquierdas que acabó sirviendo al ICE a través de Palantir",
-          "link": "https://cincodias.elpais.com/opinion/2026-11-29/alex-karp-un-activista-de-izquierdas-que-acabo-sirviendo-al-ice-a-traves-de-palantir.html",
-          "fonte": "El País",
-          "data": "2026-11-29T04:40:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "De qué sirve tener a españoles en el corazón del poder económico europeo",
-          "link": "https://elpais.com/economia/2026-11-29/de-que-sirve-tener-a-espanoles-en-el-corazon-del-poder-economico-europeo.html",
-          "fonte": "El País",
-          "data": "2026-11-29T04:30:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "La fiabilidad alemana se resquebraja por el goteo de escándalos de sus ‘campeones empresariales’",
-          "link": "https://www.eldiario.es/economia/fiabilidad-alemana-resquebraja-goteo-escandalos-campeones-empresariales_129_13698312.html",
+          "titulo": "Cómo afectaría la derogación del decreto de vivienda por PP y Vox: sin prórrogas de alquiler ni escudo antidesahucios",
+          "link": "https://www.eldiario.es/economia/afectaria-derogacion-decreto-vivienda-pp-vox-prorrogas-alquiler-escudo-antidesahucios_1_13706250.html",
           "fonte": "elDiario.es",
-          "data": "2026-11-28T20:31:33.000Z",
+          "data": "2026-11-30T17:50:23.000Z",
           "fontes": 1
         },
         {
-          "titulo": "¿Un Decathlon dentro de un Ikea? La multinacional sueca abre espacios de otras marcas para recuperar clientes",
-          "link": "https://www.eldiario.es/economia/decathlon-ikea-multinacional-sueca-abre-espacios-marcas-recuperar-clientes_1_13693242.html",
-          "fonte": "elDiario.es",
-          "data": "2026-11-28T20:31:33.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Amy Montagne, presidenta de Nike: “Nuestro futuro pasa por volver a poner al deportista en el centro”",
-          "link": "https://elpais.com/economia/negocios/2026-11-29/amy-montagne-presidenta-de-nike-nuestro-futuro-pasa-por-volver-a-poner-al-deportista-en-el-centro.html",
+          "titulo": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
+          "link": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
           "fonte": "El País",
-          "data": "2026-11-29T04:30:00.000Z",
+          "data": "2026-11-30T17:09:16.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "España dispara el gasto público hasta los 766.000 millones en 2025, con la vivienda y la defensa al frente de las subidas",
+          "link": "https://elpais.com/economia/2026-11-30/espana-dispara-el-gasto-publico-hasta-los-766000-millones-en-2025-con-la-vivienda-y-la-defensa-al-frente-de-las-subidas.html",
+          "fonte": "El País",
+          "data": "2026-11-30T17:07:10.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El Ibex cierra plano tras la victoria de Feijóo y los inversores ya anticipan \"políticas favorables a los mercados\"",
+          "link": "https://www.eldiario.es/economia/ibex-cierra-plano-victoria-feijoo-inversores-anticipan-politicas-favorables-mercados_1_13706023.html",
+          "fonte": "elDiario.es",
+          "data": "2026-11-30T16:47:14.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Bruselas da luz verde al último desembolso a España de los fondos europeos",
+          "link": "https://www.eldiario.es/economia/bruselas-da-luz-verde-ultimo-pago-fondos-europeos-espana-recibira-25-800-millones_1_13706305.html",
+          "fonte": "elDiario.es",
+          "data": "2026-11-30T16:45:07.000Z",
           "fontes": 1
         }
       ]
@@ -166,42 +166,42 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Así es AtlasOS, la versión de Windows que elimina lo que nadie usa y acelera tu PC",
-          "link": "https://hipertextual.com/software/atlasos-que-es-como-funciona-como-instalar-windows-11/",
-          "fonte": "Hipertextual",
-          "data": "2026-11-29T08:00:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Cómo fue el escrutinio de 2023: el PSOE empezó ganando y luego creció el PP",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-fue-el-escrutinio-de-2023-el-psoe-empezo-ganando-y-luego-crecio-el-pp.html",
-          "fonte": "El País",
-          "data": "2026-11-29T04:30:01.000Z",
+          "titulo": "¿Era el sanchismo, o era el PSOE?",
+          "link": "https://www.elmundo.es/espana/2026/11/30/6b0dca5ce4d4d802568b45ad.html",
+          "fonte": "El Mundo",
+          "data": "2026-11-30T21:53:24.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "Cómo ha votado España en todas las elecciones generales desde 1977, en mapas y gráficos",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-ha-votado-espana-en-todas-las-elecciones-generales-desde-1977-en-mapas-y-graficos.html",
-          "fonte": "El País",
-          "data": "2026-11-29T04:30:00.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "¿Cómo ha votado tu municipio desde el inicio de la democracia? La evolución del voto a cada partido desde 1977",
-          "link": "https://www.eldiario.es/politica/votado-municipio-inicio-democracia-evolucion-voto-partido-1977_1_13693210.html",
+          "titulo": "Por qué el PSOE gana en Melilla y crece en Ceuta: los musulmanes se movilizan contra Vox y el auge de la islamofobia",
+          "link": "https://www.eldiario.es/politica/psoe-gana-melilla-crece-ceuta-musulmanes-movilizan-vox-auge-islamofobia_1_13706720.html",
           "fonte": "elDiario.es",
-          "data": "2026-11-28T20:31:31.000Z",
+          "data": "2026-11-30T21:12:05.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "¿Quién controla los desvíos del Poder Judicial en España?",
-          "link": "https://www.eldiario.es/politica/controla-desvios-judicial-espana_129_13688519.html",
-          "fonte": "elDiario.es",
-          "data": "2026-11-28T20:31:31.000Z",
+          "titulo": "Qué es la comisión gestora del PSOE que dirigirá el partido, quién la forma y hasta cuándo dura",
+          "link": "https://www.abc.es/espana/comision-gestora-psoe-dirigira-partido-forma-dura-20261130184118-nt.html",
+          "fonte": "ABC",
+          "data": "2026-11-30T21:03:25.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Las claves de la victoria de la derecha en España (y qué puede cambiar si Vox entra en el gobierno)",
+          "link": "https://www.bbc.com/mundo/watch/c6y80vg1l540o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC Mundo",
+          "data": "2026-11-30T20:28:39.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "El Córdoba CF coge velocidad de crucero: claves de sus siete partidos invicto",
+          "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-coge-velocidad-crucero-claves-siete-partidos-20261130210402-nts.html",
+          "fonte": "ABC",
+          "data": "2026-11-30T20:04:03.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         }

@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-11-29T17:27:36.490Z",
+  "atualizadoEm": "2026-11-30T21:59:21.860Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Como o VRR e o LFC do Xbox melhoram a fluidez em jogos travados a 30 FPS",
-          "link": "https://canaltech.com.br/games/xbox-como-vrr-e-lfc-melhoram-jogos-travados-30-fps/",
+          "titulo": "IA da Siri vai começar a dar notícias em tempo real após acordo da Apple com jornais",
+          "link": "https://canaltech.com.br/inteligencia-artificial/ia-da-siri-vai-comecar-a-dar-noticias-em-tempo-real-apos-acordo-da-apple-com-jornais/",
           "fonte": "Canaltech",
-          "data": "2026-11-29T17:00:00.000Z",
-          "fontes": 1
+          "data": "2026-11-30T20:07:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Erro no reconhecimento facial leva clientes a serem expulsos de lojas no Reino Unido",
-          "link": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/erro-no-reconhecimento-facial-leva-clientes-a-serem-expulsos-de-lojas-no-reino-unido/",
-          "fonte": "Olhar Digital",
-          "data": "2026-11-29T16:56:32.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Motorola Signature 27 bate iPhone e Galaxy no AnTuTu, mas tem um porém",
-          "link": "https://canaltech.com.br/smartphone/motorola-signature-27-bate-iphone-e-galaxy-no-antutu-mas-tem-um-porem/",
-          "fonte": "Canaltech",
-          "data": "2026-11-29T16:30:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Europa decide em dezembro se terá programa espacial tripulado próprio",
-          "link": "https://olhardigital.com.br/2026/11/29/ciencia-e-espaco/europa-decide-em-dezembro-se-tera-programa-espacial-tripulado-proprio/",
-          "fonte": "Olhar Digital",
-          "data": "2026-11-29T15:42:18.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Nova regra da Play Store pode revelar endereços e preocupa desenvolvedores",
-          "link": "https://tecnoblog.net/noticias/nova-regra-da-play-store-pode-revelar-enderecos-e-preocupa-desenvolvedores/",
+          "titulo": "Samsung pode lançar seu primeiro robô humanoide em janeiro",
+          "link": "https://tecnoblog.net/noticias/samsung-pode-lancar-seu-primeiro-robo-humanoide-em-janeiro/",
           "fonte": "Tecnoblog",
-          "data": "2026-11-28T18:58:33.000Z",
+          "data": "2026-11-30T17:49:13.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Anthropic adia treinamento de próximo modelo de IA por segurança",
+          "link": "https://tecnoblog.net/noticias/anthropic-adia-treinamento-de-proximo-modelo-de-ia-por-seguranca/",
+          "fonte": "Tecnoblog",
+          "data": "2026-11-30T21:38:51.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "OpenAI segue Anthropic e propõe limites para avanço da IA",
+          "link": "https://olhardigital.com.br/2026/11/30/inteligencia-artificial/openai-segue-anthropic-e-propoe-limites-para-avanco-da-ia/",
+          "fonte": "Olhar Digital",
+          "data": "2026-11-30T21:36:04.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Série B soma 63 milhões de visualizações no YouTube em 2026",
+          "link": "https://canaltech.com.br/internet-e-redes-sociais/serie-b-soma-63-milhoes-de-visualizacoes-no-youtube-em-2026/",
+          "fonte": "Canaltech",
+          "data": "2026-11-30T21:04:12.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Grupo familiar do Piauí, com 67 anos, investe R$ 100 milhões em farmácia gigante e supermercado",
-          "link": "https://exame.com/negocios/grupo-familiar-do-piaui-com-67-anos-investe-r-100-milhoes-em-farmacia-gigante-e-supermercado/",
-          "fonte": "Exame",
-          "data": "2026-11-29T13:45:57.000Z",
+          "titulo": "Com plano de R$ 50 bilhões para a rede elétrica, Neoenergia “direciona energia” para as startups",
+          "link": "https://neofeed.com.br/negocios/com-plano-de-r-50-bilhoes-para-a-rede-eletrica-neoenergia-direciona-energia-para-as-startups/",
+          "fonte": "NeoFeed",
+          "data": "2026-11-30T20:45:51.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Aos 77 anos, clássico da Paulista se renova nas mãos de quem fez do resgate de bares um negócio",
-          "link": "https://exame.com/negocios/aos-77-anos-classico-da-paulista-se-renova-nas-maos-de-quem-fez-do-resgate-de-bares-um-negocio/",
-          "fonte": "Exame",
-          "data": "2026-11-29T11:19:54.000Z",
+          "titulo": "Neoenergia aporta R$ 55M em fundo de investimento em transição energética",
+          "link": "https://startups.com.br/negocios/investimento/neoenergia-aporta-r-55m-em-fundo-de-investimento-em-transicao-energetica/",
+          "fonte": "Startups",
+          "data": "2026-11-30T20:20:51.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Sebrae avança com o Programa de Educação Empreendedora pelo país",
-          "link": "https://agenciasebrae.com.br/cultura-empreendedora/sebrae-avanca-com-o-programa-de-educacao-empreendedora-pelo-pais/",
+          "titulo": "Se a IA escreve o código, o que diferencia um bom desenvolvedor?",
+          "link": "https://startups.com.br/coluna/se-a-ia-escreve-o-codigo-o-que-diferencia-um-bom-desenvolvedor/",
+          "fonte": "Startups",
+          "data": "2026-11-30T20:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Os quatro perfis de Finanças que estarão em alta em 2027",
+          "link": "https://exame.com/carreira/os-quatro-perfis-de-financas-que-estarao-em-alta-em-2027/",
+          "fonte": "Exame",
+          "data": "2026-11-30T18:49:22.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Cinco projetos de alunos da Escola do Sebrae chegam à final do Capital Empreendedor 2026",
+          "link": "https://agenciasebrae.com.br/cultura-empreendedora/cinco-projetos-de-alunos-da-escola-do-sebrae-chegam-a-final-do-capital-empreendedor-2026/",
           "fonte": "Agência Sebrae",
-          "data": "2026-11-28T11:36:13.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Um único time dos EUA vale mais que os 30 maiores clubes de futebol do Brasil somados",
-          "link": "https://exame.com/negocios/um-unico-time-dos-eua-vale-mais-que-os-30-maiores-clubes-de-futebol-do-brasil-somados/",
-          "fonte": "Exame",
-          "data": "2026-11-29T11:12:21.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Jovens do Pará criam aplicativo com IA para ajudar escolas a enfrentar o Super El Niño",
-          "link": "https://exame.com/esg/jovens-do-para-criam-aplicativo-com-ia-para-ajudar-escolas-a-enfrentar-o-super-el-nino/",
-          "fonte": "Exame",
-          "data": "2026-11-29T10:00:26.000Z",
+          "data": "2026-11-30T18:02:04.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Edinho diz que Lula dialoga com todos, mas que anistia a golpistas é inegociável para o PT",
-          "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/edinho-diz-que-lula-dialoga-com-todos-mas-que-anistia-a-golpistas-e-inegociavel-para-o-pt.ghtml",
-          "fonte": "g1",
-          "data": "2026-11-29T13:33:28.000Z",
-          "fontes": 1
+          "titulo": "Representantes dos três Poderes lamentam morte de Eunício Oliveira",
+          "link": "https://www12.senado.leg.br/noticias/audios/2026/11/representantes-dos-tres-poderes-lamentam-morte-de-eunicio-oliveira",
+          "fonte": "Agência Senado",
+          "data": "2026-11-30T17:11:02.000Z",
+          "fontes": 3
         },
         {
-          "titulo": "Lula participa de corrida do MEC e diz que vai continuar investindo em educação no quarto mandato: 'Será o mandato da minha vida'",
-          "link": "https://g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml",
-          "fonte": "g1",
-          "data": "2026-11-29T13:10:14.000Z",
-          "fontes": 1
+          "titulo": "Lei oficializa campanha de conscientização sobre cânceres ginecológicos",
+          "link": "https://www12.senado.leg.br/noticias/audios/2026/11/lei-oficializa-campanha-de-conscientizacao-sobre-canceres-ginecologicos",
+          "fonte": "Agência Senado",
+          "data": "2026-11-30T20:04:54.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso",
+          "titulo": "Governo cria grupo para coordenar posse presidencial de 2027",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-posse-presidencial-de-2027",
           "fonte": "Agência Brasil",
-          "data": "2026-11-28T16:19:00.000Z",
-          "fontes": 1
+          "data": "2026-11-30T18:30:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Interdição fraudulenta de idoso pode levar à perda de herança",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/interdicao-fraudulenta-de-idoso-pode-levar-perda-de-heranca",
-          "fonte": "Agência Brasil",
-          "data": "2026-11-28T11:07:00.000Z",
-          "fontes": 1
+          "titulo": "Lei cria campanha permanente de prevenção de engasgos",
+          "link": "https://www.camara.leg.br/noticias/1324181-lei-cria-campanha-permanente-de-prevencao-de-engasgos",
+          "fonte": "Agência Câmara",
+          "data": "2026-11-30T18:23:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Reforma do Judiciário: mudança dependerá de acordo entre Lula e novo Congresso, dizem especialistas",
-          "link": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
-          "fonte": "g1",
-          "data": "2026-11-29T03:00:00.000Z",
+          "titulo": "Comissão avalia ações de proteção durante a COP30 contra exploração sexual infantil",
+          "link": "https://www.camara.leg.br/noticias/1323383-comissao-avalia-acoes-de-protecao-durante-a-cop30-contra-exploracao-sexual-infantil",
+          "fonte": "Agência Câmara",
+          "data": "2026-11-30T21:43:00.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Tentativa de formar governo de unidade fracassa em Israel",
-          "link": "https://www.dw.com/pt-br/tentativa-de-formar-governo-de-unidade-fracassa-em-israel/a-80091119?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Europa libera detentos para lidar com superlotação crônica de prisões",
+          "link": "https://www.dw.com/pt-br/europa-libera-detentos-para-lidar-com-superlotação-crônica-de-prisões/a-80100148?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-11-29T15:58:00.000Z",
+          "data": "2026-11-30T20:35:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "As mensagens desesperadas de mulheres no corredor da morte no Irã: 'Enquanto eu estiver viva, tenho esperança'",
-          "link": "https://www.bbc.com/portuguese/articles/c6vg2p80vqjdo?at_medium=RSS&at_campaign=rss",
+          "titulo": "O 'cogumelo mágico sombrio e psicodélico' descoberto por estudante nos EUA",
+          "link": "https://www.bbc.com/portuguese/articles/cwg5r1e7yvn0o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-11-29T13:51:32.000Z",
+          "data": "2026-11-30T20:09:26.000Z",
           "fontes": 1
         },
         {
-          "titulo": "'Últimos na fila' da moradia: os brasileiros afetados pela crise habitacional que levou às eleições antecipadas na Espanha",
-          "link": "https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-11-29T12:31:39.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Disputa acirrada na Espanha pode enfraquecer principal voz da centro-esquerda na União Europeia",
-          "link": "https://www.dw.com/pt-br/disputa-acirrada-na-espanha-pode-enfraquecer-principal-voz-da-centro-esquerda-na-união-europeia/a-80078100?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Alemanha registra aumento de incêndios devido a enfeites de Natal",
+          "link": "https://www.dw.com/pt-br/alemanha-registra-aumento-de-incêndios-devido-a-enfeites-de-natal/a-80101154?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-11-28T21:19:00.000Z",
+          "data": "2026-11-30T18:56:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
+          "titulo": "Corte de apelação de Paris mantém condenação de Sarkozy",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy",
           "fonte": "Agência Brasil",
-          "data": "2026-11-28T19:02:00.000Z",
+          "data": "2026-11-30T16:52:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Lula parabeniza Alberto Nuñez Feijóo após vitória da direita espanhola",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-parabeniza-alberto-nunez-jeijoo-apos-vitoria-da-direita-espanhola",
+          "fonte": "Agência Brasil",
+          "data": "2026-11-30T15:26:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Pluxee cancela cartões virtuais após acesso indevido a seus sistemas no Brasil",
-          "link": "https://www.infomoney.com.br/minhas-financas/pluxee-cancela-cartoes-virtuais-apos-acesso-indevido-a-seus-sistemas-no-brasil/",
-          "fonte": "InfoMoney",
-          "data": "2026-11-29T17:10:00.000Z",
-          "fontes": 1
+          "titulo": "Dívida pública federal cresce R$ 117 bi em outubro e atinge R$ 9,5 trilhões no ano",
+          "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml",
+          "fonte": "g1",
+          "data": "2026-11-30T19:11:26.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Surfista chilena encara onda gigante em Nazaré: “a mais assustadora” da carreira",
-          "link": "https://www.infomoney.com.br/mercados/surfista-chilena-encara-onda-gigante-em-nazare-a-mais-assustadora-da-carreira/",
-          "fonte": "InfoMoney",
-          "data": "2026-11-29T16:30:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Entenda as mudanças no rotativo do cartão de crédito",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito",
+          "titulo": "Caged: Brasil cria 3,2 mil empregos de carteira assinada em outubro",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
           "fonte": "Agência Brasil",
-          "data": "2026-11-29T12:26:00.000Z",
+          "data": "2026-11-30T18:30:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Bolsas dos EUA sobem nesta 2ª com recuperação do setor de IA, mas caem no mês",
+          "link": "https://www.infomoney.com.br/mercados/acoes-dos-eua-sobem-com-recuperacao-do-setor-de-ia-anthropic-sobe-forte/",
+          "fonte": "InfoMoney",
+          "data": "2026-11-30T21:55:11.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Mel de aroeira, que pode custa até 60% mais, vira shampoo e é estudado contra bactéria do estômago",
-          "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/mel-de-aroeira-que-pode-custa-ate-60percent-mais-vira-shampoo-e-e-estudado-contra-bacteria-do-estomago.ghtml",
-          "fonte": "g1",
-          "data": "2026-11-29T07:01:48.000Z",
+          "titulo": "PRIO: BBI eleva recomendação para compra e coloca na lista de preferidas; ações sobem",
+          "link": "https://www.infomoney.com.br/mercados/prio-prio3-bradesco-bbi-eleva-recomendacao-para-compra-e-coloca-na-lista-de-preferidas-desempenho-acoes/",
+          "fonte": "InfoMoney",
+          "data": "2026-11-30T21:51:56.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Trabuco na Fazenda: após euforia do mercado, veja os desafios para juros, Previdência e emprego",
-          "link": "https://g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml",
-          "fonte": "g1",
-          "data": "2026-11-29T07:01:46.000Z",
+          "titulo": "Inflação vai apurar preço de vacina, acessório de celular e energético",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/inflacao-vai-apurar-preco-de-vacina-acessorio-de-celular-e-energetico",
+          "fonte": "Agência Brasil",
+          "data": "2026-11-30T17:50:00.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Por que GTA 6 não roda a 60 FPS nos consoles atuais? Entenda os limites técnicos",
-          "link": "https://canaltech.com.br/games/por-que-gta-6-nao-roda-a-60-fps-nos-consoles-atuais/",
-          "fonte": "Canaltech",
-          "data": "2026-11-29T12:30:03.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Quais as diferenças entre a Toro Volcano MHEV e as versões flex da picape?",
-          "link": "https://canaltech.com.br/carros/quais-as-diferencas-entre-a-toro-volcano-mhev-e-as-versoes-flex-da-picape/",
-          "fonte": "Canaltech",
-          "data": "2026-11-29T12:01:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Eleição na Espanha: o que muda para brasileiros se direita radical entrar no governo pela primeira vez?",
-          "link": "https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-11-28T18:01:24.000Z",
+          "titulo": "O que se sabe sobre a jogadora brasileira presa na Rússia",
+          "link": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-a-jogadora-brasileira-presa-na-rússia/a-80098709?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-11-30T16:52:00.000Z",
           "fontes": 1,
           "tema": "politica-internacional"
         },
         {
-          "titulo": "'Carne dopada': por que Macron implica tanto com o agro brasileiro?",
-          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/28/carne-dopada-por-que-macron-implica-tanto-com-o-agro-brasileiro.ghtml",
-          "fonte": "g1",
-          "data": "2026-11-28T07:00:00.000Z",
+          "titulo": "Por que a direita deve abraçar a extrema direita na Espanha",
+          "link": "https://www.nexojornal.com.br/expresso/2026/11/30/eleicoes-na-espanha-vox-extrema-direita-feijoo-pp-sanchez",
+          "fonte": "Nexo",
+          "data": "2026-11-30T12:00:59.000Z",
           "fontes": 1,
-          "tema": "economia"
+          "tema": "politica-internacional"
         },
         {
-          "titulo": "Notebook gamer vs PC de mesa: Qual é o melhor investimento em 2026?",
-          "link": "https://canaltech.com.br/hardware/notebook-gamer-vs-pc-de-mesa-qual-melhor-investimento-2026/",
+          "titulo": "Quanto vale a pena pagar em um GWM Ora 03 usado?",
+          "link": "https://canaltech.com.br/carros/quanto-vale-a-pena-pagar-em-um-gwm-ora-03-usado/",
           "fonte": "Canaltech",
-          "data": "2026-11-28T19:00:00.000Z",
+          "data": "2026-11-30T10:01:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
+        },
+        {
+          "titulo": "Quanto custaria um Nissan Pathfinder hoje, com a inflação?",
+          "link": "https://canaltech.com.br/carros/quanto-custaria-um-nissan-pathfinder-hoje-com-a-inflacao/",
+          "fonte": "Canaltech",
+          "data": "2026-11-29T22:02:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Como Trump atualiza a ideia de despotismo democrático",
+          "link": "https://www.nexojornal.com.br/ensaio/2026/11/29/donald-trump-estados-unidos-web-du-bois-democracia",
+          "fonte": "Nexo",
+          "data": "2026-11-29T20:59:56.000Z",
+          "fontes": 1,
+          "tema": "politica-internacional"
         }
       ]
     }
