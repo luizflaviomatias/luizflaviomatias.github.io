@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-11-30T21:59:21.860Z",
+  "atualizadoEm": "2026-12-02T06:35:07.051Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA",
-          "link": "https://www.xataka.com/aplicaciones/microsoft-google-llevan-anos-dominando-ofimatica-amazon-acaba-presentar-sus-propias-alternativas-gran-apuesta-ia",
-          "fonte": "Xataka",
-          "data": "2026-11-30T21:00:25.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
-          "link": "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
-          "fonte": "Xataka",
-          "data": "2026-11-30T20:30:23.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El Motorola Razr Flex se deja ver en fotos reales: así es el próximo rival del iPhone Duo y el Galaxy Z Fold 8",
-          "link": "https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/",
-          "fonte": "Hipertextual",
-          "data": "2026-11-30T20:24:25.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Mira el trepidante primer tráiler de ‘Star Wars: Starfighter’, con Ryan Gosling",
-          "link": "https://hipertextual.com/cine-television/primer-trailer-star-wars-starfighter/",
-          "fonte": "Hipertextual",
-          "data": "2026-11-30T17:19:49.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
-          "link": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
+          "titulo": "TikTok sigue ofreciendo vídeos de abuso sexual infantil tras el inicio de la investigación judicial",
+          "link": "https://elpais.com/tecnologia/2026-12-02/tiktok-sigue-ofreciendo-videos-de-abuso-sexual-infantil-tras-el-inicio-de-la-investigacion-judicial.html",
           "fonte": "El País",
-          "data": "2026-11-30T15:38:32.000Z",
+          "data": "2026-12-02T04:30:01.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "China ha probado un arma en órbita y ha encendido las alarmas en EEUU, según Reuters",
+          "link": "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters",
+          "fonte": "Xataka",
+          "data": "2026-12-01T23:17:55.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
+          "link": "https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
+          "fonte": "Xataka",
+          "data": "2026-12-01T22:13:45.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "HBO confirma fechas y horarios de estreno de todos los episodios de ‘Harry Potter’",
+          "link": "https://hipertextual.com/cine-television/la-serie-de-harry-potter-confirma-fechas-y-horarios-de-todos-sus-episodios/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-01T19:55:42.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Muere Michael Caine a los 93 años: adiós a una leyenda de Hollywood",
+          "link": "https://hipertextual.com/cine-television/muere-michael-caine/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-01T17:14:39.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Govern y Fira se dan dos meses de plazo para definir el futuro de Montmeló",
-          "link": "https://www.expansion.com/catalunya/2026/11/30/govern-fira-dan-dos-meses-plazo-definir-futuro-montmelo.html",
-          "fonte": "Expansión",
-          "data": "2026-11-30T20:41:38.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Los nombres del talento joven que marcan el futuro de España dentro y fuera de sus fronteras",
-          "link": "https://cincodias.elpais.com/fortunas/2026-11-30/los-nombres-del-talento-joven-que-marcan-el-futuro-de-espana-dentro-y-fuera-de-sus-fronteras.html",
+          "titulo": "Lagarde aprueba en gestión de crisis en una presidencia del BCE marcada por el consenso",
+          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-02/lagarde-aprueba-en-gestion-de-crisis-en-una-presidencia-del-bce-marcada-por-el-consenso.html",
           "fonte": "Cinco Días",
-          "data": "2026-11-30T19:26:52.000Z",
+          "data": "2026-12-02T04:45:01.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Anthropic retrasa su nuevo modelo de IA por seguridad",
-          "link": "https://www.expansion.com/tecnologia/2026/11/30/anthropic-retrasa-nuevo-modelo-ia-seguridad.html",
-          "fonte": "Expansión",
-          "data": "2026-11-30T18:11:35.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "SpaceX y Tesla aceleran hacia su fusión y negocian un intercambio de acciones",
-          "link": "https://elpais.com/economia/2026-11-30/spacex-y-tesla-aceleran-hacia-su-fusion-y-negocian-un-intercambio-de-acciones.html",
+          "titulo": "Las claves: entender la IA es ya una responsabilidad de las cúpulas empresariales",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-02/las-claves-entender-la-ia-es-ya-una-responsabilidad-de-las-cupulas-empresariales.html",
           "fonte": "Cinco Días",
-          "data": "2026-11-30T16:54:08.000Z",
+          "data": "2026-12-02T04:40:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Las acciones de las tabacaleras desafían el culto del mercado al crecimiento sin rentabilidad",
-          "link": "https://www.expansion.com/economia/financial-times/2026/11/30/acciones-tabacaleras-desafian-culto-mercado-crecimiento-rentabilidad.html",
+          "titulo": "Banca March quiere que las comisiones superen el 50% de ingresos",
+          "link": "https://www.expansion.com/empresas/banca/2026/12/02/banca-march-quiere-comisiones-superen-50-ingresos.html",
           "fonte": "Expansión",
-          "data": "2026-11-30T18:07:54.000Z",
+          "data": "2026-12-02T00:05:46.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Nepi negocia la compra de Diagonal Mar por cerca de 500 millones",
+          "link": "https://www.expansion.com/inmobiliario/2026/12/02/nepi-negocia-compra-diagonal-mar-cerca-500-millones.html",
+          "fonte": "Expansión",
+          "data": "2026-12-02T00:05:33.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Pesadilla antes de Navidad: el dilema de liarse con un compañero de trabajo en la cena de empresa",
+          "link": "https://elpais.com/smoda/2026-12-02/pesadilla-antes-de-navidad-el-dilema-de-liarse-con-un-companero-de-trabajo-en-la-cena-de-empresa.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-02T04:30:01.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Sánchez dimite como líder del PSOE y no recogerá su acta de diputado",
-          "link": "https://www.abc.es/espana/sanchez-dimite-lider-psoe-20261130113604-nt.html",
+          "titulo": "La herencia que deja Pedro Sánchez en Córdoba al nuevo Gobierno",
+          "link": "https://www.abc.es/espana/andalucia/cordoba/herencia-deja-pedro-sanchez-cordoba-nuevo-gobierno-20261202065950-nts.html",
           "fonte": "ABC",
-          "data": "2026-11-30T21:18:43.000Z",
-          "fontes": 3
+          "data": "2026-12-02T05:59:51.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Juanma Moreno, sobre la dimisión de Sánchez: «Es una decisión que yo respeto»",
-          "link": "https://www.abc.es/espana/andalucia/malaga/juanma-moreno-sobre-dimision-sanchez-decision-respeto-20261130194407-nts.html",
+          "titulo": "Barones del PP apuestan por que Feijóo integre a Vox en el Gobierno: “Debe hacer una coalición, lo importante es dar estabilidad”",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/barones-del-pp-apuestan-por-que-feijoo-integre-a-vox-en-el-gobierno-debe-hacer-una-coalicion-lo-importante-es-dar-estabilidad.html",
+          "fonte": "El País",
+          "data": "2026-12-02T04:30:01.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "El sanchismo maniobra para un congreso rápido que desactive a los críticos del PSOE",
+          "link": "https://www.abc.es/espana/sanchismo-maniobra-congreso-rapido-desactive-criticos-psoe-20261202013114-nt.html",
           "fonte": "ABC",
-          "data": "2026-11-30T19:46:33.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "La izquierda se reordena: Frente Amplio pierde un millón de votos y los partidos soberanistas crecen en la misma medida",
-          "link": "https://www.eldiario.es/politica/izquierda-reordena-frente-amplio-pierde-millon-votos-partidos-soberanistas-crecen-medida_1_13705338.html",
-          "fonte": "elDiario.es",
-          "data": "2026-11-30T21:20:21.000Z",
+          "data": "2026-12-02T00:32:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "De la crisis con Podemos e IU al 29-N: el camino de Adelante Andalucía al Congreso",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-11-30/de-la-crisis-con-podemos-e-iu-al-29-n-el-camino-de-adelante-andalucia-al-congreso.html",
+          "titulo": "Begoña Gómez ve \"sinsentido\" que pidan quitarle el pasaporte por la dimisión de Sánchez y destaca su arraigo en Madrid",
+          "link": "https://www.elmundo.es/espana/2026/12/01/6b0f2c93e4d4d8c17e8b4594.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-01T20:24:23.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "El encargo de Sánchez a sus ministros: un traspaso “ejemplar” para marcar la diferencia con el PP",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-encargo-de-sanchez-a-sus-ministros-un-traspaso-ejemplar-para-marcar-la-diferencia-con-el-pp.html",
           "fonte": "El País",
-          "data": "2026-11-30T19:30:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Una acusación del ‘caso Begoña Gómez’ pide que le retiren el pasaporte tras la dimisión de Sánchez",
-          "link": "https://elpais.com/espana/2026-11-30/una-acusacion-del-caso-begona-gomez-pide-que-le-retiren-el-pasaporte-tras-la-dimision-de-sanchez.html",
-          "fonte": "El País",
-          "data": "2026-11-30T14:00:39.000Z",
-          "fontes": 2
+          "data": "2026-12-02T04:30:01.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Cómo afectaría la derogación del decreto de vivienda por PP y Vox: sin prórrogas de alquiler ni escudo antidesahucios",
-          "link": "https://www.eldiario.es/economia/afectaria-derogacion-decreto-vivienda-pp-vox-prorrogas-alquiler-escudo-antidesahucios_1_13706250.html",
+          "titulo": "Muere Warren Buffett, inversor, multimillonario y 'oráculo de Omaha', a los 96 años",
+          "link": "https://www.eldiario.es/economia/inversor-multimillonario-warren-buffett-oraculo-omaha-fallece-96-anos_1_13709840.html",
           "fonte": "elDiario.es",
-          "data": "2026-11-30T17:50:23.000Z",
+          "data": "2026-12-02T04:53:27.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
-          "link": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
+          "titulo": "El gigante de cruceros MSC redobla su apuesta por Barcelona y reabre el debate sobre el turismo masivo",
+          "link": "https://elpais.com/economia/2026-12-02/el-gigante-de-cruceros-msc-redobla-su-apuesta-por-barcelona-y-reabre-el-debate-sobre-el-turismo-masivo.html",
           "fonte": "El País",
-          "data": "2026-11-30T17:09:16.000Z",
+          "data": "2026-12-02T04:45:01.000Z",
           "fontes": 1
         },
         {
-          "titulo": "España dispara el gasto público hasta los 766.000 millones en 2025, con la vivienda y la defensa al frente de las subidas",
-          "link": "https://elpais.com/economia/2026-11-30/espana-dispara-el-gasto-publico-hasta-los-766000-millones-en-2025-con-la-vivienda-y-la-defensa-al-frente-de-las-subidas.html",
+          "titulo": "¿Qué comunidades gastan más en vivienda? Canarias multiplica por 15 el desembolso por habitante de Aragón",
+          "link": "https://elpais.com/economia/2026-12-02/que-comunidades-gastan-mas-en-vivienda-canarias-multiplica-por-15-el-desembolso-por-habitante-de-aragon.html",
           "fonte": "El País",
-          "data": "2026-11-30T17:07:10.000Z",
+          "data": "2026-12-02T04:45:01.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El Ibex cierra plano tras la victoria de Feijóo y los inversores ya anticipan \"políticas favorables a los mercados\"",
-          "link": "https://www.eldiario.es/economia/ibex-cierra-plano-victoria-feijoo-inversores-anticipan-politicas-favorables-mercados_1_13706023.html",
+          "titulo": "Recesión, presupuestos en el aire y crisis fiscal: las malas noticias se acumulan para la economía francesa",
+          "link": "https://www.eldiario.es/economia/recesion-presupuestos-aire-crisis-fiscal-malas-noticias-acumulan-economia-francesa_1_13708954.html",
           "fonte": "elDiario.es",
-          "data": "2026-11-30T16:47:14.000Z",
+          "data": "2026-12-01T21:24:02.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Bruselas da luz verde al último desembolso a España de los fondos europeos",
-          "link": "https://www.eldiario.es/economia/bruselas-da-luz-verde-ultimo-pago-fondos-europeos-espana-recibira-25-800-millones_1_13706305.html",
-          "fonte": "elDiario.es",
-          "data": "2026-11-30T16:45:07.000Z",
+          "titulo": "La herencia de Lagarde se refleja en el perfil de su sucesor",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-02/la-herencia-de-lagarde-se-refleja-en-el-perfil-de-su-sucesor.html",
+          "fonte": "El País",
+          "data": "2026-12-02T04:40:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "¿Era el sanchismo, o era el PSOE?",
-          "link": "https://www.elmundo.es/espana/2026/11/30/6b0dca5ce4d4d802568b45ad.html",
-          "fonte": "El Mundo",
-          "data": "2026-11-30T21:53:24.000Z",
+          "titulo": "La casa de baños municipal anexa a mi vivienda provoca humedades y los pequeños arreglos no las eliminan. ¿Podemos denunciar?",
+          "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-02/la-casa-de-banos-municipal-anexa-a-mi-vivienda-provoca-humedades-y-los-pequenos-arreglos-no-las-eliminan-podemos-denunciar.html",
+          "fonte": "El País",
+          "data": "2026-12-02T04:30:00.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "economia"
         },
         {
-          "titulo": "Por qué el PSOE gana en Melilla y crece en Ceuta: los musulmanes se movilizan contra Vox y el auge de la islamofobia",
-          "link": "https://www.eldiario.es/politica/psoe-gana-melilla-crece-ceuta-musulmanes-movilizan-vox-auge-islamofobia_1_13706720.html",
+          "titulo": "El voto por renta el 29N: cómo se movilizó la derecha en barrios ricos y pobres",
+          "link": "https://www.eldiario.es/politica/voto-renta-29n-movilizo-derecha-barrios-ricos-pobres_1_13707807.html",
           "fonte": "elDiario.es",
-          "data": "2026-11-30T21:12:05.000Z",
+          "data": "2026-12-01T21:23:57.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "Qué es la comisión gestora del PSOE que dirigirá el partido, quién la forma y hasta cuándo dura",
-          "link": "https://www.abc.es/espana/comision-gestora-psoe-dirigira-partido-forma-dura-20261130184118-nt.html",
-          "fonte": "ABC",
-          "data": "2026-11-30T21:03:25.000Z",
+          "titulo": "Águilas capaces de cazar babuinos de más de 20 kilos: así son las marcas de garras que sorprenden a los expertos",
+          "link": "https://muyinteresante.okdiario.com/naturaleza/aguilas-cazan-babuinos-chad.html",
+          "fonte": "Muy Interesante",
+          "data": "2026-12-01T17:44:00.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "negocios"
         },
         {
-          "titulo": "Las claves de la victoria de la derecha en España (y qué puede cambiar si Vox entra en el gobierno)",
-          "link": "https://www.bbc.com/mundo/watch/c6y80vg1l540o?at_medium=RSS&at_campaign=rss",
+          "titulo": "¿Qué consecuencias puede tener en el resto de Europa el resultado de las elecciones en España?",
+          "link": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC Mundo",
-          "data": "2026-11-30T20:28:39.000Z",
+          "data": "2026-12-01T12:52:35.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "El Córdoba CF coge velocidad de crucero: claves de sus siete partidos invicto",
-          "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-coge-velocidad-crucero-claves-siete-partidos-20261130210402-nts.html",
-          "fonte": "ABC",
-          "data": "2026-11-30T20:04:03.000Z",
+          "titulo": "Cómo editar y publicar vídeos sin bajarse una ‘app’",
+          "link": "https://elpais.com/tecnologia/2026-12-01/como-editar-y-publicar-videos-sin-bajarse-una-app.html",
+          "fonte": "El País",
+          "data": "2026-12-01T12:09:39.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
         }
       ]
     }

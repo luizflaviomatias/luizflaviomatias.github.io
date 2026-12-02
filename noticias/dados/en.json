@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-11-30T21:59:21.860Z",
+  "atualizadoEm": "2026-12-02T06:35:07.051Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Anthropic has found a theoretical way to crack advanced encryption",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-          "fonte": "NPR",
-          "data": "2026-11-30T20:10:35.000Z",
+          "titulo": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+          "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-02T04:45:43.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-          "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-          "fonte": "Ars Technica",
-          "data": "2026-11-30T18:28:09.000Z",
+          "titulo": "Anthropic says it has found theoretical weaknesses in encryption technology",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-01T08:40:34.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Apple launches its first (RED) products in three years",
-          "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+          "titulo": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+          "link": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+          "fonte": "The Guardian",
+          "data": "2026-12-02T06:00:25.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+          "link": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+          "fonte": "The Guardian",
+          "data": "2026-12-02T02:38:36.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+          "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
           "fonte": "Ars Technica",
-          "data": "2026-11-30T21:27:12.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "UK's Burnham confirms AI enabled hack on government - video",
-          "link": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
-          "fonte": "The Guardian",
-          "data": "2026-11-30T20:42:21.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
-          "link": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
-          "fonte": "The Guardian",
-          "data": "2026-11-30T19:48:14.000Z",
+          "data": "2026-12-01T22:51:08.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
-          "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+          "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-11-30T18:40:42.000Z",
+          "data": "2026-12-02T00:09:36.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "New support hub opens after surge in demand",
+          "link": "https://www.bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-02T06:23:57.000Z",
           "fontes": 1
         },
         {
-          "titulo": "East Midlands Railway to enter public ownership in May",
-          "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-11-30T18:28:22.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+          "titulo": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+          "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
           "fonte": "NPR",
-          "data": "2026-11-29T13:31:15.000Z",
+          "data": "2026-12-01T18:10:24.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Some Scots in higher council tax bands to get £100 energy payment",
-          "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-11-30T16:04:08.000Z",
+          "titulo": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+          "fonte": "NPR",
+          "data": "2026-12-01T11:30:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Christmas toy exchange cancelled over venue woes",
+          "link": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-11-30T15:11:54.000Z",
+          "data": "2026-12-02T06:14:05.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Supreme Court appears split over whether fired employees can sue Georgia university system under Title IX",
-          "link": "https://thehill.com/regulation/court-battles/6249491-supreme-court-title-ix-georgia-university-employees/",
+          "titulo": "Live updates: Schumer beats Van Hollen to lead Senate Dems; House passes permitting reform bill",
+          "link": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
           "fonte": "The Hill",
-          "data": "2026-11-30T20:51:26.000Z",
+          "data": "2026-12-01T23:51:08.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "House sends BAAJA to Trump's desk",
+          "link": "https://thehill.com/newsletters/energy-environment/6252825-house-sends-baaja-to-trumps-desk/",
+          "fonte": "The Hill",
+          "data": "2026-12-02T00:14:03.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Knicks bash 'biased left-wing' New York Times over report of skipping White House trip",
-          "link": "https://thehill.com/policy/sports-gaming/6249518-knicks-blast-ny-times-trump-white-house-story/",
-          "fonte": "The Hill",
-          "data": "2026-11-30T21:11:24.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Trump administration issues new warning to U.S. companies about risks in China",
-          "link": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
+          "titulo": "House overwhelmingly passes bill to compel the release of more Epstein records",
+          "link": "https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records",
           "fonte": "PBS NewsHour",
-          "data": "2026-11-30T21:07:46.000Z",
-          "fontes": 1
+          "data": "2026-12-01T23:23:50.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "RFK Jr. raised vaccine concerns in Samoa, but that wasn't why he visited, former leader says",
-          "link": "https://www.pbs.org/newshour/politics/rfk-jr-raised-vaccine-concerns-in-samoa-but-that-wasnt-why-he-visited-former-leader-says",
-          "fonte": "PBS NewsHour",
-          "data": "2026-11-30T20:58:45.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "These identical twins are making history, with one replacing the other in Congress",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+          "titulo": "Chuck Schumer elected Senate majority leader",
+          "link": "https://www.npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader",
           "fonte": "NPR",
-          "data": "2026-11-30T20:45:23.000Z",
+          "data": "2026-12-01T18:10:07.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Vance tells GOP to 'stop licking our wounds' after losses and address economic insecurity",
+          "link": "https://www.pbs.org/newshour/politics/watch-vance-tells-gop-to-stop-licking-our-wounds-after-losses-and-address-economic-insecurity",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-02T00:15:39.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
-          "link": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
-          "fonte": "The Guardian",
-          "data": "2026-11-30T16:13:36.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "India’s economy expands 7.9%, making room for a central bank rate hike",
-          "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+          "titulo": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+          "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
           "fonte": "CNBC",
-          "data": "2026-11-30T11:06:32.000Z",
+          "data": "2026-12-02T01:15:17.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Holiday season spending expected to break records",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records",
-          "fonte": "NPR",
-          "data": "2026-11-30T09:38:09.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-          "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+          "titulo": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+          "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
           "fonte": "CNBC",
-          "data": "2026-11-30T06:43:14.000Z",
+          "data": "2026-12-01T19:57:38.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Labour must go further in tackling child poverty, UK voters say",
-          "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+          "titulo": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
+          "link": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
           "fonte": "The Guardian",
-          "data": "2026-11-29T15:16:13.000Z",
+          "data": "2026-12-01T09:42:05.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Job openings rose in October to highest level in more than two years",
+          "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+          "fonte": "CNBC",
+          "data": "2026-12-01T17:01:17.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Euro zone inflation eases from three-year high — but rate hike still looms",
+          "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+          "fonte": "CNBC",
+          "data": "2026-12-01T11:23:18.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Why Danny Trejo says he's stuck in controversial immigration film",
-          "link": "https://thehill.com/blogs/in-the-know/6247474-danny-trejo-controversy-pawn-shop-movie-ice-critics/",
-          "fonte": "The Hill",
-          "data": "2026-11-30T19:14:22.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "What does a Senate majority leader actually do anyway?",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
-          "fonte": "NPR",
-          "data": "2026-11-30T17:00:38.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Bipartisan candidates campaigned on childcare funding. Now that they've won, can they deliver?",
-          "link": "https://www.pbs.org/newshour/nation/bipartisan-candidates-campaigned-on-childcare-funding-now-that-theyve-won-can-they-deliver",
-          "fonte": "PBS NewsHour",
-          "data": "2026-11-30T16:41:32.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "A Mysterious Extra Planet Orbiting Beyond Neptune Might Be Shaping the Outer Solar System, Computer Models Suggest",
-          "link": "https://www.smithsonianmag.com/smart-news/a-mysterious-extra-planet-orbiting-beyond-neptune-might-be-shaping-the-outer-solar-system-computer-models-suggest-180989945/",
-          "fonte": "Smithsonian",
-          "data": "2026-11-30T15:00:00.000Z",
+          "titulo": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+          "link": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+          "fonte": "The Guardian",
+          "data": "2026-12-02T00:50:46.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "US churches are closing at record rates. Some congregations are choosing a ‘good death’",
-          "link": "https://theconversation.com/us-churches-are-closing-at-record-rates-some-congregations-are-choosing-a-good-death-293649",
+          "titulo": "Could hackers take control of your car?",
+          "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-02T00:49:42.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "How export controls on Nvidia chips are supposed to work to protect US national security",
+          "link": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357",
           "fonte": "The Conversation",
-          "data": "2026-11-30T13:37:47.000Z",
+          "data": "2026-12-01T19:47:12.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Located in a Massive Old Meat Market, the Newly Reopened London Museum Tells the City's Story 'in All Its Grit and Glitter'",
+          "link": "https://www.smithsonianmag.com/smart-news/located-in-a-massive-old-meat-market-the-newly-reopened-london-museum-tells-the-citys-story-in-all-its-grit-and-glitter-180989961/",
+          "fonte": "Smithsonian",
+          "data": "2026-12-01T18:57:27.000Z",
           "fontes": 1,
           "tema": "economia"
+        },
+        {
+          "titulo": "Is accountability coming for Trump administration's war on science?",
+          "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-01T15:14:44.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
         }
       ]
     }
