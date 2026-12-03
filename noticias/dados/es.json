@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-02T06:35:07.051Z",
+  "atualizadoEm": "2026-12-03T10:59:52.539Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "TikTok sigue ofreciendo vídeos de abuso sexual infantil tras el inicio de la investigación judicial",
-          "link": "https://elpais.com/tecnologia/2026-12-02/tiktok-sigue-ofreciendo-videos-de-abuso-sexual-infantil-tras-el-inicio-de-la-investigacion-judicial.html",
+          "titulo": "“Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare pide acelerar el cifrado tras los avisos de la NSA sobre la IA",
+          "link": "https://www.xataka.com/seguridad/hay-cosas-peores-que-romper-rsa-2048-que-ceo-cloudflare-pide-acelerar-cifrado-avisos-nsa-ia",
+          "fonte": "Xataka",
+          "data": "2026-12-03T10:49:28.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Casi todo Internet ya cifra para la era cuántica. Si lo que se ha roto son las firmas, eso no nos protege",
+          "link": "https://www.xataka.com/seguridad/casi-todo-internet-cifra-para-era-cuantica-que-se-ha-roto-firmas-eso-no-nos-protege",
+          "fonte": "Xataka",
+          "data": "2026-12-03T10:39:53.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Byung-Chul Han: “El teléfono móvil no es nuestro producto, nosotros somos su producto. Es él el que nos utiliza a nosotros”",
+          "link": "https://www.genbeta.com/movil/byung-chul-han-telefono-movil-no-nuestro-producto-nosotros-somos-su-producto-que-nos-utiliza-a-nosotros",
+          "fonte": "Genbeta",
+          "data": "2026-12-03T10:00:25.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Estados Unidos y las grandes tecnológicas urgen a cambiar el encriptado de Internet por un avance de la IA que amenaza a la seguridad",
+          "link": "https://elpais.com/tecnologia/2026-12-03/la-nsa-y-ocho-grandes-companias-de-silicon-valley-urgen-pasar-a-la-criptografia-postcuantica-tras-avances-misteriosos-de-la-ia.html",
           "fonte": "El País",
-          "data": "2026-12-02T04:30:01.000Z",
+          "data": "2026-12-03T09:11:16.000Z",
           "fontes": 1
         },
         {
-          "titulo": "China ha probado un arma en órbita y ha encendido las alarmas en EEUU, según Reuters",
-          "link": "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters",
-          "fonte": "Xataka",
-          "data": "2026-12-01T23:17:55.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
-          "link": "https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
-          "fonte": "Xataka",
-          "data": "2026-12-01T22:13:45.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "HBO confirma fechas y horarios de estreno de todos los episodios de ‘Harry Potter’",
-          "link": "https://hipertextual.com/cine-television/la-serie-de-harry-potter-confirma-fechas-y-horarios-de-todos-sus-episodios/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-01T19:55:42.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Muere Michael Caine a los 93 años: adiós a una leyenda de Hollywood",
-          "link": "https://hipertextual.com/cine-television/muere-michael-caine/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-01T17:14:39.000Z",
+          "titulo": "Los sustos y la geopolítica obligan a Europa a acelerar esfuerzos para dejar de ser una colonia digital",
+          "link": "https://elpais.com/tecnologia/2026-12-03/los-sustos-y-la-geopolitica-obligan-a-europa-a-resucitar-el-viejo-anhelo-de-la-soberania-digital.html",
+          "fonte": "El País",
+          "data": "2026-12-03T04:30:01.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Lagarde aprueba en gestión de crisis en una presidencia del BCE marcada por el consenso",
-          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-02/lagarde-aprueba-en-gestion-de-crisis-en-una-presidencia-del-bce-marcada-por-el-consenso.html",
+          "titulo": "Inditex sortea los efectos del conflicto en Irán con récord de ventas y beneficios hasta el tercer trimestre",
+          "link": "https://cincodias.elpais.com/companias/2026-12-02/inditex-eleva-un-8-sus-ventas-y-roza-los-5000-millones-de-beneficio-hasta-octubre.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-02T04:45:01.000Z",
+          "data": "2026-12-02T16:52:45.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "De la leche en polvo a las alianzas: cómo ha cambiado la relación entre empresas e infancia",
+          "link": "https://cincodias.elpais.com/extras/2026-12-03/de-la-leche-en-polvo-a-las-alianzas-como-ha-cambiado-la-relacion-entre-empresas-e-infancia.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-03T09:04:18.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Las claves: entender la IA es ya una responsabilidad de las cúpulas empresariales",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-02/las-claves-entender-la-ia-es-ya-una-responsabilidad-de-las-cupulas-empresariales.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-02T04:40:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Banca March quiere que las comisiones superen el 50% de ingresos",
-          "link": "https://www.expansion.com/empresas/banca/2026/12/02/banca-march-quiere-comisiones-superen-50-ingresos.html",
+          "titulo": "Amper y el fondo de Pablo Casado compran el 80% de la firma de radares ART por 32 millones",
+          "link": "https://www.expansion.com/empresas/2026/12/03/amper-fondo-pablo-casado-compran-80-firma-radares-art-32-millones.html",
           "fonte": "Expansión",
-          "data": "2026-12-02T00:05:46.000Z",
+          "data": "2026-12-03T09:02:43.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Nepi negocia la compra de Diagonal Mar por cerca de 500 millones",
-          "link": "https://www.expansion.com/inmobiliario/2026/12/02/nepi-negocia-compra-diagonal-mar-cerca-500-millones.html",
+          "titulo": "Beatriz Corredor sale de Redeia y vuelve a su plaza de registradora de la propiedad",
+          "link": "https://www.expansion.com/empresas/energia/2026/12/03/beatriz-corredor-sale-redeia-vuelve-plaza-registradora-propiedad.html",
           "fonte": "Expansión",
-          "data": "2026-12-02T00:05:33.000Z",
+          "data": "2026-12-03T08:55:26.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Pesadilla antes de Navidad: el dilema de liarse con un compañero de trabajo en la cena de empresa",
-          "link": "https://elpais.com/smoda/2026-12-02/pesadilla-antes-de-navidad-el-dilema-de-liarse-con-un-companero-de-trabajo-en-la-cena-de-empresa.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-02T04:30:01.000Z",
+          "titulo": "El CEO de Stellantis y nuevo presidente de ACEA pide a Bruselas \"medidas rápidas y decididas\"",
+          "link": "https://www.expansion.com/empresas/motor/2026/12/03/ceo-stellantis-nuevo-presidente-acea-pide-bruselas-medidas-rapidas-decididas.html",
+          "fonte": "Expansión",
+          "data": "2026-12-03T07:58:30.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "La herencia que deja Pedro Sánchez en Córdoba al nuevo Gobierno",
-          "link": "https://www.abc.es/espana/andalucia/cordoba/herencia-deja-pedro-sanchez-cordoba-nuevo-gobierno-20261202065950-nts.html",
-          "fonte": "ABC",
-          "data": "2026-12-02T05:59:51.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Barones del PP apuestan por que Feijóo integre a Vox en el Gobierno: “Debe hacer una coalición, lo importante es dar estabilidad”",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/barones-del-pp-apuestan-por-que-feijoo-integre-a-vox-en-el-gobierno-debe-hacer-una-coalicion-lo-importante-es-dar-estabilidad.html",
-          "fonte": "El País",
-          "data": "2026-12-02T04:30:01.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "El sanchismo maniobra para un congreso rápido que desactive a los críticos del PSOE",
-          "link": "https://www.abc.es/espana/sanchismo-maniobra-congreso-rapido-desactive-criticos-psoe-20261202013114-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-02T00:32:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Begoña Gómez ve \"sinsentido\" que pidan quitarle el pasaporte por la dimisión de Sánchez y destaca su arraigo en Madrid",
-          "link": "https://www.elmundo.es/espana/2026/12/01/6b0f2c93e4d4d8c17e8b4594.html",
+          "titulo": "Feijóo y Abascal abren la negociación \"para la formación de un nuevo gobierno estable lo más pronto posible\" y mantendrán las conversaciones en secreto hasta que se alcancen \"acuerdos\"",
+          "link": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html",
           "fonte": "El Mundo",
-          "data": "2026-12-01T20:24:23.000Z",
+          "data": "2026-12-03T10:32:18.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "La Fiscalía pide la imputación de la ‘número dos’ de Marlaska por la gestión de la crisis migratoria de Ceuta",
+          "link": "https://elpais.com/espana/2026-12-02/la-fiscalia-pide-la-imputacion-de-la-numero-dos-de-marlaska-por-la-gestion-de-la-crisis-migratoria-de-ceuta.html",
+          "fonte": "El País",
+          "data": "2026-12-02T15:42:52.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "El Rey Felipe VI interviene en el Comité Europeo de las Regiones",
+          "link": "https://www.abc.es/espana/casa-real/rey-felipe-interviene-comite-europeo-regiones-20261203112656-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-03T10:26:56.000Z",
           "fontes": 2
         },
         {
-          "titulo": "El encargo de Sánchez a sus ministros: un traspaso “ejemplar” para marcar la diferencia con el PP",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-encargo-de-sanchez-a-sus-ministros-un-traspaso-ejemplar-para-marcar-la-diferencia-con-el-pp.html",
+          "titulo": "La UCO sitúa a Santos Cerdán como el “nexo de unión” entre la presunta trama de Leire Díez y Pedro Sánchez",
+          "link": "https://elpais.com/espana/2026-12-03/la-uco-situa-a-santos-cerdan-como-el-nexo-de-union-entre-la-presunta-trama-de-leire-diez-y-pedro-sanchez.html",
           "fonte": "El País",
-          "data": "2026-12-02T04:30:01.000Z",
-          "fontes": 1
+          "data": "2026-12-03T04:30:01.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "El socialista José Félix Tezanos anuncia su dimisión como presidente del CIS 48 horas después del fracaso electoral de Pedro Sánchez",
+          "link": "https://www.elmundo.es/espana/2026/12/02/6b1000effc6c83ff7c8b45a1.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-02T12:29:14.000Z",
+          "fontes": 2
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Muere Warren Buffett, inversor, multimillonario y 'oráculo de Omaha', a los 96 años",
-          "link": "https://www.eldiario.es/economia/inversor-multimillonario-warren-buffett-oraculo-omaha-fallece-96-anos_1_13709840.html",
+          "titulo": "“Warren Buffett ha sido la persona más influyente en mi vida”: así recuerdan los gestores españoles al gurú de Omaha",
+          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/warren-buffett-ha-sido-la-persona-mas-influyente-en-mi-vida-asi-recuerdan-los-gestores-espanoles-al-guru-de-omaha.html",
+          "fonte": "El País",
+          "data": "2026-12-03T04:30:01.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Las herencias disparan el número de multimillonarios hasta un máximo histórico",
+          "link": "https://elpais.com/economia/2026-12-03/las-herencias-disparan-el-numero-de-multimillonarios-hasta-un-maximo-historico.html",
+          "fonte": "El País",
+          "data": "2026-12-03T09:01:42.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Garamendi responde a Vox que los inmigrantes \"son necesarios\" y pide evitar \"populismos\"",
+          "link": "https://www.eldiario.es/economia/garamendi-responde-vox-inmigrantes-son-necesarios-pide-evitar-populismos_1_13713076.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-02T04:53:27.000Z",
+          "data": "2026-12-03T09:00:58.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El gigante de cruceros MSC redobla su apuesta por Barcelona y reabre el debate sobre el turismo masivo",
-          "link": "https://elpais.com/economia/2026-12-02/el-gigante-de-cruceros-msc-redobla-su-apuesta-por-barcelona-y-reabre-el-debate-sobre-el-turismo-masivo.html",
-          "fonte": "El País",
-          "data": "2026-12-02T04:45:01.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "¿Qué comunidades gastan más en vivienda? Canarias multiplica por 15 el desembolso por habitante de Aragón",
-          "link": "https://elpais.com/economia/2026-12-02/que-comunidades-gastan-mas-en-vivienda-canarias-multiplica-por-15-el-desembolso-por-habitante-de-aragon.html",
-          "fonte": "El País",
-          "data": "2026-12-02T04:45:01.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Recesión, presupuestos en el aire y crisis fiscal: las malas noticias se acumulan para la economía francesa",
-          "link": "https://www.eldiario.es/economia/recesion-presupuestos-aire-crisis-fiscal-malas-noticias-acumulan-economia-francesa_1_13708954.html",
+          "titulo": "¿Ha retrocedido España en renta per cápita?",
+          "link": "https://www.eldiario.es/economia/retrocedido-espana-renta-per-capita_129_13710931.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-01T21:24:02.000Z",
+          "data": "2026-12-02T21:47:16.000Z",
           "fontes": 1
         },
         {
-          "titulo": "La herencia de Lagarde se refleja en el perfil de su sucesor",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-02/la-herencia-de-lagarde-se-refleja-en-el-perfil-de-su-sucesor.html",
+          "titulo": "Garamendi insta a Vox a “dejar de ser populista” e insiste en que “hay sitio” para más extranjeros",
+          "link": "https://elpais.com/economia/2026-12-03/garamendi-insta-a-vox-a-dejar-de-ser-populista-e-insiste-en-que-hay-sitio-para-mas-extranjeros.html",
           "fonte": "El País",
-          "data": "2026-12-02T04:40:00.000Z",
+          "data": "2026-12-03T08:19:29.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "La casa de baños municipal anexa a mi vivienda provoca humedades y los pequeños arreglos no las eliminan. ¿Podemos denunciar?",
-          "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-02/la-casa-de-banos-municipal-anexa-a-mi-vivienda-provoca-humedades-y-los-pequenos-arreglos-no-las-eliminan-podemos-denunciar.html",
+          "titulo": "Qué es la criptografía post-cuántica y por qué la IA está acelerando el cambio hacia ella",
+          "link": "https://www.xataka.com/empresas-y-economia/que-criptografia-post-cuantica-que-ia-esta-acelerando-cambio-ella",
+          "fonte": "Xataka",
+          "data": "2026-12-03T10:24:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "¿Cuál es el margen para bajar impuestos?",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-03/cual-es-el-margen-para-bajar-impuestos.html",
           "fonte": "El País",
-          "data": "2026-12-02T04:30:00.000Z",
+          "data": "2026-12-03T04:45:01.000Z",
           "fontes": 1,
           "tema": "economia"
         },
         {
-          "titulo": "El voto por renta el 29N: cómo se movilizó la derecha en barrios ricos y pobres",
-          "link": "https://www.eldiario.es/politica/voto-renta-29n-movilizo-derecha-barrios-ricos-pobres_1_13707807.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-01T21:23:57.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Águilas capaces de cazar babuinos de más de 20 kilos: así son las marcas de garras que sorprenden a los expertos",
-          "link": "https://muyinteresante.okdiario.com/naturaleza/aguilas-cazan-babuinos-chad.html",
-          "fonte": "Muy Interesante",
-          "data": "2026-12-01T17:44:00.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "¿Qué consecuencias puede tener en el resto de Europa el resultado de las elecciones en España?",
-          "link": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC Mundo",
-          "data": "2026-12-01T12:52:35.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Cómo editar y publicar vídeos sin bajarse una ‘app’",
-          "link": "https://elpais.com/tecnologia/2026-12-01/como-editar-y-publicar-videos-sin-bajarse-una-app.html",
+          "titulo": "Las claves: Barcelona intenta sin mucho éxito limitar el turismo, o su impacto negativo al menos",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-03/las-claves-barcelona-intenta-sin-mucho-exito-limitar-el-turismo-o-su-impacto-negativo-al-menos.html",
           "fonte": "El País",
-          "data": "2026-12-01T12:09:39.000Z",
+          "data": "2026-12-03T04:40:00.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "economia"
+        },
+        {
+          "titulo": "Xiaomi no quiere ceder terreno en la gama media y comienza diciembre hundiendo el precio de su Redmi Note 17 5G",
+          "link": "https://muyinteresante.okdiario.com/bazar/xiaomi-no-quiere-ceder-terreno-en-la-gama-media-y-comienza-diciembre-hundiendo-el-precio-de-su-redmi-note-17-5g.html",
+          "fonte": "Muy Interesante",
+          "data": "2026-12-02T18:45:00.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "Qué es el Consejo de Estado donde se podría incorporar Pedro Sánchez: para qué sirve y cuáles son sus funciones",
+          "link": "https://www.elmundo.es/espana/2026/12/02/6b0febdcfc6c831c688b4574.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-02T10:02:51.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
         }
       ]
     }

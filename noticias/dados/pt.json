@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-02T06:35:07.051Z",
+  "atualizadoEm": "2026-12-03T10:59:52.539Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "O que a Anthropic realmente descobriu sobre a segurança da criptografia na era quântica",
-          "link": "https://olhardigital.com.br/2026/12/01/seguranca/o-que-a-anthropic-realmente-descobriu-sobre-a-seguranca-da-criptografia-na-era-quantica/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-01T22:01:21.000Z",
+          "titulo": "Malware para Android transmite a tela do celular sem que a vítima perceba",
+          "link": "https://tecnoblog.net/noticias/malware-para-android-transmite-a-tela-do-celular-sem-que-a-vitima-perceba/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-02T18:22:42.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Ataque hacker à Estapar compromete dados de cartões e documentos de clientes",
-          "link": "https://olhardigital.com.br/2026/12/01/seguranca/ataque-hacker-a-estapar-compromete-dados-de-cartoes-e-documentos-de-clientes/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-02T01:37:07.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Mais da metade dos donos de PS5 e Xbox jogou GTA 6 na semana de lançamento",
-          "link": "https://canaltech.com.br/games/mais-da-metade-dos-donos-de-ps5-e-xbox-jogou-gta-6-na-semana-de-lancamento/",
+          "titulo": "Xiaomi 18 pode chegar em dezembro com duas câmeras de 200 MP e bateria gigante",
+          "link": "https://canaltech.com.br/smartphone/xiaomi-18-pode-chegar-em-dezembro-com-duas-cameras-de-200-mp-e-bateria-gigante/",
           "fonte": "Canaltech",
-          "data": "2026-12-01T23:20:04.000Z",
+          "data": "2026-12-03T10:43:42.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Jogadores de GTA 6 criam fugas dignas de cinema que nem a Rockstar previu",
-          "link": "https://canaltech.com.br/games/jogadores-de-gta-6-criam-fugas-dignas-de-cinema-que-nem-a-rockstar-previu/",
-          "fonte": "Canaltech",
-          "data": "2026-12-01T22:19:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Banco do Brasil e Google barram 77 mil ligações falsas em uma semana",
-          "link": "https://tecnoblog.net/noticias/banco-do-brasil-e-google-barram-77-mil-ligacoes-falsas-em-uma-semana/",
+          "titulo": "iPhone vai exigir selfie para atualizar sistema e fazer certas compras",
+          "link": "https://tecnoblog.net/noticias/iphone-vai-exigir-selfie-para-atualizar-sistema-e-fazer-certas-compras/",
           "fonte": "Tecnoblog",
-          "data": "2026-12-01T21:02:08.000Z",
+          "data": "2026-12-03T10:33:14.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "REDMI K100 promete alto desempenho e chip Snapdragon de nova geração",
+          "link": "https://canaltech.com.br/smartphone/redmi-k100-promete-alto-desempenho-e-chip-snapdragon-de-nova-geracao/",
+          "fonte": "Canaltech",
+          "data": "2026-12-03T10:08:09.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Resumo do OD: quinta-feira importante para Jensen Huang; ChatGPT muda a internet",
+          "link": "https://olhardigital.com.br/2026/12/03/pro/resumo-do-od-quinta-feira-importante-para-jensen-huang-chatgpt-muda-a-internet/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-03T09:23:47.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "O novo modelo da AWS e o avanço na parceria com a OpenAI",
-          "link": "https://startups.com.br/negocios/o-novo-modelo-da-aws-e-o-avanco-na-parceria-com-a-openai/",
-          "fonte": "Startups",
-          "data": "2026-12-01T21:46:46.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Deal Day do Sebrae registra R$ 218,2 milhõesem intenção de investimento",
-          "link": "https://agenciasebrae.com.br/inovacao-e-tecnologia/deal-day-do-sebrae-registra-r-2182-milhoesem-intencao-de-investimento/",
-          "fonte": "Agência Sebrae",
-          "data": "2026-12-01T21:13:19.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "A receita da Merck para o Brasil fabricar o segundo remédio mais vendido do mundo",
-          "link": "https://neofeed.com.br/negocios/a-receita-da-merck-para-o-brasil-fabricar-o-segundo-remedio-mais-vendido-do-mundo/",
+          "titulo": "Executivo que assume entidade de comunicação empresarial alerta: crise de imagem “dói no bolso”",
+          "link": "https://neofeed.com.br/negocios/executivo-que-assume-entidade-de-comunicacao-empresarial-alerta-crise-de-imagem-doi-no-bolso/",
           "fonte": "NeoFeed",
-          "data": "2026-12-01T21:06:28.000Z",
+          "data": "2026-12-03T10:56:04.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Projeto do Patria para tirar água doce do mar no Chile pode chegar a US$ 1,7 bilhão em investimentos",
-          "link": "https://neofeed.com.br/negocios/projeto-do-patria-para-tirar-agua-doce-do-mar-no-chile-pode-chegar-a-us-17-bilhao-em-investimentos/",
-          "fonte": "NeoFeed",
-          "data": "2026-12-01T21:00:20.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Fundo Amazônia aprova R$ 93,8 milhões para combate a incêndios na região",
-          "link": "https://exame.com/esg/fundo-amazonia-aprova-r-938-milhoes-para-combate-a-incendios-na-regiao/",
+          "titulo": "Franquias faturam R$ 83,3 bilhões no 3º trimestre, alta de 8,8%, aponta ABF",
+          "link": "https://exame.com/negocios/franquias-faturam-r-833-bilhoes-no-3o-trimestre-alta-de-88-aponta-abf/",
           "fonte": "Exame",
-          "data": "2026-12-01T20:02:46.000Z",
+          "data": "2026-12-03T07:26:16.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Ele deixou o Boticário para abrir um salão de beleza na pandemia. Hoje, é dono de quatro franquias",
+          "link": "https://exame.com/negocios/ele-deixou-o-boticario-para-abrir-um-salao-de-beleza-na-pandemia-hoje-e-dono-de-quatro-franquias/",
+          "fonte": "Exame",
+          "data": "2026-12-03T06:06:02.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Primeira rodada do leilão de baterias vira maratona e soma R$ 14,9 bilhões em projetos",
+          "link": "https://neofeed.com.br/negocios/primeira-rodada-do-leilao-de-baterias-vira-maratona-e-soma-r-149-bilhoes-em-projetos/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-03T00:29:04.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "O clima também precisa entrar no seu plano de negócios",
+          "link": "https://startups.com.br/artigo/o-clima-tambem-precisa-entrar-no-seu-plano-de-negocios/",
+          "fonte": "Startups",
+          "data": "2026-12-02T20:30:00.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "PEC da Segurança Pública será promulgada nesta quinta-feira",
-          "link": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira",
+          "titulo": "Relator propõe reduzir maioridade penal de 18 para 16 anos para todos os crimes; votação será no dia 8",
+          "link": "https://www.camara.leg.br/noticias/1325227-relator-propoe-reduzir-maioridade-penal-de-18-para-16-anos-para-todos-os-crimes-votacao-sera-no-dia-8",
           "fonte": "Agência Câmara",
-          "data": "2026-12-01T20:35:00.000Z",
+          "data": "2026-12-02T21:59:00.000Z",
           "fontes": 3
         },
         {
-          "titulo": "Motta elogia escolha de Alckmin para o futuro Ministério da Segurança Pública",
-          "link": "https://www.camara.leg.br/noticias/1324724-motta-elogia-escolha-de-alckmin-para-o-futuro-ministerio-da-seguranca-publica",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-01T20:13:00.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "Lula vai ao velório do ex-presidente do Senado Eunício Oliveira",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-01T15:23:00.000Z",
+          "titulo": "Motta anuncia esforço concentrado na Câmara até recesso: 'ritmo forte para entregar resultados'",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/02/motta-anuncia-esforco-concentrado-na-camara-ate-recesso-ritmo-forte-para-entregar-resultados.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-03T02:18:28.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Diretor da Anvisa responde a processo de violência doméstica e é proibido de se aproximar de mulher",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/02/diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-de-mulher.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-02T06:00:01.000Z",
-          "fontes": 1
+          "titulo": "Instalada comissão mista que vai analisar MP do Imposto Seletivo",
+          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/instalada-comissao-mista-que-vai-analisar-mp-do-imposto-seletivo",
+          "fonte": "Agência Senado",
+          "data": "2026-12-02T23:43:35.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "PF investiga denúncias de que diretor da Anvisa criou esquema para liberar insumos de canetas emagrecedoras",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/02/pf-investiga-denuncias-de-que-diretor-da-anvisa-criou-esquema-para-liberar-insumos-de-canetas-emagrecedoras.ghtml",
+          "titulo": "Lula envia ao Congresso PL sobre empresas ligadas a facções criminosas",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-faccoes-criminosas",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-02T20:10:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Ministério da Justiça faz operação contra pirataria digital em 11 países e bloqueia mais de 2,7 mil sites",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/03/ministerio-da-justica-faz-operacao-contra-pirataria-digital-em-11-paises-e-bloqueia-mais-de-27-mil-sites.ghtml",
           "fonte": "g1",
-          "data": "2026-12-02T05:00:00.000Z",
+          "data": "2026-12-03T10:33:58.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
-          "link": "https://www.dw.com/pt-br/acordo-com-ue-avança-mas-tensões-entre-lula-e-milei-desafiam-mercosul/a-80104866?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
+          "link": "https://www.bbc.com/portuguese/articles/cr7823q6wn15o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-03T09:56:05.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "\"Ouro do Báltico\": Sanções à Rússia pressionam indústria do âmbar",
+          "link": "https://www.dw.com/pt-br/ouro-do-báltico-sanções-à-rússia-pressionam-indústria-do-âmbar/a-80117105?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-01T20:44:00.000Z",
+          "data": "2026-12-02T20:39:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Morre Michael Caine, o cockney que virou ícone do cinema britânico e internacional",
-          "link": "https://www.dw.com/pt-br/morre-michael-caine-o-cockney-que-virou-ícone-do-cinema-britânico-e-internacional/a-80110795?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Queda de drone russo danifica embaixada da Alemanha em Kiev",
+          "link": "https://www.dw.com/pt-br/queda-de-drone-russo-danifica-embaixada-da-alemanha-em-kiev/a-80123335?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-01T20:43:00.000Z",
+          "data": "2026-12-02T18:23:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/idh-global-em-2025-teve-pior-desempenho-excluidos-os-anos-de-pandemia",
+          "titulo": "Papa Leão critica ataques “racistas” contra igrejas palestinas",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-critica-ataques-racistas-contra-igrejas-palestinas",
           "fonte": "Agência Brasil",
-          "data": "2026-12-01T16:22:00.000Z",
+          "data": "2026-12-02T13:18:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "ONU: Brasil sobe duas posições no ranking do IDH",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-sobe-duas-posicoes-no-ranking-do-idh",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-01T14:04:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Angola reforça diplomacia de paz ao completar meio século nas Nações Unidas",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855045",
+          "titulo": "Guiné-Bissau em rota atlântica com mais de 870 mortes em naufrágio somente em 2026",
+          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855055",
           "fonte": "ONU News",
-          "data": "2026-12-01T12:00:00.000Z",
+          "data": "2026-12-02T12:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "“Nunca parou de aprender e ensinar”: sucessor de Buffett publica carta de despedida",
-          "link": "https://www.infomoney.com.br/mercados/nunca-parou-de-aprender-e-ensinar-sucessor-de-buffett-publica-carta-de-despedida/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-02T00:31:23.000Z",
+          "titulo": "Saque-aniversário do FGTS: Caixa libera calendário de 2027; veja datas",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/03/saque-aniversario-do-fgts-caixa-libera-calendario-de-2027-veja-datas.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-03T03:00:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Petrobras reajusta preço médio do querosene de aviação em 0,8%",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/petrobras-reajusta-preco-medio-do-querosene-de-aviacao-em-08",
+          "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+          "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-03T10:57:12.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "CPFL (CPFE3) vence leilão com projeto de armazenamento e receita anual de R$ 74 mi",
+          "link": "https://www.infomoney.com.br/mercados/cpfl-cpfe3-vence-leilao-com-projeto-de-armazenamento-e-receita-anual-de-r-74-mi/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-03T10:47:20.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/03/efeito-trabuco-por-que-economistas-estao-mais-otimistas-com-a-economia-apesar-da-queda-do-pib.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-03T08:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Durigan dividirá com Trabuco decisões sobre nova PEC fiscal",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal",
           "fonte": "Agência Brasil",
-          "data": "2026-12-01T13:44:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Calendário de dezembro 2026: veja datas de pagamento do INSS, Bolsa Família, pé-de-meia e mais",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/02/calendario-de-dezembro-2026.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-02T03:00:02.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Testamento de Warren Buffett deixa 0,5% da fortuna para herdeiros, que ainda dividirão quantia bilionária",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/02/heranca-warren-buffett.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-02T03:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Por que Warren Buffett nunca trocou a casa que comprou em 1958",
-          "link": "https://www.infomoney.com.br/mercados/por-que-buffett-ainda-vive-em-casa-de-us-13-mi-que-comprou-em-1958/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-02T00:17:24.000Z",
+          "data": "2026-12-02T20:25:00.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Fala AI: IA da Anthropic encontra fragilidades em criptografias avançadas; e agora?",
-          "link": "https://olhardigital.com.br/2026/12/01/colunistas/fala-ai-ia-da-anthropic-encontra-fragilidades-em-criptografias-avancadas-e-agora/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-02T01:21:17.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "O que é a Berkshire Hathaway, empresa que Buffett transformou em um império de US$ 1 trilhão",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/01/o-que-e-a-berkshire-hathaway.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-01T23:44:54.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "Motorola confirma 21 celulares que vão receber a nova IA Qira; o seu está na lista?",
-          "link": "https://canaltech.com.br/apps/motorola-confirma-21-celulares-que-vao-receber-a-nova-ia-qira-o-seu-esta-na-lista/",
-          "fonte": "Canaltech",
-          "data": "2026-12-01T20:31:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Entenda como o leilão de baterias pode beneficiar a energia renovável",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-como-o-leilao-de-baterias-pode-beneficiar-energia-renovavel",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-01T19:01:00.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "Como os satélites geoestacionários se mantêm em uma posição fixa, sem caírem na Terra ou escaparem para o Universo?",
-          "link": "https://super.abril.com.br/coluna/oraculo/como-os-satelites-geoestacionarios-se-mantem-em-uma-posicao-fixa-sem-cairem-na-terra-ou-escaparem-para-o-universo/",
+          "titulo": "Prefeito de Nova York cita Curitiba como inspiração de planejamento urbano",
+          "link": "https://super.abril.com.br/sociedade/prefeito-de-nova-york-cita-curitiba-como-inspiracao-de-planejamento-urbano/",
           "fonte": "Superinteressante",
-          "data": "2026-12-01T17:00:46.000Z",
+          "data": "2026-12-03T10:00:01.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Entenda as mudanças propostas pelo Senado para a Lei das Estatais; votação deve ser nesta quinta",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/03/entenda-as-mudancas-propostas-pelo-senado-para-a-lei-das-estatais-votacao-deve-ser-nesta-quinta.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-03T03:00:00.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "A parceria entre China e MST no setor de maquinário agrícola",
+          "link": "https://www.nexojornal.com.br/externo/2026/12/02/mst-parceria-china-agricultura-familiar-maquinario-agricola",
+          "fonte": "Nexo",
+          "data": "2026-12-03T00:04:37.000Z",
+          "fontes": 1,
+          "tema": "politica-internacional"
+        },
+        {
+          "titulo": "O que se sabe sobre o suposto teste de arma espacial da China",
+          "link": "https://canaltech.com.br/ciencia-e-espaco/o-que-se-sabe-sobre-o-suposto-teste-de-arma-espacial-da-china/",
+          "fonte": "Canaltech",
+          "data": "2026-12-02T21:00:09.000Z",
           "fontes": 1,
           "tema": "tecnologia"
+        },
+        {
+          "titulo": "Empresa vende remédio de emagrecimento em forma de chocolate",
+          "link": "https://super.abril.com.br/ciencia/empresa-vende-droga-de-emagrecimento-em-forma-de-chocolate/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-02T21:00:07.000Z",
+          "fontes": 1,
+          "tema": "negocios"
         }
       ]
     }
