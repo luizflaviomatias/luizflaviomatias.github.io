@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-03T10:59:52.539Z",
+  "atualizadoEm": "2026-12-04T17:44:21.465Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Malware para Android transmite a tela do celular sem que a vítima perceba",
-          "link": "https://tecnoblog.net/noticias/malware-para-android-transmite-a-tela-do-celular-sem-que-a-vitima-perceba/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-02T18:22:42.000Z",
+          "titulo": "Justiça libera lives do Discord no Brasil sob vigilância policial e multa milionária",
+          "link": "https://canaltech.com.br/mercado/justica-libera-lives-do-discord-no-brasil-sob-vigilancia-policial-e-multa-milionaria/",
+          "fonte": "Canaltech",
+          "data": "2026-12-04T17:03:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Xiaomi 18 pode chegar em dezembro com duas câmeras de 200 MP e bateria gigante",
-          "link": "https://canaltech.com.br/smartphone/xiaomi-18-pode-chegar-em-dezembro-com-duas-cameras-de-200-mp-e-bateria-gigante/",
+          "titulo": "Câmara aprova PL que permite regulação das Big Techs no Brasil",
+          "link": "https://canaltech.com.br/mercado/camara-aprova-pl-que-permite-regulacao-das-big-techs-no-brasil/",
           "fonte": "Canaltech",
-          "data": "2026-12-03T10:43:42.000Z",
-          "fontes": 1
+          "data": "2026-12-04T13:10:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "iPhone vai exigir selfie para atualizar sistema e fazer certas compras",
-          "link": "https://tecnoblog.net/noticias/iphone-vai-exigir-selfie-para-atualizar-sistema-e-fazer-certas-compras/",
+          "titulo": "Sony vai vender PlayStation 5 recondicionado nos EUA",
+          "link": "https://tecnoblog.net/noticias/sony-vai-vender-playstation-5-recondicionado-nos-eua/",
           "fonte": "Tecnoblog",
-          "data": "2026-12-03T10:33:14.000Z",
+          "data": "2026-12-04T17:32:45.000Z",
           "fontes": 1
         },
         {
-          "titulo": "REDMI K100 promete alto desempenho e chip Snapdragon de nova geração",
-          "link": "https://canaltech.com.br/smartphone/redmi-k100-promete-alto-desempenho-e-chip-snapdragon-de-nova-geracao/",
-          "fonte": "Canaltech",
-          "data": "2026-12-03T10:08:09.000Z",
+          "titulo": "Lembra das conexões FireWire? Elas estão sendo “largadas” pelo Windows",
+          "link": "https://tecnoblog.net/noticias/lembra-das-conexoes-firewire-elas-estao-sendo-largadas-pelo-windows/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-04T17:13:36.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Resumo do OD: quinta-feira importante para Jensen Huang; ChatGPT muda a internet",
-          "link": "https://olhardigital.com.br/2026/12/03/pro/resumo-do-od-quinta-feira-importante-para-jensen-huang-chatgpt-muda-a-internet/",
+          "titulo": "Logitech G anuncia novos mouses, teclado e headset da linha PRO no Brasil",
+          "link": "https://olhardigital.com.br/2026/12/04/games-e-consoles/logitech-g-linha-pro-novos-perifericos-brasil/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-03T09:23:47.000Z",
+          "data": "2026-12-04T17:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Executivo que assume entidade de comunicação empresarial alerta: crise de imagem “dói no bolso”",
-          "link": "https://neofeed.com.br/negocios/executivo-que-assume-entidade-de-comunicacao-empresarial-alerta-crise-de-imagem-doi-no-bolso/",
+          "titulo": "BC, BRB e, agora, FGC: o efeito dominó das relações de Daniel Vorcaro no sistema financeiro",
+          "link": "https://neofeed.com.br/negocios/bc-brb-e-agora-fgc-o-efeito-domino-das-relacoes-de-daniel-vorcaro-no-sistema-financeiro/",
           "fonte": "NeoFeed",
-          "data": "2026-12-03T10:56:04.000Z",
+          "data": "2026-12-04T17:29:59.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Franquias faturam R$ 83,3 bilhões no 3º trimestre, alta de 8,8%, aponta ABF",
-          "link": "https://exame.com/negocios/franquias-faturam-r-833-bilhoes-no-3o-trimestre-alta-de-88-aponta-abf/",
-          "fonte": "Exame",
-          "data": "2026-12-03T07:26:16.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Ele deixou o Boticário para abrir um salão de beleza na pandemia. Hoje, é dono de quatro franquias",
-          "link": "https://exame.com/negocios/ele-deixou-o-boticario-para-abrir-um-salao-de-beleza-na-pandemia-hoje-e-dono-de-quatro-franquias/",
-          "fonte": "Exame",
-          "data": "2026-12-03T06:06:02.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Primeira rodada do leilão de baterias vira maratona e soma R$ 14,9 bilhões em projetos",
-          "link": "https://neofeed.com.br/negocios/primeira-rodada-do-leilao-de-baterias-vira-maratona-e-soma-r-149-bilhoes-em-projetos/",
-          "fonte": "NeoFeed",
-          "data": "2026-12-03T00:29:04.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "O clima também precisa entrar no seu plano de negócios",
-          "link": "https://startups.com.br/artigo/o-clima-tambem-precisa-entrar-no-seu-plano-de-negocios/",
+          "titulo": "Tullio Christianini assume como Diretor Comercial da Skyone",
+          "link": "https://startups.com.br/danca-das-cadeiras/tullio-christianini-assume-como-diretor-comercial-da-skyone/",
           "fonte": "Startups",
-          "data": "2026-12-02T20:30:00.000Z",
+          "data": "2026-12-04T17:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "A BMP tentava se reconstruir. O Banco Central decidiu pela liquidação",
+          "link": "https://neofeed.com.br/negocios/a-bmp-tentava-se-reconstruir-o-banco-central-decidiu-pela-liquidacao/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-04T16:24:39.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Baseten faz série G e salta de US$ 11B a US$ 30B de valuation em seis meses",
+          "link": "https://startups.com.br/negocios/inteligencia-artificial/baseten-faz-serie-g-e-salta-de-us-11b-a-us-30b-de-valuation-em-seis-meses/",
+          "fonte": "Startups",
+          "data": "2026-12-04T15:02:13.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Primavera Sound 2026 terá drinques exclusivos de Hennessy e Jim Beam; veja o que beber",
+          "link": "https://exame.com/marketing/primavera-sound-2026-tera-drinques-exclusivos-de-hennessy-e-jim-beam-veja-o-que-beber/",
+          "fonte": "Exame",
+          "data": "2026-12-04T13:46:59.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Relator propõe reduzir maioridade penal de 18 para 16 anos para todos os crimes; votação será no dia 8",
-          "link": "https://www.camara.leg.br/noticias/1325227-relator-propoe-reduzir-maioridade-penal-de-18-para-16-anos-para-todos-os-crimes-votacao-sera-no-dia-8",
+          "titulo": "Câmara aprova PEC para estabelecer primeira infância como prioridade no Brasil",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/04/camara-aprova-pec-para-estabelecer-primeira-infancia-como-prioridade-no-brasil.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-04T16:59:31.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Lei flexibiliza férias escolares durante a Copa do Mundo Feminina de Futebol",
+          "link": "https://www.camara.leg.br/noticias/1326022-lei-flexibiliza-ferias-escolares-durante-a-copa-do-mundo-feminina-de-futebol",
           "fonte": "Agência Câmara",
-          "data": "2026-12-02T21:59:00.000Z",
-          "fontes": 3
+          "data": "2026-12-04T16:36:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Motta anuncia esforço concentrado na Câmara até recesso: 'ritmo forte para entregar resultados'",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/02/motta-anuncia-esforco-concentrado-na-camara-ate-recesso-ritmo-forte-para-entregar-resultados.ghtml",
+          "titulo": "Lula publica MP que cria Ministério da Segurança Pública e transfere Abin para a Justiça",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-publica-mp-que-cria-ministerio-da-seguranca-publica-e-transfere-abin-para-a-justica.ghtml",
           "fonte": "g1",
-          "data": "2026-12-03T02:18:28.000Z",
+          "data": "2026-12-04T10:58:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Instalada comissão mista que vai analisar MP do Imposto Seletivo",
-          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/instalada-comissao-mista-que-vai-analisar-mp-do-imposto-seletivo",
-          "fonte": "Agência Senado",
-          "data": "2026-12-02T23:43:35.000Z",
+          "titulo": "Motta comemora aprovação do projeto de lei dos mercados digitais",
+          "link": "https://www.camara.leg.br/noticias/1325930-motta-comemora-aprovacao-do-projeto-de-lei-dos-mercados-digitais",
+          "fonte": "Agência Câmara",
+          "data": "2026-12-03T23:15:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Lula envia ao Congresso PL sobre empresas ligadas a facções criminosas",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-faccoes-criminosas",
+          "titulo": "Congresso promulga Emenda com novo pacto federativo para a segurança",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca",
           "fonte": "Agência Brasil",
-          "data": "2026-12-02T20:10:00.000Z",
+          "data": "2026-12-03T16:04:00.000Z",
           "fontes": 2
-        },
-        {
-          "titulo": "Ministério da Justiça faz operação contra pirataria digital em 11 países e bloqueia mais de 2,7 mil sites",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/03/ministerio-da-justica-faz-operacao-contra-pirataria-digital-em-11-paises-e-bloqueia-mais-de-27-mil-sites.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-03T10:33:58.000Z",
-          "fontes": 1
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
-          "link": "https://www.bbc.com/portuguese/articles/cr7823q6wn15o?at_medium=RSS&at_campaign=rss",
+          "titulo": "'Faltam superlativos para descrevê-lo': o fenômeno El Niño de 2026 torna-se o mais forte já registrado, segundo a ONU",
+          "link": "https://www.bbc.com/portuguese/articles/c5x2wgnlyl4ko?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-03T09:56:05.000Z",
-          "fontes": 1
+          "data": "2026-12-04T17:11:45.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "\"Ouro do Báltico\": Sanções à Rússia pressionam indústria do âmbar",
-          "link": "https://www.dw.com/pt-br/ouro-do-báltico-sanções-à-rússia-pressionam-indústria-do-âmbar/a-80117105?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Creta no limite: ilha grega enfrenta fluxo recorde de refugiados",
+          "link": "https://www.dw.com/pt-br/creta-no-limite-ilha-grega-enfrenta-fluxo-recorde-de-refugiados/a-80142450?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-02T20:39:00.000Z",
+          "data": "2026-12-04T16:55:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Queda de drone russo danifica embaixada da Alemanha em Kiev",
-          "link": "https://www.dw.com/pt-br/queda-de-drone-russo-danifica-embaixada-da-alemanha-em-kiev/a-80123335?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump",
+          "link": "https://www.dw.com/pt-br/não-gostei-das-eleições-no-brasil-mas-gosto-do-lula-diz-trump/a-80144763?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-02T18:23:00.000Z",
+          "data": "2026-12-04T16:28:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Papa Leão critica ataques “racistas” contra igrejas palestinas",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-critica-ataques-racistas-contra-igrejas-palestinas",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-02T13:18:00.000Z",
+          "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
+          "link": "https://www.bbc.com/portuguese/articles/c6vg2plxwnzzo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-04T12:13:48.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Guiné-Bissau em rota atlântica com mais de 870 mortes em naufrágio somente em 2026",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855055",
+          "titulo": "Relatório da ONU diz que cura para aumento da solidão pode estar na natureza",
+          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855077",
           "fonte": "ONU News",
-          "data": "2026-12-02T12:00:00.000Z",
+          "data": "2026-12-04T12:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Saque-aniversário do FGTS: Caixa libera calendário de 2027; veja datas",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/03/saque-aniversario-do-fgts-caixa-libera-calendario-de-2027-veja-datas.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-03T03:00:00.000Z",
+          "titulo": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
+          "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-04T16:50:49.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-03T10:57:12.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "CPFL (CPFE3) vence leilão com projeto de armazenamento e receita anual de R$ 74 mi",
-          "link": "https://www.infomoney.com.br/mercados/cpfl-cpfe3-vence-leilao-com-projeto-de-armazenamento-e-receita-anual-de-r-74-mi/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-03T10:47:20.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/03/efeito-trabuco-por-que-economistas-estao-mais-otimistas-com-a-economia-apesar-da-queda-do-pib.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-03T08:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Durigan dividirá com Trabuco decisões sobre nova PEC fiscal",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal",
+          "titulo": "IBGE: pobreza atinge menor valor da série histórica",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
           "fonte": "Agência Brasil",
-          "data": "2026-12-02T20:25:00.000Z",
+          "data": "2026-12-04T13:47:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial após saída de Klaus Schwab",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/04/presidente-forum-economico-mundial.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-04T17:37:36.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Desafio para a Previdência: pirâmide etária do Brasil assume forma de barril",
+          "link": "https://www.infomoney.com.br/economia/desafio-para-a-previdencia-piramide-etaria-do-brasil-assume-forma-de-barril/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-04T17:22:24.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "O trisal de Warren Buffett: bilionário dividiu a vida com duas mulheres por décadas; entenda",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/04/buffett-trisal.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-04T15:57:24.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Prefeito de Nova York cita Curitiba como inspiração de planejamento urbano",
-          "link": "https://super.abril.com.br/sociedade/prefeito-de-nova-york-cita-curitiba-como-inspiracao-de-planejamento-urbano/",
-          "fonte": "Superinteressante",
-          "data": "2026-12-03T10:00:01.000Z",
+          "titulo": "Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal?",
+          "link": "https://www.infomoney.com.br/mercados/exterior-pode-ajudar-o-ibovespa-em-meio-a-volatilidade-do-mercado-com-fiscal/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-04T16:45:06.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "economia"
         },
         {
-          "titulo": "Entenda as mudanças propostas pelo Senado para a Lei das Estatais; votação deve ser nesta quinta",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/03/entenda-as-mudancas-propostas-pelo-senado-para-a-lei-das-estatais-votacao-deve-ser-nesta-quinta.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-03T03:00:00.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "A parceria entre China e MST no setor de maquinário agrícola",
-          "link": "https://www.nexojornal.com.br/externo/2026/12/02/mst-parceria-china-agricultura-familiar-maquinario-agricola",
-          "fonte": "Nexo",
-          "data": "2026-12-03T00:04:37.000Z",
+          "titulo": "O que há por trás do alerta de Israel sobre armas químicas no Irã?",
+          "link": "https://www.dw.com/pt-br/o-que-há-por-trás-do-alerta-de-israel-sobre-armas-químicas-no-irã/a-80140035?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-04T14:06:00.000Z",
           "fontes": 1,
           "tema": "politica-internacional"
         },
         {
-          "titulo": "O que se sabe sobre o suposto teste de arma espacial da China",
-          "link": "https://canaltech.com.br/ciencia-e-espaco/o-que-se-sabe-sobre-o-suposto-teste-de-arma-espacial-da-china/",
-          "fonte": "Canaltech",
-          "data": "2026-12-02T21:00:09.000Z",
+          "titulo": "Como funciona o taser? A tecnologia por trás da arma de choque policial",
+          "link": "https://super.abril.com.br/mundo-estranho/como-funciona-o-taser-a-tecnologia-por-tras-da-arma-de-choque-policial/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-04T09:00:34.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Empresa vende remédio de emagrecimento em forma de chocolate",
-          "link": "https://super.abril.com.br/ciencia/empresa-vende-droga-de-emagrecimento-em-forma-de-chocolate/",
-          "fonte": "Superinteressante",
-          "data": "2026-12-02T21:00:07.000Z",
+          "titulo": "Por que quase nada mudou 6 meses após classificação do PCC e CV como terroristas pelos EUA",
+          "link": "https://www.bbc.com/portuguese/articles/ck879lqpyrgpo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-04T08:45:24.000Z",
           "fontes": 1,
-          "tema": "negocios"
+          "tema": "politica-internacional"
+        },
+        {
+          "titulo": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
+          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-04T08:00:00.000Z",
+          "fontes": 1,
+          "tema": "economia"
         }
       ]
     }
