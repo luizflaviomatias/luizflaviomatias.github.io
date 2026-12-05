@@ -1,29 +1,36 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-04T17:44:21.465Z",
+  "atualizadoEm": "2026-12-05T17:45:43.433Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Una mujer de EEUU empaquetó sin querer a su gato mientras preparaba un envío de Amazon. El animal acabó viajando casi 1.000 km",
-          "link": "https://www.xataka.com/magnet/mujer-eeuu-empaqueto-querer-a-su-gato-preparaba-envio-amazon-animal-acabo-viajando-casi-1-000-km",
+          "titulo": "En 1993, un científico de la NASA inventó un sensor para las cámaras espaciales, hoy en día todos lo llevamos en nuestros móviles",
+          "link": "https://www.xataka.com/espacio/1993-cientifico-nasa-invento-sensor-para-camaras-espaciales-hoy-dia-todos-llevamos-nuestros-moviles",
           "fonte": "Xataka",
-          "data": "2026-12-04T16:00:00.000Z",
+          "data": "2026-12-05T17:32:24.000Z",
           "fontes": 1
         },
         {
-          "titulo": "En mitad de la carrera por la IA, Mistral ha pasado 12 millones de horas estrellando coches contra un muro. Y tiene sentido",
-          "link": "https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido",
+          "titulo": "El gran enemigo de Marvel y Star wars está claro: están obsesionadas con sus propios pasados",
+          "link": "https://www.xataka.com/opinion/gran-enemigo-marvel-star-wars-esta-claro-estan-obsesionadas-sus-propios-pasados",
           "fonte": "Xataka",
-          "data": "2026-12-04T15:15:12.000Z",
+          "data": "2026-12-05T17:00:27.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Esto es lo único que tienes que ver para entender ‘Avengers: Doomsday’, según los hermanos Russo",
-          "link": "https://hipertextual.com/cine-television/lo-unico-que-debes-ver-antes-avengers-doomsday-hermanos-russo/",
+          "titulo": "‘El ser querido’ ya llegó a streaming y te decimos en qué plataforma la puedes ver ahora mismo",
+          "link": "https://hipertextual.com/cine-television/el-ser-querido-ya-llego-a-streaming-y-te-decimos-en-que-plataforma-la-puedes-ver-ahora-mismo/",
           "fonte": "Hipertextual",
-          "data": "2026-12-04T15:13:32.000Z",
+          "data": "2026-12-05T17:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Esta rarísima película de acción con Hugh Jackman ya llegó a Movistar+ y te contamos por qué deberías verla",
+          "link": "https://hipertextual.com/cine-television/esta-rarisima-pelicula-de-accion-con-hugh-jackman-ya-llego-a-movistar-y-te-contamos-por-que-deberias-verla/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-05T15:00:00.000Z",
           "fontes": 1
         },
         {
@@ -31,13 +38,6 @@
           "link": "https://elpais.com/tecnologia/2026-12-04/el-gobierno-de-ee-uu-pide-a-las-grandes-empresas-de-ia-que-pausen-su-investigacion-en-criptografia.html",
           "fonte": "El País",
           "data": "2026-12-04T11:26:57.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
-          "link": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
-          "fonte": "El País",
-          "data": "2026-12-04T04:30:01.000Z",
           "fontes": 1
         }
       ]
@@ -53,31 +53,31 @@
           "fontes": 2
         },
         {
-          "titulo": "Amancio Ortega supera a Bernard Arnault como la mayor fortuna de Europa",
-          "link": "https://www.expansion.com/empresas/2026/12/04/amancio-ortega-supera-bernard-arnault-mayor-fortuna-europa.html",
-          "fonte": "Expansión",
-          "data": "2026-12-04T16:18:16.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El Santander ajusta su reporte financiero tras la compra de Webster y coloca en el área de ‘retail’ parte del negocio de Openbank",
-          "link": "https://cincodias.elpais.com/companias/2026-12-04/el-santander-ajusta-su-reporte-financiero-tras-la-compra-de-webster-y-coloca-en-el-area-de-retail-parte-del-negocio-de-openbank.html",
+          "titulo": "Álvaro Sánchez, consejero delegado de Integrasys: “Es importante que España llegue al 5% del PIB en defensa para posicionarse bien”",
+          "link": "https://cincodias.elpais.com/companias/2026-12-05/alvaro-sanchez-consejero-delegado-de-integrasys-es-importante-que-espana-llegue-al-5-del-pib-en-defensa-para-posicionarse-bien.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-04T15:54:05.000Z",
+          "data": "2026-12-05T04:45:01.000Z",
           "fontes": 1
         },
         {
-          "titulo": "MatHolding se hace con el líder mundial de riego Netafim por 775 millones de euros",
-          "link": "https://www.expansion.com/catalunya/2026/12/04/matholding-lider-mundial-riego-netafim-775-millones-euros.html",
+          "titulo": "Vass revisa su estrategia y aparca las compras",
+          "link": "https://www.expansion.com/tecnologia/2026/12/05/vass-revisa-estrategia-aparca-compras.html",
           "fonte": "Expansión",
-          "data": "2026-12-04T15:49:51.000Z",
+          "data": "2026-12-04T23:03:38.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Los centros de datos de Google en Arabia Saudí compran cobertura frente a la violencia política",
-          "link": "https://www.expansion.com/economia/financial-times/2026/12/04/centros-datos-google-arabia-saudi-compran-cobertura-frente-violencia-politica.html",
+          "titulo": "Las cotizadas ganan un récord de 67.700 millones y crecen un 9%",
+          "link": "https://www.expansion.com/empresas/2026/12/05/cotizadas-ganan-record-67-700-millones-crecen-9.html",
           "fonte": "Expansión",
-          "data": "2026-12-04T13:42:13.000Z",
+          "data": "2026-12-04T23:02:34.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Cómo se gestiona una coalición de gobierno: lo que la política tiene que aprender de la empresa a la hora de negociar",
+          "link": "https://elpais.com/economia/negocios/2026-12-05/como-se-gestiona-una-coalicion-de-gobierno-lo-que-la-politica-tiene-que-aprender-de-la-empresa-a-la-hora-de-negociar.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-05T04:30:00.000Z",
           "fontes": 1
         }
       ]
@@ -86,10 +86,10 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "El material incautado por la Policía al hacker Alcasec y a un colaborador de 'El Hormiguero'",
-          "link": "https://www.abc.es/espana/material-incautado-policia-hacker-alcasec-colaborador-hormiguero-20261204174515-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-04T17:24:18.000Z",
+          "titulo": "Belarra convoca para marzo un congreso de Podemos: dejará el liderazgo y no será candidata a la Comunidad de Madrid",
+          "link": "https://www.elmundo.es/espana/2026/12/04/6b12b1abe4d4d8b53f8b45bf.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-04T19:43:37.000Z",
           "fontes": 3
         },
         {
@@ -100,24 +100,24 @@
           "fontes": 3
         },
         {
-          "titulo": "El Tribunal de Cuentas rechaza validar las cuentas de Vox por limitaciones que no dejan ver su situación financiera",
-          "link": "https://www.abc.es/espana/tribunal-cuentas-rechaza-validar-cuentas-vox-limitaciones-20261204080853-nt.html",
+          "titulo": "Josele Aguilar, el único peón del PSOE de Andalucía en la gestora para suceder a Pedro Sánchez",
+          "link": "https://www.abc.es/espana/andalucia/josele-aguilar-unico-peon-psoe-andalucia-gestora-20261205174443-nts.html",
           "fonte": "ABC",
-          "data": "2026-12-04T17:36:42.000Z",
+          "data": "2026-12-05T16:44:44.000Z",
           "fontes": 2
         },
         {
-          "titulo": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO en el 'caso Cloacas'",
-          "link": "https://www.elmundo.es/espana/2026/12/04/6b12bfd7e85ecefe4f8b459b.html",
+          "titulo": "Regresa a España el joven catalán detenido por la policía migratoria de Estados Unidos",
+          "link": "https://www.abc.es/espana/cataluna/regresa-espana-joven-catalan-detenido-policia-migratoria-20261205174035-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-05T16:40:36.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "La Audiencia Nacional considera \"incomprensible\" la versión de Zapatero sobre las joyas y rechaza el recurso que pedía consultar a Arabia Saudí",
+          "link": "https://www.elmundo.es/espana/2026/12/04/6b12df55fdddff0a198b457d.html",
           "fonte": "El Mundo",
-          "data": "2026-12-04T13:34:06.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
-          "fonte": "El País",
-          "data": "2026-12-04T13:24:12.000Z",
+          "data": "2026-12-04T15:51:42.000Z",
           "fontes": 2
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Adif concluye la reforma de la línea Madrid-Sevilla en Urda, pero no se compromete con una fecha de reapertura",
-          "link": "https://elpais.com/economia/2026-12-03/adif-concluye-la-reforma-de-la-linea-madrid-sevilla-en-urda-pero-no-se-compromete-con-una-fecha-de-reapertura.html",
+          "titulo": "¿Volar volverá a ser solo para ricos? Las aerolíneas suben los precios de los billetes (y no solo por el encarecimiento del combustible)",
+          "link": "https://elpais.com/economia/negocios/2026-12-05/volar-volvera-a-ser-solo-para-ricos-las-aerolineas-suben-los-precios-de-los-billetes-y-no-solo-por-el-encarecimiento-del-combustible.html",
           "fonte": "El País",
-          "data": "2026-12-03T17:25:33.000Z",
-          "fontes": 2
+          "data": "2026-12-05T16:45:00.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "El empleo se estanca en EEUU y se pierden 6.000 puestos de trabajo en noviembre",
-          "link": "https://www.eldiario.es/economia/empleo-estanca-eeuu-pierden-6-000-puestos-trabajo-noviembre_1_13717476.html",
+          "titulo": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
+          "link": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
+          "fonte": "El País",
+          "data": "2026-12-05T14:54:39.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "La derecha prepara la venta de paquetes del Estado en el Ibex con 50 de sus consejeros y directivos en el punto de mira",
+          "link": "https://www.eldiario.es/economia/derecha-prepara-venta-paquetes-ibex-50-consejeros-directivos-punto-mira_1_13711912.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-04T13:59:40.000Z",
+          "data": "2026-12-04T21:14:51.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Los turistas británicos y estadounidenses alegran las cuentas de las hoteleras en el cierre de 2026",
-          "link": "https://cincodias.elpais.com/economia/2026-12-04/los-turistas-britanicos-y-estadounidenses-alegran-las-cuentas-de-las-hoteleras-en-el-cierre-de-2026.html",
-          "fonte": "El País",
-          "data": "2026-12-04T12:41:23.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "La crisis de vivienda mata y las personas migrantes, sorpresa, no son los culpables sino las víctimas",
-          "link": "https://www.eldiario.es/economia/una-casa-para-vivir/crisis-vivienda-mata-personas-migrantes-sorpresa-no-son-culpables-victimas_132_13716588.html",
+          "titulo": "El Foro Económico de Davos elige a Christine Lagarde como su nueva presidenta",
+          "link": "https://www.eldiario.es/economia/foro-economico-davos-elige-christine-lagarde-nueva-presidenta_1_13718303.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-04T11:17:14.000Z",
+          "data": "2026-12-04T18:22:54.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Esta es la diferencia entre un fondo indexado y un fondo gestionado activamente",
-          "link": "https://elpais.com/economia/branded/ya-sabes-de-inversion/2026-12-04/esta-es-la-diferencia-entre-un-fondo-indexado-y-un-fondo-gestionado-activamente.html",
+          "titulo": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
+          "link": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
           "fonte": "El País",
-          "data": "2026-12-04T11:53:40.000Z",
+          "data": "2026-12-05T11:00:18.000Z",
           "fontes": 1
         }
       ]
@@ -166,28 +166,28 @@
       "id": "curiosidades",
       "itens": [
         {
+          "titulo": "La participación, calle a calle: ¿en qué barrio subió más y a quién benefició?",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/la-participacion-calle-a-calle-en-que-barrio-subio-mas-y-a-quien-beneficio.html",
+          "fonte": "El País",
+          "data": "2026-12-05T04:30:01.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "El alivio de Jordi Pujol ante una sentencia que exime a la familia de corrupción: “¿Así que estoy absuelto?”",
+          "link": "https://elpais.com/espana/catalunya/2026-12-05/el-alivio-de-jordi-pujol-ante-una-sentencia-que-exime-a-la-familia-de-corrupcion-asi-que-estoy-absuelto.html",
+          "fonte": "El País",
+          "data": "2026-12-05T04:30:01.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
           "titulo": "La Head Coello Pro baja de precio como nunca y pone al alcance de todos la pala del número 1",
           "link": "https://muyinteresante.okdiario.com/bazar/la-head-coello-pro-baja-de-precio-como-nunca-y-pone-al-alcance-de-todos-la-pala-del-numero-1.html",
           "fonte": "Muy Interesante",
           "data": "2026-12-04T17:00:00.000Z",
           "fontes": 1,
           "tema": "economia"
-        },
-        {
-          "titulo": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
-          "link": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
-          "fonte": "El País",
-          "data": "2026-12-04T11:42:02.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "\"¿Podemos estar de acuerdo en que no se debe masacrar a niños?\": Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados en entrevista con BBC Mundo",
-          "link": "https://www.bbc.com/mundo/articles/cm4gn4pqxx45o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC Mundo",
-          "data": "2026-12-04T11:28:33.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
         },
         {
           "titulo": "Arqueólogos realizan un hallazgo histórico en un campamento en Alaska: podría albergar la \"vivienda\" más antigua de Norteamérica",
