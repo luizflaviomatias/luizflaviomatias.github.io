@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-05T17:45:43.433Z",
+  "atualizadoEm": "2026-12-06T17:40:03.506Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "En 1993, un científico de la NASA inventó un sensor para las cámaras espaciales, hoy en día todos lo llevamos en nuestros móviles",
-          "link": "https://www.xataka.com/espacio/1993-cientifico-nasa-invento-sensor-para-camaras-espaciales-hoy-dia-todos-llevamos-nuestros-moviles",
+          "titulo": "Los Pirineos esconden mucha más agua de la que aparece en los mapas: acabamos de descubrir cuántos lagos y charcas hay",
+          "link": "https://www.xataka.com/ecologia-y-naturaleza/pirineos-esconden-mucha-agua-que-aparece-mapas-acabamos-descubrir-cuantos-lagos-charcas-hay",
           "fonte": "Xataka",
-          "data": "2026-12-05T17:32:24.000Z",
+          "data": "2026-12-06T17:30:21.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El gran enemigo de Marvel y Star wars está claro: están obsesionadas con sus propios pasados",
-          "link": "https://www.xataka.com/opinion/gran-enemigo-marvel-star-wars-esta-claro-estan-obsesionadas-sus-propios-pasados",
+          "titulo": "Se suponía que la vivienda protegida debía democratizar el mercado. En Almería ya es tan cara que hay familias renunciando",
+          "link": "https://www.xataka.com/magnet/se-suponia-que-vivienda-protegida-debia-democratizar-mercado-almeria-cara-que-hay-familias-renunciando",
           "fonte": "Xataka",
-          "data": "2026-12-05T17:00:27.000Z",
+          "data": "2026-12-06T17:00:25.000Z",
           "fontes": 1
         },
         {
-          "titulo": "‘El ser querido’ ya llegó a streaming y te decimos en qué plataforma la puedes ver ahora mismo",
-          "link": "https://hipertextual.com/cine-television/el-ser-querido-ya-llego-a-streaming-y-te-decimos-en-que-plataforma-la-puedes-ver-ahora-mismo/",
+          "titulo": "Todo lo que debes recordar antes de ver el final de la saga ‘Dune’",
+          "link": "https://hipertextual.com/cine-television/todo-lo-que-debes-recordar-antes-de-ver-el-final-de-la-saga-dune/",
           "fonte": "Hipertextual",
-          "data": "2026-12-05T17:00:00.000Z",
+          "data": "2026-12-06T17:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Esta rarísima película de acción con Hugh Jackman ya llegó a Movistar+ y te contamos por qué deberías verla",
-          "link": "https://hipertextual.com/cine-television/esta-rarisima-pelicula-de-accion-con-hugh-jackman-ya-llego-a-movistar-y-te-contamos-por-que-deberias-verla/",
+          "titulo": "3 razones para ver la nueva versión de ‘Orgullo y prejuicio’ de Netflix",
+          "link": "https://hipertextual.com/cine-television/3-razones-para-ver-la-nueva-version-de-orgullo-y-prejuicio-de-netflix/",
           "fonte": "Hipertextual",
-          "data": "2026-12-05T15:00:00.000Z",
+          "data": "2026-12-06T15:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación en criptografía",
-          "link": "https://elpais.com/tecnologia/2026-12-04/el-gobierno-de-ee-uu-pide-a-las-grandes-empresas-de-ia-que-pausen-su-investigacion-en-criptografia.html",
-          "fonte": "El País",
-          "data": "2026-12-04T11:26:57.000Z",
+          "titulo": "Solo el 16% de las empresas cree que la Generación Z está preparada para trabajar: la IA complica aún más su entrada al mercado laboral",
+          "link": "https://www.genbeta.com/inteligencia-artificial/solo-16-empresas-cree-que-generacion-z-esta-preparada-para-trabajar-ia-complica-su-entrada-al-mercado-laboral",
+          "fonte": "Genbeta",
+          "data": "2026-12-06T12:00:25.000Z",
           "fontes": 1
         }
       ]
@@ -53,10 +53,10 @@
           "fontes": 2
         },
         {
-          "titulo": "Álvaro Sánchez, consejero delegado de Integrasys: “Es importante que España llegue al 5% del PIB en defensa para posicionarse bien”",
-          "link": "https://cincodias.elpais.com/companias/2026-12-05/alvaro-sanchez-consejero-delegado-de-integrasys-es-importante-que-espana-llegue-al-5-del-pib-en-defensa-para-posicionarse-bien.html",
+          "titulo": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-05T04:45:01.000Z",
+          "data": "2026-12-06T04:40:00.000Z",
           "fontes": 1
         },
         {
@@ -74,10 +74,10 @@
           "fontes": 1
         },
         {
-          "titulo": "Cómo se gestiona una coalición de gobierno: lo que la política tiene que aprender de la empresa a la hora de negociar",
-          "link": "https://elpais.com/economia/negocios/2026-12-05/como-se-gestiona-una-coalicion-de-gobierno-lo-que-la-politica-tiene-que-aprender-de-la-empresa-a-la-hora-de-negociar.html",
+          "titulo": "Ibrahim Kanan (BlackRock): “El mercado infravalora el potencial de las compañías que utilizan la IA para mejorar sus negocios”",
+          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-06/ibrahim-kanan-blackrock-el-mercado-infravalora-el-potencial-de-las-companias-que-utilizan-la-ia-para-mejorar-sus-negocios.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-05T04:30:00.000Z",
+          "data": "2026-12-06T04:30:00.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Belarra convoca para marzo un congreso de Podemos: dejará el liderazgo y no será candidata a la Comunidad de Madrid",
-          "link": "https://www.elmundo.es/espana/2026/12/04/6b12b1abe4d4d8b53f8b45bf.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-04T19:43:37.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "La Fiscalía abre una investigación tras la denuncia contra el PP por los pagos de ‘Okdiario’ a la defensa de Koldo García",
-          "link": "https://elpais.com/espana/2026-12-04/la-fiscalia-abre-una-investigacion-sobre-los-pagos-de-okdiario-a-la-defensa-de-koldo-garcia.html",
-          "fonte": "El País",
-          "data": "2026-12-04T13:49:49.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "Josele Aguilar, el único peón del PSOE de Andalucía en la gestora para suceder a Pedro Sánchez",
-          "link": "https://www.abc.es/espana/andalucia/josele-aguilar-unico-peon-psoe-andalucia-gestora-20261205174443-nts.html",
+          "titulo": "Detienen a Sito Miñanco en una macrooperación contra el narcotráfico en Cambados (Pontevedra)",
+          "link": "https://www.abc.es/espana/galicia/detienen-sito-minanco-macrooperacion-narcotrafico-cambados-pontevedra-20261206181202-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-05T16:44:44.000Z",
+          "data": "2026-12-06T17:12:03.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Regresa a España el joven catalán detenido por la policía migratoria de Estados Unidos",
-          "link": "https://www.abc.es/espana/cataluna/regresa-espana-joven-catalan-detenido-policia-migratoria-20261205174035-nt.html",
+          "titulo": "Encuentro entre Sánchez y Feijóo en el Día de la Constitución: «Nos vemos uno de estos días»",
+          "link": "https://www.abc.es/espana/encuentro-sanchez-feijoo-dia-constitucion-vemos-dias-20261206124853-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-05T16:40:36.000Z",
+          "data": "2026-12-06T14:31:53.000Z",
           "fontes": 2
         },
         {
-          "titulo": "La Audiencia Nacional considera \"incomprensible\" la versión de Zapatero sobre las joyas y rechaza el recurso que pedía consultar a Arabia Saudí",
-          "link": "https://www.elmundo.es/espana/2026/12/04/6b12df55fdddff0a198b457d.html",
+          "titulo": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
+          "link": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html",
           "fonte": "El Mundo",
-          "data": "2026-12-04T15:51:42.000Z",
+          "data": "2026-12-06T13:37:49.000Z",
           "fontes": 2
+        },
+        {
+          "titulo": "Pedro Sánchez, un presidente silente",
+          "link": "https://www.elmundo.es/espana/2026/12/06/6b155a8afc6c8318048b458d.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-06T12:58:09.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Armengol se despide como presidenta del Congreso: \"No hay democracia que se sostenga con el rechazo y la exclusión\"",
+          "link": "https://www.eldiario.es/politica/armengol-despide-presidenta-congreso-no-hay-democracia-sostenga-rechazo-exclusion_1_13720005.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-06T11:25:32.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "¿Volar volverá a ser solo para ricos? Las aerolíneas suben los precios de los billetes (y no solo por el encarecimiento del combustible)",
-          "link": "https://elpais.com/economia/negocios/2026-12-05/volar-volvera-a-ser-solo-para-ricos-las-aerolineas-suben-los-precios-de-los-billetes-y-no-solo-por-el-encarecimiento-del-combustible.html",
+          "titulo": "La inmigración y el ciclo expansivo",
+          "link": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
           "fonte": "El País",
-          "data": "2026-12-05T16:45:00.000Z",
+          "data": "2026-12-06T04:40:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
-          "link": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
+          "titulo": "Las claves: el caso de las radiales recuerda de nuevo que la pólvora del rey la pagan otros",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-06/las-claves-el-caso-de-las-radiales-recuerda-de-nuevo-que-la-polvora-del-rey-la-pagan-otros.html",
           "fonte": "El País",
-          "data": "2026-12-05T14:54:39.000Z",
+          "data": "2026-12-06T04:40:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "La derecha prepara la venta de paquetes del Estado en el Ibex con 50 de sus consejeros y directivos en el punto de mira",
-          "link": "https://www.eldiario.es/economia/derecha-prepara-venta-paquetes-ibex-50-consejeros-directivos-punto-mira_1_13711912.html",
+          "titulo": "El Banco de España analiza un posible crash de la IA similar al de las puntocom",
+          "link": "https://www.eldiario.es/economia/banco-espana-analiza-posible-crash-ia-similar-puntocom_1_13717650.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-04T21:14:51.000Z",
+          "data": "2026-12-05T20:51:49.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El Foro Económico de Davos elige a Christine Lagarde como su nueva presidenta",
-          "link": "https://www.eldiario.es/economia/foro-economico-davos-elige-christine-lagarde-nueva-presidenta_1_13718303.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-04T18:22:54.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
-          "link": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+          "titulo": "El hacinamiento se dispara en las grandes ciudades: “A nadie le gusta vivir con 13 personas”",
+          "link": "https://elpais.com/espana/catalunya/2026-12-06/el-hacinamiento-se-dispara-en-las-grandes-ciudades-a-nadie-le-gusta-vivir-con-13-personas.html",
           "fonte": "El País",
-          "data": "2026-12-05T11:00:18.000Z",
+          "data": "2026-12-06T04:30:01.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
+          "link": "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
+          "fonte": "El País",
+          "data": "2026-12-06T04:30:01.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "La participación, calle a calle: ¿en qué barrio subió más y a quién benefició?",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/la-participacion-calle-a-calle-en-que-barrio-subio-mas-y-a-quien-beneficio.html",
+          "titulo": "Cómo se gestiona una coalición de gobierno: lo que la política tiene que aprender de la empresa a la hora de negociar",
+          "link": "https://elpais.com/economia/negocios/2026-12-05/como-se-gestiona-una-coalicion-de-gobierno-lo-que-la-politica-tiene-que-aprender-de-la-empresa-a-la-hora-de-negociar.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-05T04:30:00.000Z",
+          "fontes": 2,
+          "tema": "negocios"
+        },
+        {
+          "titulo": "La IA de Anthropic encuentra una grieta en la criptografía diseñada para resistir a los ordenadores cuánticos",
+          "link": "https://muyinteresante.okdiario.com/tecnologia/inteligencia-artificial-anthropic-descubrimiento-criptografia-poscuantica.html",
+          "fonte": "Muy Interesante",
+          "data": "2026-12-06T15:57:13.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+          "link": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
           "fonte": "El País",
-          "data": "2026-12-05T04:30:01.000Z",
+          "data": "2026-12-06T04:30:01.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "“Franco está ahora sonriendo”: por qué el universo MAGA celebra la victoria conservadora en España con alabanzas al dictador",
+          "link": "https://elpais.com/us/2026-12-06/franco-esta-ahora-sonriendo-por-que-el-universo-maga-celebra-la-victoria-conservadora-en-espana-con-alabanzas-al-dictador.html",
+          "fonte": "El País",
+          "data": "2026-12-06T04:30:01.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "El alivio de Jordi Pujol ante una sentencia que exime a la familia de corrupción: “¿Así que estoy absuelto?”",
-          "link": "https://elpais.com/espana/catalunya/2026-12-05/el-alivio-de-jordi-pujol-ante-una-sentencia-que-exime-a-la-familia-de-corrupcion-asi-que-estoy-absuelto.html",
-          "fonte": "El País",
-          "data": "2026-12-05T04:30:01.000Z",
+          "titulo": "Cómo quedarían los parlamentos autonómicos si se repitieran los resultados de las elecciones generales",
+          "link": "https://www.eldiario.es/politica/quedarian-parlamentos-autonomicos-si-repitieran-resultados-elecciones-generales_1_13714861.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-05T20:51:47.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
-        },
-        {
-          "titulo": "La Head Coello Pro baja de precio como nunca y pone al alcance de todos la pala del número 1",
-          "link": "https://muyinteresante.okdiario.com/bazar/la-head-coello-pro-baja-de-precio-como-nunca-y-pone-al-alcance-de-todos-la-pala-del-numero-1.html",
-          "fonte": "Muy Interesante",
-          "data": "2026-12-04T17:00:00.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "Arqueólogos realizan un hallazgo histórico en un campamento en Alaska: podría albergar la \"vivienda\" más antigua de Norteamérica",
-          "link": "https://muyinteresante.okdiario.com/historia/arqueologos-descubren-vivienda-mas-antigua-america-alaska-13800-anos.html",
-          "fonte": "Muy Interesante",
-          "data": "2026-12-04T10:39:44.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "¿Quién trabajará en las viñas del futuro?",
-          "link": "https://elpais.com/economia/formacion/2026-12-04/quien-trabajara-en-las-vinas-del-futuro.html",
-          "fonte": "El País",
-          "data": "2026-12-04T06:30:00.000Z",
-          "fontes": 1,
-          "tema": "economia"
         }
       ]
     }

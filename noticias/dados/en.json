@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-05T17:45:43.433Z",
+  "atualizadoEm": "2026-12-06T17:40:03.506Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-          "fonte": "NPR",
-          "data": "2026-12-05T03:49:54.000Z",
-          "fontes": 2
+          "titulo": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+          "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-06T17:29:12.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "The biggest revelations of Jensen Huang's week in Washington",
-          "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "titulo": "The 47 best gift ideas for tweens and teens in 2026 – picked by actual tweens and teens",
+          "link": "https://www.theguardian.com/thefilter-us/2026/dec/06/best-gift-ideas-tweens-teens",
+          "fonte": "The Guardian",
+          "data": "2026-12-06T15:15:58.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+          "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-06T12:15:42.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "UK business secretary rejects calls for new law to regulate AI",
+          "link": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+          "fonte": "The Guardian",
+          "data": "2026-12-06T10:28:41.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Hits, misses and hidden gems - the games that made 2026",
+          "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-05T02:08:26.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-          "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-          "fonte": "The Guardian",
-          "data": "2026-12-05T15:20:27.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
-          "link": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review",
-          "fonte": "The Guardian",
-          "data": "2026-12-05T14:00:27.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
-          "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
-          "fonte": "NPR",
-          "data": "2026-12-05T12:40:03.000Z",
+          "data": "2026-12-06T10:17:43.000Z",
           "fontes": 1
         }
       ]
@@ -46,6 +46,27 @@
       "id": "negocios",
       "itens": [
         {
+          "titulo": "Business secretary warns against laws to slow AI development",
+          "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-06T14:43:37.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Burnham's meetings with Man City to be published 'shortly', minister says",
+          "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-06T12:58:27.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "It's called '23/5' -- and it marks a big change for stocks in the US",
+          "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+          "fonte": "NPR",
+          "data": "2026-12-06T10:00:00.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "How Warren Buffett's fortune quietly fueled global family planning efforts",
           "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
           "fonte": "NPR",
@@ -53,31 +74,10 @@
           "fontes": 1
         },
         {
-          "titulo": "Community cafe tackles food poverty and isolation",
-          "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Two British men freed after 18 years in Dubai prison",
+          "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-05T12:20:06.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Thousands of toys on offer from £1 at charity sale",
-          "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-05T07:16:33.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "How confidence hurts you (in sports betting)",
-          "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-          "fonte": "NPR",
-          "data": "2026-12-04T12:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-05T02:34:15.000Z",
+          "data": "2026-12-06T11:04:08.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Hasan files second last-minute Supreme Court motion to delay execution",
-          "link": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/",
+          "titulo": "Schumer says leadership challenge did not influence retirement decision",
+          "link": "https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement/",
           "fonte": "The Hill",
-          "data": "2026-12-05T16:19:49.000Z",
+          "data": "2026-12-06T17:32:15.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-          "link": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+          "titulo": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+          "link": "https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
           "fonte": "PBS NewsHour",
-          "data": "2026-12-05T15:29:06.000Z",
+          "data": "2026-12-06T17:08:54.000Z",
           "fontes": 2
         },
         {
-          "titulo": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+          "titulo": "Live updates: Schumer won't seek 2028 reelection; Government funding deadline looms",
+          "link": "https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms/",
+          "fonte": "The Hill",
+          "data": "2026-12-06T16:54:03.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+          "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
           "fonte": "NPR",
-          "data": "2026-12-04T19:33:51.000Z",
+          "data": "2026-12-06T00:28:49.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Huang set to appear before House Intelligence Committee",
-          "link": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/",
-          "fonte": "The Hill",
-          "data": "2026-12-05T17:29:15.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Trump renames California national forest after John Wayne days after airport removal",
-          "link": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-05T17:13:08.000Z",
+          "titulo": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+          "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
+          "fonte": "NPR",
+          "data": "2026-12-06T13:12:31.000Z",
           "fontes": 1
         }
       ]
@@ -129,7 +129,7 @@
           "titulo": "AI is changing the labor market — even if it’s not killing jobs",
           "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
           "fonte": "CNBC",
-          "data": "2026-12-05T13:00:01.000Z",
+          "data": "2026-12-06T15:06:45.000Z",
           "fontes": 1
         },
         {
@@ -166,20 +166,28 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "We didn’t let corporations own the bomb — why are we letting them control AI?",
-          "link": "https://thehill.com/opinion/technology/6258013-public-ownership-frontier-ai/",
+          "titulo": "How to renew the partnership between Congress and higher education",
+          "link": "https://thehill.com/opinion/education/6259735-congress-renew-higher-education/",
           "fonte": "The Hill",
-          "data": "2026-12-05T14:00:00.000Z",
+          "data": "2026-12-06T17:00:00.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "3 ways Congress can avoid a holiday government shutdown",
-          "link": "https://thehill.com/homenews/senate/6260351-congress-government-funding-deadline/",
-          "fonte": "The Hill",
-          "data": "2026-12-05T11:00:00.000Z",
+          "titulo": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
+          "link": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review",
+          "fonte": "The Guardian",
+          "data": "2026-12-05T14:00:27.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-05T12:00:40.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
         },
         {
           "titulo": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
@@ -194,14 +202,6 @@
           "link": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands",
           "fonte": "PBS NewsHour",
           "data": "2026-12-04T23:45:03.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Democrats learned lessons about investigating Trump. Can they apply them this time?",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
-          "fonte": "NPR",
-          "data": "2026-12-04T22:16:55.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         }

@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-05T17:45:43.433Z",
+  "atualizadoEm": "2026-12-06T17:40:03.506Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Justiça libera lives do Discord no Brasil sob vigilância policial e multa milionária",
-          "link": "https://canaltech.com.br/mercado/justica-libera-lives-do-discord-no-brasil-sob-vigilancia-policial-e-multa-milionaria/",
+          "titulo": "Como transformar um roteiro em vídeo para o YouTube usando IA?",
+          "link": "https://canaltech.com.br/inteligencia-artificial/como-transformar-roteiro-em-video-para-youtube-usando-ia/",
           "fonte": "Canaltech",
-          "data": "2026-12-04T17:03:00.000Z",
-          "fontes": 2
+          "data": "2026-12-06T17:00:00.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "Seu prédio proíbe ar-condicionado? Veja opções sem mudar a fachada",
-          "link": "https://canaltech.com.br/eletro/seu-predio-proibe-ar-condicionado-veja-opcoes-sem-mudar-a-fachada/",
+          "titulo": "Chefe da CIA cita lei chinesa ao comentar suspeitas no caso Nvidia",
+          "link": "https://olhardigital.com.br/2026/12/06/pro/chefe-da-cia-cita-lei-chinesa-ao-comentar-suspeitas-no-caso-nvidia/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-06T16:40:46.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Galaxy S26 FE aguenta o dia todo? Testamos a bateria e descobrimos seus limites",
+          "link": "https://canaltech.com.br/smartphone/galaxy-s26-fe-aguenta-o-dia-todo-testamos-a-bateria-e-descobrimos-seus-limites/",
           "fonte": "Canaltech",
-          "data": "2026-12-05T17:00:00.000Z",
+          "data": "2026-12-06T16:30:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Astronauta da NASA corre maratona no espaço",
-          "link": "https://olhardigital.com.br/2026/12/05/ciencia-e-espaco/astronauta-da-nasa-corre-maratona-no-espaco/",
+          "titulo": "Justiça dos EUA diz não ter provas de crimes de Jensen Huang e Nvidia",
+          "link": "https://olhardigital.com.br/2026/12/06/pro/justica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-05T14:57:57.000Z",
+          "data": "2026-12-06T15:43:57.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Google e Mozilla vão trocar escudo que protege senhas na internet",
-          "link": "https://olhardigital.com.br/2026/12/05/seguranca/google-e-mozilla-vao-trocar-escudo-que-protege-senhas-na-internet/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-05T14:04:07.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "PL prevê 3 anos de cadeia para quem fizer ligações indesejadas",
-          "link": "https://tecnoblog.net/noticias/pl-preve-3-anos-de-cadeia-para-quem-fizer-ligacoes-indesejadas/",
+          "titulo": "Sua banda larga está lenta? Brasil terá velocímetro oficial",
+          "link": "https://tecnoblog.net/noticias/sua-banda-larga-esta-lenta-brasil-tera-velocimetro-oficial/",
           "fonte": "Tecnoblog",
-          "data": "2026-12-04T19:30:15.000Z",
+          "data": "2026-12-06T15:20:19.000Z",
           "fontes": 1
         }
       ]
@@ -46,17 +46,10 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Leilões de baterias inauguram mercado de R$ 20,4 bi no Brasil: conheça as empresas vencedoras",
-          "link": "https://exame.com/esg/leiloes-de-baterias-inauguram-mercado-de-r-204-bi-no-brasil-conheca-as-empresas-vencedoras/",
+          "titulo": "Poltrona reclinável e cardápio novo: como retornará o cinema do Ibirapuera nas mãos da Cinépolis",
+          "link": "https://exame.com/negocios/poltrona-reclinavel-e-cardapio-novo-como-retornara-o-cinema-do-ibirapuera-nas-maos-da-cinepolis/",
           "fonte": "Exame",
-          "data": "2026-12-05T14:00:29.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Bigodes, férias e muito Natal: 5 campanhas da semana para conferir",
-          "link": "https://exame.com/marketing/bigodes-ferias-e-muito-natal-5-campanhas-da-semana-para-conferir/",
-          "fonte": "Exame",
-          "data": "2026-12-05T14:20:29.000Z",
+          "data": "2026-12-06T10:00:04.000Z",
           "fontes": 1
         },
         {
@@ -74,6 +67,13 @@
           "fontes": 1
         },
         {
+          "titulo": "Quem são as maiores vencedoras dos primeiros leilões de baterias no Brasil",
+          "link": "https://neofeed.com.br/negocios/quem-sao-as-maiores-vencedoras-dos-primeiros-leiloes-de-baterias-no-brasil/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-04T22:25:34.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Na corrida de R$ 20 bilhões pelas baterias, o Nordeste sai na frente",
           "link": "https://neofeed.com.br/negocios/na-corrida-de-r-20-bilhoes-pelas-baterias-o-nordeste-sai-na-frente/",
           "fonte": "NeoFeed",
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Conselho de Comunicação Social debate regras para grandes plataformas digitais; participe",
-          "link": "https://www.camara.leg.br/noticias/1325953-conselho-de-comunicacao-social-debate-regras-para-grandes-plataformas-digitais-participe",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-04T20:21:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "País volta a ter Ministério da Segurança Pública",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/pais-volta-a-ter-ministerio-da-seguranca-publica",
-          "fonte": "Agência Senado",
-          "data": "2026-12-04T18:42:08.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Lula acusa países do Mercosul de violar acordo e ameaça revisar regras",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras",
+          "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
           "fonte": "Agência Brasil",
-          "data": "2026-12-04T17:46:00.000Z",
+          "data": "2026-12-05T22:05:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Câmara aprova PEC para estabelecer primeira infância como prioridade no Brasil",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/04/camara-aprova-pec-para-estabelecer-primeira-infancia-como-prioridade-no-brasil.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-04T16:59:31.000Z",
-          "fontes": 2
+          "titulo": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-06T17:27:00.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "Lula 4: veja quais são os nomes confirmados e cotados para próximo mandato",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/05/lula-4-nomes-confirmados-cotados.ghtml",
+          "titulo": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml",
           "fonte": "g1",
-          "data": "2026-12-05T03:00:00.000Z",
+          "data": "2026-12-06T15:58:38.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-06T15:37:03.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-06T16:51:00.000Z",
           "fontes": 1
         }
       ]
@@ -126,10 +126,31 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Quem é Nidal Hasan, ex-major que deve ser o 1º militar fuzilado pelas Forças Armadas dos EUA desde 1945",
-          "link": "https://www.bbc.com/portuguese/articles/ck8795e395jzo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Ataque israelense mata chefe militar do Hamas em Gaza",
+          "link": "https://www.dw.com/pt-br/ataque-israelense-mata-chefe-militar-do-hamas-em-gaza/a-80152855?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-06T13:32:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
+          "link": "https://www.bbc.com/portuguese/articles/c6rrgqner9zpo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-05T13:55:43.000Z",
+          "data": "2026-12-06T11:00:38.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
+          "link": "https://www.bbc.com/portuguese/articles/cwx2e4kk2re6o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-05T22:22:56.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "UE vê possíveis crimes de guerra pela Rússia contra Ucrânia",
+          "link": "https://www.dw.com/pt-br/ue-vê-possíveis-crimes-de-guerra-pela-rússia-contra-ucrânia/a-80151324?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-05T21:21:00.000Z",
           "fontes": 1
         },
         {
@@ -138,27 +159,6 @@
           "fonte": "ONU News",
           "data": "2026-12-05T12:00:00.000Z",
           "fontes": 1
-        },
-        {
-          "titulo": "Suposta conversa entre Macron e Burnham acirra tensões com Rússia",
-          "link": "https://www.dw.com/pt-br/suposta-conversa-entre-macron-e-burnham-acirra-tensões-com-rússia/a-80147060?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-04T22:15:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "EUA autorizam fuzilamento de autor de massacre em base militar",
-          "link": "https://www.dw.com/pt-br/eua-autorizam-fuzilamento-de-autor-de-massacre-em-base-militar/a-80147037?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-04T21:36:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "China tenta proibir que pessoas se apaixonem por robôs",
-          "link": "https://www.bbc.com/portuguese/articles/c6kgdn0jnqjpo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-04T21:15:53.000Z",
-          "fontes": 1
         }
       ]
     },
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Balança comercial tem segundo maior superávit para meses de novembro",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/balanca-comercial-tem-segundo-maior-superavit-para-meses-de-novembro",
+          "titulo": "No Peru, Porto de Chancay conecta a região com mercado asiático",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/no-peru-porto-de-chancay-conecta-regiao-com-mercado-asiatico",
           "fonte": "Agência Brasil",
-          "data": "2026-12-04T20:20:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Fim da escala 6x1: governo publica regras para jornadas especiais",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-04T18:50:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Em meio a desequilíbrios globais, China promete reforçar consumo interno",
-          "link": "https://www.infomoney.com.br/economia/china-ampliar-demanda-interna-investimentos-2030/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-05T17:41:43.000Z",
+          "data": "2026-12-06T12:41:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Queda de caça dos EUA: Irã aponta fogo amigo e agência retira versão anterior",
-          "link": "https://www.infomoney.com.br/mercados/ira-queda-caca-eua-fogo-amigo-ormuz/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-05T17:28:31.000Z",
+          "titulo": "Produtores de Rondônia defendem ferrovia para aumentar exportações",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-06T12:26:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml",
+          "titulo": "Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no país",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml",
           "fonte": "g1",
-          "data": "2026-12-05T08:42:44.000Z",
+          "data": "2026-12-06T08:00:01.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-05T17:51:06.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Berço da futura Transoceânica, Ilhéus já sente impactos do projeto",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-05T12:57:00.000Z",
           "fontes": 1
         }
       ]
@@ -206,18 +206,18 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos",
-          "link": "https://canaltech.com.br/hardware/amd-fsr-vs-nvidia-dlss-como-geracao-de-quadros-multiplica-fps-nos-jogos/",
+          "titulo": "\"Apagão elétrico\": entenda a dor de cabeça que afeta oficinas no Brasil",
+          "link": "https://canaltech.com.br/carros/apagao-eletrico-entenda-a-dor-de-cabeca-que-afeta-oficinas-no-brasil/",
           "fonte": "Canaltech",
-          "data": "2026-12-05T15:00:00.000Z",
+          "data": "2026-12-06T16:04:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Quais estados terão isenção de IPVA para carros elétricos ou híbridos em 2027?",
-          "link": "https://canaltech.com.br/carros/quais-estados-terao-isencao-de-ipva-para-carros-eletricos-ou-hibridos-em-2027/",
+          "titulo": "O que significam as siglas HX, HS, U e LP nas CPUs AMD para notebooks?",
+          "link": "https://canaltech.com.br/hardware/o-que-significam-siglas-hx-hs-u-e-lp-cpus-amd-notebooks/",
           "fonte": "Canaltech",
-          "data": "2026-12-05T12:01:00.000Z",
+          "data": "2026-12-06T15:00:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
@@ -230,20 +230,20 @@
           "tema": "economia"
         },
         {
-          "titulo": "Cidadania fiscal: da revolta à pergunta sobre o uso do dinheiro",
-          "link": "https://www.nexojornal.com.br/ensaio/2026/12/04/imposto-renda-recurso-financeiro-dinheiro",
-          "fonte": "Nexo",
-          "data": "2026-12-04T23:22:59.000Z",
+          "titulo": "Qual será o Melhor Jogo do Ano no The Game Awards 2026?",
+          "link": "https://canaltech.com.br/games/the-game-awards-2026-qual-sera-jogo-do-ano/",
+          "fonte": "Canaltech",
+          "data": "2026-12-06T13:00:00.000Z",
           "fontes": 1,
-          "tema": "economia"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "Como vapes afetam a saúde vascular precocemente",
-          "link": "https://www.nexojornal.com.br/externo/2026/12/04/cigarro-eletronico-vape-afeta-saude-vascular",
-          "fonte": "Nexo",
-          "data": "2026-12-04T22:17:39.000Z",
+          "titulo": "O que é o Claude Design? Entenda o que a ferramenta pode fazer",
+          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-claude-design/",
+          "fonte": "Canaltech",
+          "data": "2026-12-06T10:30:00.000Z",
           "fontes": 1,
-          "tema": "economia"
+          "tema": "tecnologia"
         }
       ]
     }
