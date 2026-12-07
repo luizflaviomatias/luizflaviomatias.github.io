@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-06T17:40:03.506Z",
+  "atualizadoEm": "2026-12-07T22:30:39.913Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-          "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-06T17:29:12.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "The 47 best gift ideas for tweens and teens in 2026 – picked by actual tweens and teens",
-          "link": "https://www.theguardian.com/thefilter-us/2026/dec/06/best-gift-ideas-tweens-teens",
+          "titulo": "Elon Musk’s Tesla and SpaceX end merger talks",
+          "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
           "fonte": "The Guardian",
-          "data": "2026-12-06T15:15:58.000Z",
-          "fontes": 1
+          "data": "2026-12-07T18:08:42.000Z",
+          "fontes": 3
         },
         {
-          "titulo": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-          "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-06T12:15:42.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "UK business secretary rejects calls for new law to regulate AI",
-          "link": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-          "fonte": "The Guardian",
-          "data": "2026-12-06T10:28:41.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Hits, misses and hidden gems - the games that made 2026",
-          "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+          "titulo": "Seven key questions about the UK's social media ban for under-16s",
+          "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-06T10:17:43.000Z",
+          "data": "2026-12-07T22:30:14.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+          "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-07T22:07:54.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "California orders wireless carriers to publish accurate signal strength maps",
+          "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-07T21:41:12.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-07T21:16:30.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Business secretary warns against laws to slow AI development",
-          "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-06T14:43:37.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Burnham's meetings with Man City to be published 'shortly', minister says",
-          "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-06T12:58:27.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "It's called '23/5' -- and it marks a big change for stocks in the US",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+          "titulo": "Tesla and SpaceX call off a merger — at least for now",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
           "fonte": "NPR",
-          "data": "2026-12-06T10:00:00.000Z",
-          "fontes": 1
+          "data": "2026-12-07T15:38:23.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "How Warren Buffett's fortune quietly fueled global family planning efforts",
-          "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
+          "titulo": "How 23/5 stock trading could change the markets",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
           "fonte": "NPR",
-          "data": "2026-12-05T12:39:55.000Z",
+          "data": "2026-12-07T21:13:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Two British men freed after 18 years in Dubai prison",
-          "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Report calls for government spending transparency",
+          "link": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-06T11:04:08.000Z",
+          "data": "2026-12-07T15:36:27.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "I save £10k a year in childcare by crossing the border",
+          "link": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-07T14:52:24.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "What does Bezos investment mean for Liverpool?",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-07T14:06:15.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Schumer says leadership challenge did not influence retirement decision",
-          "link": "https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement/",
+          "titulo": "Trump hosts Kennedy Center medallion ceremony",
+          "link": "https://thehill.com/homenews/administration/6264149-watch-live-donald-trump-oval-office-kennedy-center-medallions/",
           "fonte": "The Hill",
-          "data": "2026-12-06T17:32:15.000Z",
+          "data": "2026-12-07T20:23:46.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
-          "link": "https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-06T17:08:54.000Z",
+          "titulo": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+          "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+          "fonte": "NPR",
+          "data": "2026-12-07T12:09:08.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Live updates: Schumer won't seek 2028 reelection; Government funding deadline looms",
-          "link": "https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms/",
+          "titulo": "‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge",
+          "link": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
+          "fonte": "Politico",
+          "data": "2026-12-06T15:38:12.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Navy says 14 sailors died by suicide, 124 attempted suicide across nine strike groups",
+          "link": "https://thehill.com/policy/defense/6264429-navy-suicide-deaths-cao/",
           "fonte": "The Hill",
-          "data": "2026-12-06T16:54:03.000Z",
-          "fontes": 2
+          "data": "2026-12-07T22:13:15.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-          "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+          "titulo": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal",
           "fonte": "NPR",
-          "data": "2026-12-06T00:28:49.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
-          "fonte": "NPR",
-          "data": "2026-12-06T13:12:31.000Z",
+          "data": "2026-12-07T21:38:10.000Z",
           "fontes": 1
         }
       ]
@@ -126,6 +126,27 @@
       "id": "economia",
       "itens": [
         {
+          "titulo": "Tesla and SpaceX’s shares both fall after Elon Musk’s planned mega-merger collapses – as it happened",
+          "link": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
+          "fonte": "The Guardian",
+          "data": "2026-12-07T15:04:32.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+          "link": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+          "fonte": "The Guardian",
+          "data": "2026-12-07T11:00:23.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+          "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+          "fonte": "CNBC",
+          "data": "2026-12-07T00:52:54.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "AI is changing the labor market — even if it’s not killing jobs",
           "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
           "fonte": "CNBC",
@@ -133,31 +154,10 @@
           "fontes": 1
         },
         {
-          "titulo": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-          "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+          "titulo": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+          "link": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
           "fonte": "The Guardian",
-          "data": "2026-12-05T11:00:24.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "U.S. job growth stalls in November with loss of 6,000 jobs",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
-          "fonte": "NPR",
-          "data": "2026-12-04T22:48:50.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "AI and the power to transform society",
-          "link": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
-          "fonte": "The Guardian",
-          "data": "2026-12-04T17:30:44.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-          "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-          "fonte": "CNBC",
-          "data": "2026-12-04T15:52:20.000Z",
+          "data": "2026-12-07T05:00:16.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "How to renew the partnership between Congress and higher education",
-          "link": "https://thehill.com/opinion/education/6259735-congress-renew-higher-education/",
-          "fonte": "The Hill",
-          "data": "2026-12-06T17:00:00.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
-          "link": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review",
-          "fonte": "The Guardian",
-          "data": "2026-12-05T14:00:27.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-05T12:00:40.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
-          "link": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
-          "fonte": "The Guardian",
-          "data": "2026-12-05T10:00:24.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Why the U.S. wants to keep advanced AI chips out of China's hands",
-          "link": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands",
+          "titulo": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
+          "link": "https://www.pbs.org/newshour/world/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida",
           "fonte": "PBS NewsHour",
-          "data": "2026-12-04T23:45:03.000Z",
+          "data": "2026-12-07T21:30:35.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Ars Live: How to make sure AI benefits society",
+          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-07T16:00:39.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "A love letter to arcades: How I helped make Arcade Dreams",
+          "link": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-07T14:37:31.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Trump is embracing crypto – an industry that undermines America’s diplomatic prowess",
+          "link": "https://theconversation.com/trump-is-embracing-crypto-an-industry-that-undermines-americas-diplomatic-prowess-291636",
+          "fonte": "The Conversation",
+          "data": "2026-12-07T13:19:25.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "The price stores pay when locking up shelves against shoplifting",
+          "link": "https://theconversation.com/the-price-stores-pay-when-locking-up-shelves-against-shoplifting-297230",
+          "fonte": "The Conversation",
+          "data": "2026-12-07T13:19:05.000Z",
+          "fontes": 1,
+          "tema": "economia"
         }
       ]
     }

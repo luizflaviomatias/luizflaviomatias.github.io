@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-06T17:40:03.506Z",
+  "atualizadoEm": "2026-12-07T22:30:39.913Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Los Pirineos esconden mucha más agua de la que aparece en los mapas: acabamos de descubrir cuántos lagos y charcas hay",
-          "link": "https://www.xataka.com/ecologia-y-naturaleza/pirineos-esconden-mucha-agua-que-aparece-mapas-acabamos-descubrir-cuantos-lagos-charcas-hay",
+          "titulo": "China ha entregado un barco con seis velas que parecen chimeneas. Es una forma muy ingeniosa de aprovechar el viento",
+          "link": "https://www.xataka.com/movilidad/china-ha-entregado-barco-seis-velas-que-parecen-chimeneas-forma-muy-ingeniosa-aprovechar-viento",
           "fonte": "Xataka",
-          "data": "2026-12-06T17:30:21.000Z",
+          "data": "2026-12-07T19:00:24.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Se suponía que la vivienda protegida debía democratizar el mercado. En Almería ya es tan cara que hay familias renunciando",
-          "link": "https://www.xataka.com/magnet/se-suponia-que-vivienda-protegida-debia-democratizar-mercado-almeria-cara-que-hay-familias-renunciando",
+          "titulo": "El problema de los ultraprocesados no es solo lo que llevan, sino cómo se fabrican: así es como engañan al cerebro",
+          "link": "https://www.xataka.com/medicina-y-salud/problema-ultraprocesados-no-solo-que-llevan-sino-como-se-fabrican-asi-como-enganan-al-cerebro",
           "fonte": "Xataka",
-          "data": "2026-12-06T17:00:25.000Z",
+          "data": "2026-12-07T18:04:20.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Todo lo que debes recordar antes de ver el final de la saga ‘Dune’",
-          "link": "https://hipertextual.com/cine-television/todo-lo-que-debes-recordar-antes-de-ver-el-final-de-la-saga-dune/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-06T17:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "3 razones para ver la nueva versión de ‘Orgullo y prejuicio’ de Netflix",
-          "link": "https://hipertextual.com/cine-television/3-razones-para-ver-la-nueva-version-de-orgullo-y-prejuicio-de-netflix/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-06T15:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Solo el 16% de las empresas cree que la Generación Z está preparada para trabajar: la IA complica aún más su entrada al mercado laboral",
-          "link": "https://www.genbeta.com/inteligencia-artificial/solo-16-empresas-cree-que-generacion-z-esta-preparada-para-trabajar-ia-complica-su-entrada-al-mercado-laboral",
+          "titulo": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
+          "link": "https://www.genbeta.com/innovacion-y-tecnologia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
           "fonte": "Genbeta",
-          "data": "2026-12-06T12:00:25.000Z",
+          "data": "2026-12-07T17:00:30.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Las películas más decepcionantes de 2026",
+          "link": "https://hipertextual.com/cine-television/las-peliculas-mas-decepcionantes-de-2026/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-07T17:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Las 5 mejores series del año",
+          "link": "https://hipertextual.com/cine-television/las-5-mejores-series-del-ano/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-07T15:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Abertis analiza la compra del negocio de autopistas de Globalvía en una operación de alta complejidad",
-          "link": "https://cincodias.elpais.com/companias/2026-12-04/abertis-analiza-la-compra-del-negocio-de-autopistas-de-globalvia-en-una-operacion-de-alta-complejidad.html",
+          "titulo": "El empresario francés Vincent Bolloré, abofeteado a las puertas de un tribunal que lo juzga por “corrupción de funcionario público extranjero”",
+          "link": "https://elpais.com/economia/2026-12-07/el-empresario-frances-vincent-bollore-abofeteado-a-las-puertas-de-un-tribunal-que-lo-juzga-por-corrupcion-de-funcionario-publico-extranjero.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-04T10:05:43.000Z",
+          "data": "2026-12-07T18:04:42.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-06T04:40:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Vass revisa su estrategia y aparca las compras",
-          "link": "https://www.expansion.com/tecnologia/2026/12/05/vass-revisa-estrategia-aparca-compras.html",
+          "titulo": "El lujo recurre a las recetas tradicionales para enderezar el rumbo",
+          "link": "https://www.expansion.com/economia/financial-times/2026/12/07/lujo-recurre-recetas-tradicionales-enderezar-rumbo.html",
           "fonte": "Expansión",
-          "data": "2026-12-04T23:03:38.000Z",
+          "data": "2026-12-07T17:57:54.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Las cotizadas ganan un récord de 67.700 millones y crecen un 9%",
-          "link": "https://www.expansion.com/empresas/2026/12/05/cotizadas-ganan-record-67-700-millones-crecen-9.html",
+          "titulo": "Los trabajadores de Mercedes en Alemania tendrán que trabajar dos horas más sin salario adicional",
+          "link": "https://www.expansion.com/empresas/motor/2026/12/07/trabajadores-mercedes-alemania-tendran-trabajar-dos-horas-salario-adicional.html",
           "fonte": "Expansión",
-          "data": "2026-12-04T23:02:34.000Z",
+          "data": "2026-12-07T17:13:06.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Ibrahim Kanan (BlackRock): “El mercado infravalora el potencial de las compañías que utilizan la IA para mejorar sus negocios”",
-          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-06/ibrahim-kanan-blackrock-el-mercado-infravalora-el-potencial-de-las-companias-que-utilizan-la-ia-para-mejorar-sus-negocios.html",
+          "titulo": "Accenture despide al CEO de su división americana por mantener una relación secreta con una empleada",
+          "link": "https://cincodias.elpais.com/companias/2026-12-07/accenture-despide-al-ceo-de-su-division-americana-por-mantener-una-relacion-secreta-con-una-empleada.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-06T04:30:00.000Z",
+          "data": "2026-12-07T17:00:26.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Air Europa amplía su pedido en firme a 40 aviones Airbus para competir con Iberia",
+          "link": "https://www.expansion.com/empresas/transporte/2026/12/07/air-europa-amplia-pedido-firme-40-aviones-airbus-competir-iberia.html",
+          "fonte": "Expansión",
+          "data": "2026-12-07T16:16:13.000Z",
           "fontes": 1
         }
       ]
@@ -86,17 +86,24 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Detienen a Sito Miñanco en una macrooperación contra el narcotráfico en Cambados (Pontevedra)",
-          "link": "https://www.abc.es/espana/galicia/detienen-sito-minanco-macrooperacion-narcotrafico-cambados-pontevedra-20261206181202-nt.html",
+          "titulo": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
+          "link": "https://www.abc.es/espana/marlaska-recogera-acta-diputado-ira-tribunal-supremo-20261207130709-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-06T17:12:03.000Z",
-          "fontes": 2
+          "data": "2026-12-07T18:01:30.000Z",
+          "fontes": 4
         },
         {
-          "titulo": "Encuentro entre Sánchez y Feijóo en el Día de la Constitución: «Nos vemos uno de estos días»",
-          "link": "https://www.abc.es/espana/encuentro-sanchez-feijoo-dia-constitucion-vemos-dias-20261206124853-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-06T14:31:53.000Z",
+          "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
+          "fonte": "El País",
+          "data": "2026-12-07T18:58:03.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "El Gobierno en funciones replica al PP que no aceptará exigencias \"ilegales o insidiosas\" y que hará un traspaso de poderes \"ejemplar\"",
+          "link": "https://www.elmundo.es/espana/2026/12/07/6b169801fc6c83ea768b456d.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-07T11:28:27.000Z",
           "fontes": 2
         },
         {
@@ -107,17 +114,10 @@
           "fontes": 2
         },
         {
-          "titulo": "Pedro Sánchez, un presidente silente",
-          "link": "https://www.elmundo.es/espana/2026/12/06/6b155a8afc6c8318048b458d.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-06T12:58:09.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Armengol se despide como presidenta del Congreso: \"No hay democracia que se sostenga con el rechazo y la exclusión\"",
-          "link": "https://www.eldiario.es/politica/armengol-despide-presidenta-congreso-no-hay-democracia-sostenga-rechazo-exclusion_1_13720005.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-06T11:25:32.000Z",
+          "titulo": "La belleza de las figuras navideñas dibujadas por drones en Córdoba",
+          "link": "https://www.abc.es/espana/andalucia/cordoba/belleza-figuras-navidenas-dibujadas-drones-cordoba-20261207231838-nts.html",
+          "fonte": "ABC",
+          "data": "2026-12-07T22:18:38.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "La inmigración y el ciclo expansivo",
-          "link": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
-          "fonte": "El País",
-          "data": "2026-12-06T04:40:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Las claves: el caso de las radiales recuerda de nuevo que la pólvora del rey la pagan otros",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-06/las-claves-el-caso-de-las-radiales-recuerda-de-nuevo-que-la-polvora-del-rey-la-pagan-otros.html",
-          "fonte": "El País",
-          "data": "2026-12-06T04:40:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El Banco de España analiza un posible crash de la IA similar al de las puntocom",
-          "link": "https://www.eldiario.es/economia/banco-espana-analiza-posible-crash-ia-similar-puntocom_1_13717650.html",
+          "titulo": "Las pensiones quedan en manos de una derecha más extrema que ataca dos pilares clave: los ingresos y la inmigración",
+          "link": "https://www.eldiario.es/economia/pensiones-quedan-manos-derecha-extrema-ataca-pilares-clave-ingresos-inmigracion_1_13716198.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-05T20:51:49.000Z",
+          "data": "2026-12-07T21:10:02.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El hacinamiento se dispara en las grandes ciudades: “A nadie le gusta vivir con 13 personas”",
-          "link": "https://elpais.com/espana/catalunya/2026-12-06/el-hacinamiento-se-dispara-en-las-grandes-ciudades-a-nadie-le-gusta-vivir-con-13-personas.html",
+          "titulo": "Audi planea eliminar otros 12.500 puestos de trabajo en Alemania",
+          "link": "https://elpais.com/economia/2026-12-07/audi-planea-eliminar-otros-12500-puestos-de-trabajo-en-alemania.html",
           "fonte": "El País",
-          "data": "2026-12-06T04:30:01.000Z",
+          "data": "2026-12-07T18:41:39.000Z",
           "fontes": 1
         },
         {
-          "titulo": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
-          "link": "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
+          "titulo": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
+          "link": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
           "fonte": "El País",
-          "data": "2026-12-06T04:30:01.000Z",
+          "data": "2026-12-07T18:28:17.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Hernández de Cos marca su política al frente del BCE: \"La mejor contribución para la competitividad es combatir la inflación\"",
+          "link": "https://www.eldiario.es/economia/hernandez-cos-marca-politica-frente-bce-mejor-contribucion-competitividad-combatir-inflacion_1_13721138.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-07T14:25:02.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación",
+          "link": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
+          "fonte": "El País",
+          "data": "2026-12-07T14:54:28.000Z",
           "fontes": 1
         }
       ]
@@ -166,11 +166,35 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Cómo se gestiona una coalición de gobierno: lo que la política tiene que aprender de la empresa a la hora de negociar",
-          "link": "https://elpais.com/economia/negocios/2026-12-05/como-se-gestiona-una-coalicion-de-gobierno-lo-que-la-politica-tiene-que-aprender-de-la-empresa-a-la-hora-de-negociar.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-05T04:30:00.000Z",
-          "fontes": 2,
+          "titulo": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
+          "link": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC Mundo",
+          "data": "2026-12-07T11:57:14.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "¿A qué hora se estrena ‘Solo asesinatos en el edificio’ temporada 6?",
+          "link": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-solo-asesinatos-en-el-edificio-temporada-6/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-07T09:00:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "La derechización ideológica: así es el viraje silencioso que ha impulsado al PP y a Vox",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-07/la-derechizacion-ideologica-asi-es-el-viraje-silencioso-que-ha-impulsado-al-pp-y-a-vox.html",
+          "fonte": "El País",
+          "data": "2026-12-07T04:30:01.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "¿Cuánto tiene que facturar la IA para justificar la mayor inversión tecnológica de la historia?",
+          "link": "https://www.expansion.com/tecnologia/2026/12/07/cuanto-facturar-ia-justificar-mayor-inversion-tecnologica-historia.html",
+          "fonte": "Expansión",
+          "data": "2026-12-06T23:08:28.000Z",
+          "fontes": 1,
           "tema": "negocios"
         },
         {
@@ -180,30 +204,6 @@
           "data": "2026-12-06T15:57:13.000Z",
           "fontes": 1,
           "tema": "tecnologia"
-        },
-        {
-          "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
-          "link": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
-          "fonte": "El País",
-          "data": "2026-12-06T04:30:01.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "“Franco está ahora sonriendo”: por qué el universo MAGA celebra la victoria conservadora en España con alabanzas al dictador",
-          "link": "https://elpais.com/us/2026-12-06/franco-esta-ahora-sonriendo-por-que-el-universo-maga-celebra-la-victoria-conservadora-en-espana-con-alabanzas-al-dictador.html",
-          "fonte": "El País",
-          "data": "2026-12-06T04:30:01.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Cómo quedarían los parlamentos autonómicos si se repitieran los resultados de las elecciones generales",
-          "link": "https://www.eldiario.es/politica/quedarian-parlamentos-autonomicos-si-repitieran-resultados-elecciones-generales_1_13714861.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-05T20:51:47.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
         }
       ]
     }
