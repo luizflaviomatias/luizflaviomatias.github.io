@@ -1,22 +1,36 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-07T22:30:39.913Z",
+  "atualizadoEm": "2026-12-08T21:10:10.237Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "China ha entregado un barco con seis velas que parecen chimeneas. Es una forma muy ingeniosa de aprovechar el viento",
-          "link": "https://www.xataka.com/movilidad/china-ha-entregado-barco-seis-velas-que-parecen-chimeneas-forma-muy-ingeniosa-aprovechar-viento",
+          "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+          "link": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
           "fonte": "Xataka",
-          "data": "2026-12-07T19:00:24.000Z",
+          "data": "2026-12-08T20:00:26.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El problema de los ultraprocesados no es solo lo que llevan, sino cómo se fabrican: así es como engañan al cerebro",
-          "link": "https://www.xataka.com/medicina-y-salud/problema-ultraprocesados-no-solo-que-llevan-sino-como-se-fabrican-asi-como-enganan-al-cerebro",
+          "titulo": "En 2016, Suecia trasladó toda una ciudad en lugar de cerrar su mina. Literalmente, levantó sus edificios para colocarlos a tres kilómetros de distancia",
+          "link": "https://www.xataka.com/magnet/2016-suecia-traslado-toda-ciudad-lugar-cerrar-su-mina-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-distancia",
           "fonte": "Xataka",
-          "data": "2026-12-07T18:04:20.000Z",
+          "data": "2026-12-08T19:02:19.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Los fracasos de los grandes directores en 2026",
+          "link": "https://hipertextual.com/cine-television/los-fracasos-de-los-grandes-directores-en-2026/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-08T17:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "‘Noche de paz 2’ solo trae malos chistes para una comedia navideña poco original",
+          "link": "https://hipertextual.com/cine-television/noche-de-paz-2-solo-trae-malos-chistes-para-una-comedia-navidena-poco-original/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-08T15:00:00.000Z",
           "fontes": 1
         },
         {
@@ -24,20 +38,6 @@
           "link": "https://www.genbeta.com/innovacion-y-tecnologia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
           "fonte": "Genbeta",
           "data": "2026-12-07T17:00:30.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Las películas más decepcionantes de 2026",
-          "link": "https://hipertextual.com/cine-television/las-peliculas-mas-decepcionantes-de-2026/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-07T17:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Las 5 mejores series del año",
-          "link": "https://hipertextual.com/cine-television/las-5-mejores-series-del-ano/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-07T15:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -53,31 +53,31 @@
           "fontes": 2
         },
         {
-          "titulo": "El lujo recurre a las recetas tradicionales para enderezar el rumbo",
-          "link": "https://www.expansion.com/economia/financial-times/2026/12/07/lujo-recurre-recetas-tradicionales-enderezar-rumbo.html",
+          "titulo": "El grupo propietario de Punto Blanco dispara el beneficio",
+          "link": "https://www.expansion.com/catalunya/2026/12/08/grupo-propietario-punto-blanco-dispara-beneficio.html",
           "fonte": "Expansión",
-          "data": "2026-12-07T17:57:54.000Z",
+          "data": "2026-12-08T19:32:15.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Los trabajadores de Mercedes en Alemania tendrán que trabajar dos horas más sin salario adicional",
-          "link": "https://www.expansion.com/empresas/motor/2026/12/07/trabajadores-mercedes-alemania-tendran-trabajar-dos-horas-salario-adicional.html",
+          "titulo": "Las entidades estatales inyectan 180 millones en empresas catalanas",
+          "link": "https://www.expansion.com/catalunya/2026/12/08/entidades-estatales-inyectan-180-millones-empresas-catalanas.html",
           "fonte": "Expansión",
-          "data": "2026-12-07T17:13:06.000Z",
+          "data": "2026-12-08T19:32:07.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Accenture despide al CEO de su división americana por mantener una relación secreta con una empleada",
-          "link": "https://cincodias.elpais.com/companias/2026-12-07/accenture-despide-al-ceo-de-su-division-americana-por-mantener-una-relacion-secreta-con-una-empleada.html",
+          "titulo": "Las patronales Anetra y Fenadismer recurren la nueva licitación de Renfe para crear su propia empresa de buses",
+          "link": "https://cincodias.elpais.com/companias/2026-12-08/las-patronales-anetra-y-fenadismer-recurren-la-nueva-licitacion-de-renfe-para-crear-su-propia-empresa-de-buses.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-07T17:00:26.000Z",
+          "data": "2026-12-08T13:05:39.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Air Europa amplía su pedido en firme a 40 aviones Airbus para competir con Iberia",
-          "link": "https://www.expansion.com/empresas/transporte/2026/12/07/air-europa-amplia-pedido-firme-40-aviones-airbus-competir-iberia.html",
+          "titulo": "Volkswagen reestructura su negocio de servicios financieros para ahorrar 240 millones",
+          "link": "https://www.expansion.com/empresas/motor/2026/12/08/volkswagen-reestructura-negocio-servicios-financieros-ahorrar-240-millones.html",
           "fonte": "Expansión",
-          "data": "2026-12-07T16:16:13.000Z",
+          "data": "2026-12-08T17:33:32.000Z",
           "fontes": 1
         }
       ]
@@ -86,18 +86,25 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
-          "link": "https://www.abc.es/espana/marlaska-recogera-acta-diputado-ira-tribunal-supremo-20261207130709-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-07T18:01:30.000Z",
-          "fontes": 4
-        },
-        {
           "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
           "link": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
           "fonte": "El País",
           "data": "2026-12-07T18:58:03.000Z",
           "fontes": 3
+        },
+        {
+          "titulo": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
+          "link": "https://www.elmundo.es/espana/2026/12/07/6b16a0f2e85eceb2488b4591.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-07T14:49:14.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "Un hombre acuchilla a su mujer e hijo de 9 años en su vivienda de Leganés",
+          "link": "https://www.abc.es/espana/madrid/hombre-acuchilla-mujer-hijo-anos-vivienda-leganes-20261208121352-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-08T16:34:21.000Z",
+          "fontes": 2
         },
         {
           "titulo": "El Gobierno en funciones replica al PP que no aceptará exigencias \"ilegales o insidiosas\" y que hará un traspaso de poderes \"ejemplar\"",
@@ -107,17 +114,10 @@
           "fontes": 2
         },
         {
-          "titulo": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
-          "link": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-06T13:37:49.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "La belleza de las figuras navideñas dibujadas por drones en Córdoba",
-          "link": "https://www.abc.es/espana/andalucia/cordoba/belleza-figuras-navidenas-dibujadas-drones-cordoba-20261207231838-nts.html",
-          "fonte": "ABC",
-          "data": "2026-12-07T22:18:38.000Z",
+          "titulo": "La Policía eleva a 180.000 euros la financiación supuestamente ilegal de la campaña de Alvise a las elecciones europeas",
+          "link": "https://www.eldiario.es/politica/policia-eleva-180-000-euros-financiacion-supuestamente-ilegal-campana-alvise-elecciones-europeas_1_13717752.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-08T20:53:33.000Z",
           "fontes": 1
         }
       ]
@@ -126,6 +126,27 @@
       "id": "economia",
       "itens": [
         {
+          "titulo": "EEUU y China se retan en una justa sin cuartel por controlar los eslabones competitivos de la IA",
+          "link": "https://www.eldiario.es/economia/eeuu-china-retan-justa-cuartel-controlar-eslabones-competitivos-ia_129_13716722.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-08T20:53:36.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
+          "link": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
+          "fonte": "El País",
+          "data": "2026-12-08T12:19:20.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Trade Republic lanza una cuenta conjunta que paga el 2,53% TAE sin límite de saldo",
+          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/trade-republic-lanza-una-cuenta-conjunta-que-paga-el-253-tae-sin-limite-de-saldo.html",
+          "fonte": "El País",
+          "data": "2026-12-08T06:00:00.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Las pensiones quedan en manos de una derecha más extrema que ataca dos pilares clave: los ingresos y la inmigración",
           "link": "https://www.eldiario.es/economia/pensiones-quedan-manos-derecha-extrema-ataca-pilares-clave-ingresos-inmigracion_1_13716198.html",
           "fonte": "elDiario.es",
@@ -133,31 +154,10 @@
           "fontes": 1
         },
         {
-          "titulo": "Audi planea eliminar otros 12.500 puestos de trabajo en Alemania",
-          "link": "https://elpais.com/economia/2026-12-07/audi-planea-eliminar-otros-12500-puestos-de-trabajo-en-alemania.html",
+          "titulo": "El coste extra de fabricar los chips que sostienen la IA y qué hacer con sus residuos peligrosos",
+          "link": "https://elpais.com/economia/2026-12-08/el-coste-extra-de-fabricar-los-chips-que-sostienen-la-ia-y-que-hacer-con-sus-residuos-peligrosos.html",
           "fonte": "El País",
-          "data": "2026-12-07T18:41:39.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
-          "link": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
-          "fonte": "El País",
-          "data": "2026-12-07T18:28:17.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Hernández de Cos marca su política al frente del BCE: \"La mejor contribución para la competitividad es combatir la inflación\"",
-          "link": "https://www.eldiario.es/economia/hernandez-cos-marca-politica-frente-bce-mejor-contribucion-competitividad-combatir-inflacion_1_13721138.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-07T14:25:02.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación",
-          "link": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
-          "fonte": "El País",
-          "data": "2026-12-07T14:54:28.000Z",
+          "data": "2026-12-08T04:45:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
-          "link": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC Mundo",
-          "data": "2026-12-07T11:57:14.000Z",
+          "titulo": "Xiaomi vuelve a poner en jaque el mercado de las Smart TV de gran formato tras hundir el precio de su Xiaomi TV F Pro de 75 pulgadas",
+          "link": "https://muyinteresante.okdiario.com/bazar/xiaomi-vuelve-a-poner-en-jaque-el-mercado-de-las-smart-tv-de-gran-formato-tras-hundir-el-precio-de-su-xiaomi-tv-f-pro-de-75-pulgadas.html",
+          "fonte": "Muy Interesante",
+          "data": "2026-12-08T19:30:00.000Z",
           "fontes": 1,
           "tema": "economia"
         },
         {
-          "titulo": "¿A qué hora se estrena ‘Solo asesinatos en el edificio’ temporada 6?",
-          "link": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-solo-asesinatos-en-el-edificio-temporada-6/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-07T09:00:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "La derechización ideológica: así es el viraje silencioso que ha impulsado al PP y a Vox",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-07/la-derechizacion-ideologica-asi-es-el-viraje-silencioso-que-ha-impulsado-al-pp-y-a-vox.html",
-          "fonte": "El País",
-          "data": "2026-12-07T04:30:01.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "¿Cuánto tiene que facturar la IA para justificar la mayor inversión tecnológica de la historia?",
-          "link": "https://www.expansion.com/tecnologia/2026/12/07/cuanto-facturar-ia-justificar-mayor-inversion-tecnologica-historia.html",
-          "fonte": "Expansión",
-          "data": "2026-12-06T23:08:28.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "La IA de Anthropic encuentra una grieta en la criptografía diseñada para resistir a los ordenadores cuánticos",
-          "link": "https://muyinteresante.okdiario.com/tecnologia/inteligencia-artificial-anthropic-descubrimiento-criptografia-poscuantica.html",
+          "titulo": "Xiaomi quiere impulsar sus ventas y la movilidad sostenible estas navidades rebajando su patinete Electric Scooter 4 Lite 2nd",
+          "link": "https://muyinteresante.okdiario.com/bazar/xiaomi-quiere-impulsar-sus-ventas-y-la-movilidad-sostenible-estas-navidades-rebajando-su-patinete-electric-scooter-4-lite-2nd.html",
           "fonte": "Muy Interesante",
-          "data": "2026-12-06T15:57:13.000Z",
+          "data": "2026-12-08T17:44:12.000Z",
           "fontes": 1,
           "tema": "tecnologia"
+        },
+        {
+          "titulo": "¿A qué hora se estrena ‘Maxton Hall’ temporada 3 en Amazon Prime Video?",
+          "link": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-maxton-hall-temporada-3-en-amazon-prime-video/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-08T09:00:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
+          "link": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
+          "fonte": "El País",
+          "data": "2026-12-08T04:30:01.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "Los vecinos del edificio donde tengo una plaza de garaje me exigen más derramas y cuotas por no tener piso. ¿Es legal?",
+          "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-08/los-vecinos-del-edificio-donde-tengo-una-plaza-de-garaje-me-exigen-mas-derramas-y-cuotas-por-no-tener-piso-es-legal.html",
+          "fonte": "El País",
+          "data": "2026-12-08T04:30:00.000Z",
+          "fontes": 1,
+          "tema": "economia"
         }
       ]
     }
