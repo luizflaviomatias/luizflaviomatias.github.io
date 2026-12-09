@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-08T21:10:10.237Z",
+  "atualizadoEm": "2026-12-09T23:54:04.048Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Google lança Nano Banana 3, que permite editar cada objeto de uma imagem",
-          "link": "https://tecnoblog.net/noticias/google-lanca-nano-banana-3-que-agora-permite-editar-objetos-separadamente/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-08T18:31:18.000Z",
+          "titulo": "Instagram vai alertar pais se adolescentes interagirem com contas suspeitas de sextorsão",
+          "link": "https://canaltech.com.br/apps/instagram-vai-alertar-pais-se-adolescentes-interagirem-com-contas-suspeitas-de-sextorsao/",
+          "fonte": "Canaltech",
+          "data": "2026-12-08T22:00:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "WhatsApp começa a mostrar alerta de mensagens com sinais de golpe",
-          "link": "https://tecnoblog.net/noticias/whatsapp-comeca-a-mostrar-alerta-de-mensagens-com-sinais-de-golpe/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-08T16:18:13.000Z",
+          "titulo": "Como jogar GTA 6 sem console: XBOX libera streaming em Smart TVs Samsung",
+          "link": "https://canaltech.com.br/games/como-jogar-gta-6-sem-console-xbox-libera-streaming-em-smart-tvs-samsung/",
+          "fonte": "Canaltech",
+          "data": "2026-12-08T21:13:04.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Gigantes de IA se unem para padronizar contexto e habilidades de agentes",
-          "link": "https://canaltech.com.br/inteligencia-artificial/gigantes-de-ia-se-unem-para-padronizar-contexto-e-habilidades-de-agentes/",
-          "fonte": "Canaltech",
-          "data": "2026-12-08T21:01:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Black November coloca à prova a capacidade de resistir aos ataques cibernéticos",
-          "link": "https://canaltech.com.br/seguranca/black-november-coloca-a-prova-a-capacidade-de-resistir-aos-ataques-ciberneticos/",
-          "fonte": "Canaltech",
-          "data": "2026-12-08T20:45:05.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Qual é seu signo na Uber? Aplicativo lança retrospectiva de 2026",
-          "link": "https://olhardigital.com.br/2026/12/08/internet-e-redes-sociais/qual-e-seu-signo-na-uber-aplicativo-lanca-retrospectiva-de-2026/",
+          "titulo": "Nvidia admite risco de punições dos EUA por envio de chips a Taiwan",
+          "link": "https://olhardigital.com.br/2026/12/09/pro/nvidia-admite-risco-de-punicoes-dos-eua-por-envio-de-chips-a-taiwan/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-08T20:21:01.000Z",
+          "data": "2026-12-09T23:21:04.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Nvidia entrega relatório atrasado e fixa salário de Jensen Huang em R$ 5,50",
+          "link": "https://olhardigital.com.br/2026/12/09/pro/nvidia-entrega-relatorio-atrasado-e-fixa-salario-de-jensen-huang-em-r-5-50/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-09T22:51:21.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Google entra na onda de agentes fofinhos e lança Gemini Minis",
+          "link": "https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-09T19:14:05.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "O caminho para inovação em IA passa pelos EUA",
-          "link": "https://startups.com.br/artigo/o-caminho-para-inovacao-em-ia-passa-pelos-eua-2/",
-          "fonte": "Startups",
-          "data": "2026-12-08T20:30:00.000Z",
+          "titulo": "Sebrae se despede de Bruno Quick, protagonista de políticas públicas em prol dos empreendedores brasileiros",
+          "link": "https://agenciasebrae.com.br/cultura-empreendedora/sebrae-se-despede-de-bruno-quick-protagonista-de-politicas-publicas-em-prol-dos-empreendedores-brasileiros/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-12-09T22:09:14.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Mottu vira unicórnio com rodada de US$ 125M liderada pela Uber",
-          "link": "https://startups.com.br/negocios/rodada-de-investimento/mottu-vira-unicornio-com-rodada-de-us-125m-liderada-pela-uber/",
-          "fonte": "Startups",
-          "data": "2026-12-08T20:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "O possível “gol de placa” do Manchester United: venda por US$ 10 bilhões para consórcio saudita",
-          "link": "https://neofeed.com.br/negocios/o-possivel-gol-de-placa-do-manchester-united-venda-por-us-10-bilhoes-para-consorcio-saudita/",
+          "titulo": "EDP seleciona onde pôr energia para crescer no Brasil em meio aos cortes de geração",
+          "link": "https://neofeed.com.br/negocios/edp-seleciona-onde-por-energia-para-crescer-no-brasil-em-meio-aos-cortes-de-geracao/",
           "fonte": "NeoFeed",
-          "data": "2026-12-08T19:48:40.000Z",
+          "data": "2026-12-09T21:41:55.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Na IA, a maré não leva mais todo mundo para cima, dizem BlackRock e J.P. Morgan",
-          "link": "https://neofeed.com.br/negocios/na-ia-a-mare-nao-leva-mais-todo-mundo-para-cima-dizem-blackrock-e-j-p-morgan/",
-          "fonte": "NeoFeed",
-          "data": "2026-12-08T19:28:19.000Z",
+          "titulo": "O CEO de startup em dois tempos: 2º tempo",
+          "link": "https://startups.com.br/artigo/o-ceo-de-startup-em-dois-tempos-2o-tempo/",
+          "fonte": "Startups",
+          "data": "2026-12-09T20:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Como envelhecer com saúde? A missão do novo centro de pesquisa de R$ 10 mi da Unicamp",
-          "link": "https://exame.com/esg/como-envelhecer-com-saude-a-missao-do-novo-centro-de-pesquisa-de-r-10-mi-da-unicamp/",
+          "titulo": "Seguro aos 99 anos? Como o envelhecimento redesenha os negócios do Bradesco Seguros",
+          "link": "https://exame.com/esg/seguro-aos-99-anos-como-o-envelhecimento-redesenha-os-negocios-do-bradesco-seguros/",
           "fonte": "Exame",
-          "data": "2026-12-08T17:50:00.000Z",
+          "data": "2026-12-09T18:30:08.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Moises abre estúdio para artistas em SP e veta uso de gravações no treino de IA",
+          "link": "https://startups.com.br/musictech/moises-abre-estudio-para-artistas-em-sp-e-veta-uso-de-gravacoes-no-treino-de-ia/",
+          "fonte": "Startups",
+          "data": "2026-12-09T18:29:51.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Comissão pode votar parecer que reduz maioridade penal nesta terça",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-pode-votar-parecer-que-reduz-maioridade-penal-nesta-terca",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-08T12:28:00.000Z",
+          "titulo": "Comissão Mista de Orçamento aprova Lei de Diretrizes Orçamentárias",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias",
+          "fonte": "Agência Senado",
+          "data": "2026-12-09T23:05:50.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "Nos 300 dias do pacto contra feminicídio, Davi destaca atuação do Senado",
+          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/nos-300-dias-do-pacto-contra-feminicidio-davi-destaca-atuacao-do-senado",
+          "fonte": "Agência Senado",
+          "data": "2026-12-09T23:43:08.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Comissão especial da Câmara aprova proposta para reduzir maioridade penal",
-          "link": "https://g1.globo.com/politica/ao-vivo/camara-votacao-reducao-maioridade-penal.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-08T21:03:15.000Z",
-          "fontes": 1
+          "titulo": "Relator exclui taxação de alta renda do agro de pacote fiscal",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-09T22:49:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Lei que atualiza regras do Fust é sancionada com vetos",
-          "link": "https://www.camara.leg.br/noticias/1326604-lei-que-atualiza-regras-do-fust-e-sancionada-com-vetos",
+          "titulo": "Comissão aprova mudanças no Código de Trânsito; texto permite a jovens de 16 e 17 anos dirigir com acompanhante",
+          "link": "https://www.camara.leg.br/noticias/1327905-comissao-aprova-mudancas-no-codigo-de-transito-texto-permite-a-jovens-de-16-e-17-anos-dirigir-com-acompanhante",
           "fonte": "Agência Câmara",
-          "data": "2026-12-08T21:00:00.000Z",
-          "fontes": 1
+          "data": "2026-12-09T22:00:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Ministro da Justiça diz na Câmara que sua Pasta supervisiona a Polícia Federal, mas não dirige as investigações",
-          "link": "https://www.camara.leg.br/noticias/1327314-ministro-da-justica-diz-na-camara-que-sua-pasta-supervisiona-a-policia-federal-mas-nao-dirige-as-investigacoes",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-08T21:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Em sessão no Senado, prefeitos pedem reforma do pacto federativo",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/em-sessao-no-senado-prefeitos-pedem-reforma-do-pacto-federativo",
-          "fonte": "Agência Senado",
-          "data": "2026-12-08T20:55:06.000Z",
-          "fontes": 1
+          "titulo": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-09T20:13:00.000Z",
+          "fontes": 2
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Qual é o impacto da chegada da AfD ao poder no Leste da Alemanha?",
-          "link": "https://www.dw.com/pt-br/qual-é-o-impacto-da-chegada-da-afd-ao-poder-no-leste-da-alemanha/a-80170109?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Atentado contra helicóptero de presidente da Colômbia mata uma pessoa",
+          "link": "https://www.dw.com/pt-br/atentado-contra-helicóptero-de-presidente-da-colômbia-mata-uma-pessoa/a-80185705?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-08T20:18:00.000Z",
+          "data": "2026-12-09T21:54:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "A aliança entre a Coreia do Norte e a Rússia está em crise?",
-          "link": "https://www.dw.com/pt-br/a-aliança-entre-a-coreia-do-norte-e-a-rússia-está-em-crise/a-80173380?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-08T19:57:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Direita radical da Alemanha chega ao poder em um Estado pela 1ª vez desde a derrota dos nazistas na 2ª Guerra",
-          "link": "https://www.bbc.com/portuguese/articles/cqy4j2nmvppwo?at_medium=RSS&at_campaign=rss",
+          "titulo": "'Em quase 5 anos de guerra, nunca me senti tão apavorada': o relato dramático de uma jornalista em meio aos combates na Ucrânia",
+          "link": "https://www.bbc.com/portuguese/articles/c6n83p99v279o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-08T14:57:07.000Z",
+          "data": "2026-12-09T21:43:42.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Água é vida: Conferência em Abu Dhabi abre com um apelo à ação",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855109",
-          "fonte": "ONU News",
-          "data": "2026-12-08T12:00:00.000Z",
+          "titulo": "Parlamento de Israel derruba reforma judicial de Netanyahu",
+          "link": "https://www.dw.com/pt-br/parlamento-de-israel-derruba-reforma-judicial-de-netanyahu/a-80184483?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-09T18:42:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "América Latina recupera mais de 37 mil bens culturais em nove anos, mas tráfico segue ativo",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855105",
+          "titulo": "Como o auge da direita radical na Alemanha afeta os imigrantes latinos: 'Eles ficam irritados por respirarem o mesmo ar que eu'",
+          "link": "https://www.bbc.com/portuguese/articles/c6zjr2nv7j9po?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-09T14:50:38.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Ataques desalojam quase 55 mil pessoas no norte de Moçambique",
+          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855123",
           "fonte": "ONU News",
-          "data": "2026-12-08T12:00:00.000Z",
+          "data": "2026-12-09T12:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,39 +166,39 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Dólar fecha longe das máximas, mas sobe a R$ 5,72 em meio a críticas ao pacote fiscal",
-          "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-08T20:27:30.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
+          "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
           "fonte": "Agência Brasil",
-          "data": "2026-12-07T23:52:00.000Z",
+          "data": "2026-12-09T23:48:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Rota do Pequi: XP espera postura mais seletiva da Motiva e da EcoRodovias em leilão",
-          "link": "https://www.infomoney.com.br/mercados/rota-do-pequi-xp-espera-postura-mais-seletiva-da-motiva-e-da-ecorodovias-em-leilao/",
+          "titulo": "USDA inicia nova investigação sobre JBS e National Beef, da MBRF",
+          "link": "https://www.infomoney.com.br/mercados/usda-inicia-nova-investigacao-sobre-jbs-e-national-beef-da-mbrf-diz-wsj/",
           "fonte": "InfoMoney",
-          "data": "2026-12-08T21:00:00.000Z",
-          "fontes": 1
+          "data": "2026-12-09T22:52:56.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar",
+          "titulo": "Endividamento das famílias volta a subir após 2 meses e atinge 81,8% em novembro",
+          "link": "https://www.infomoney.com.br/economia/endividamento-das-familias-volta-a-subir-apos-2-meses-e-atinge-818-em-novembro/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-09T22:31:02.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
           "fonte": "Agência Brasil",
-          "data": "2026-12-08T20:59:00.000Z",
-          "fontes": 1
+          "data": "2026-12-09T21:57:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
-          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+          "titulo": "Brasil cai para 3º no ranking de maiores juros reais do mundo após Copom manter Selic; veja lista",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/09/ranking-juro-real-dezembro.ghtml",
           "fonte": "g1",
-          "data": "2026-12-08T20:55:42.000Z",
-          "fontes": 1
+          "data": "2026-12-09T21:54:57.000Z",
+          "fontes": 2
         }
       ]
     },
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Emendas, big techs e trava de gastos: o que há no novo ajuste fiscal",
-          "link": "https://www.nexojornal.com.br/expresso/2026/12/07/novo-ajuste-fiscal-pec-do-ajuste-fiscal-governo-lula",
+          "titulo": "O quanto o cenário externo impacta os juros no Brasil",
+          "link": "https://www.nexojornal.com.br/expresso/2026/12/09/juros-fed-copom-selic-hoje-inflacao-brasil",
           "fonte": "Nexo",
-          "data": "2026-12-07T21:19:46.000Z",
-          "fontes": 2,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Nem prender, nem soltar: como usar agentes de IA nas empresas com segurança?",
-          "link": "https://startups.com.br/eventos/nem-prender-nem-soltar-como-usar-agentes-de-ia-nas-empresas-com-seguranca/",
-          "fonte": "Startups",
-          "data": "2026-12-08T19:22:26.000Z",
+          "data": "2026-12-09T22:37:23.000Z",
           "fontes": 1,
-          "tema": "negocios"
+          "tema": "economia"
         },
         {
-          "titulo": "Escala 5×2, aplicativos e pejotização desafiam agenda trabalhista de Lula",
-          "link": "https://www.nexojornal.com.br/externo/2026/12/08/app-de-entrega-lei-trabalhista-escala-5-por-2-lula",
-          "fonte": "Nexo",
-          "data": "2026-12-08T18:58:26.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Entenda a briga na direita que envolve Eduardo Bolsonaro, Nikolas e Valdemar",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/08/entenda-a-briga-na-direita.ghtml",
+          "titulo": "Juros sobem nos EUA: entenda os impactos sobre o dólar, a inflação e a Selic no Brasil",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/09/juros-sobem-nos-eua-entenda-os-impactos-sobre-o-dolar-a-inflacao-e-a-selic-no-brasil.ghtml",
           "fonte": "g1",
-          "data": "2026-12-08T17:50:40.000Z",
+          "data": "2026-12-09T20:00:30.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "Por que o bacalhau virou o combustível econômico das expedições marítimas europeias",
+          "link": "https://super.abril.com.br/historia/por-que-o-bacalhau-virou-o-combustivel-economico-das-expedicoes-maritimas-europeias/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-09T19:00:38.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "Pacote de ajuste fiscal: entenda o que a Câmara e o Senado vão votar e como cada proposta tramita",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/09/pacote-de-ajuste-fiscal-entenda-discussao-na-camara-e-no-senado.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-09T17:23:09.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "'Você sabe qual é o escopo de um diretor?': a pergunta que ela faz a quem quer sair da gerência",
-          "link": "https://exame.com/carreira/voce-sabe-qual-e-o-escopo-de-um-diretor-a-pergunta-que-ela-faz-a-quem-quer-sair-da-gerencia/",
-          "fonte": "Exame",
-          "data": "2026-12-08T17:35:51.000Z",
+          "titulo": "Por que lançar o “rei da bateria” no Brasil? Gigante chinesa explica",
+          "link": "https://tecnoblog.net/noticias/por-que-fazer-um-celular-de-10-000-mah-gigante-chinesa-explica/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-09T14:40:22.000Z",
           "fontes": 1,
-          "tema": "negocios"
+          "tema": "tecnologia"
         }
       ]
     }

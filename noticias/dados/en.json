@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-08T21:10:10.237Z",
+  "atualizadoEm": "2026-12-09T23:54:04.048Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Seven key questions about the UK's social media ban for under-16s",
-          "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+          "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-08T09:59:39.000Z",
+          "data": "2026-12-09T23:48:03.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Tech Life",
-          "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-08T21:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "US government loosens block on wind power approvals",
-          "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-08T20:14:43.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
-          "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-08T20:04:38.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
-          "link": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
+          "titulo": "Amazon trials step-climbing robot delivery dog in Texas",
+          "link": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
           "fonte": "The Guardian",
-          "data": "2026-12-08T15:39:33.000Z",
+          "data": "2026-12-09T22:39:12.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-09T13:08:04.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+          "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-09T23:04:03.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Microsoft finally addresses years of complaints about Windows Search",
+          "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-09T22:18:23.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "The merger between Tesla and SpaceX has been called off",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off",
-          "fonte": "NPR",
-          "data": "2026-12-08T11:52:28.000Z",
+          "titulo": "Fed raises interest rates as Trump demands a cut - here's what it means",
+          "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-09T21:05:59.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Can $34,000 buy you a decent job in China? This family thought so",
+          "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-08T18:58:15.000Z",
+          "data": "2026-12-09T23:05:22.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+          "titulo": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
           "fonte": "NPR",
-          "data": "2026-12-08T18:31:00.000Z",
+          "data": "2026-12-09T16:20:13.000Z",
           "fontes": 1
         },
         {
-          "titulo": "World on borrowed time with AI safety, Microsoft warns",
-          "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-08T17:47:05.000Z",
+          "titulo": "Thousands 'sleep out' in solidarity with homeless this year",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
+          "fonte": "NPR",
+          "data": "2026-12-09T10:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Call to speed up botched insulation repairs over fears it could take 10 years",
-          "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-08T15:47:05.000Z",
+          "data": "2026-12-09T21:02:37.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
-          "fonte": "NPR",
-          "data": "2026-12-08T20:58:31.000Z",
-          "fontes": 4
-        },
-        {
-          "titulo": "Supreme Court wrestles with Arizona proof-of-citizenship, voter purge laws",
-          "link": "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/",
-          "fonte": "The Hill",
-          "data": "2026-12-08T20:28:34.000Z",
+          "titulo": "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown",
+          "link": "https://www.pbs.org/newshour/politics/watch-live-house-passes-short-term-government-funding-bill-in-bid-to-avoid-shutdown",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-09T20:13:39.000Z",
           "fontes": 2
         },
         {
-          "titulo": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+          "titulo": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
           "fonte": "NPR",
-          "data": "2026-12-08T11:57:52.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Did the NFL cause an Uncrustables shortage?",
-          "link": "https://thehill.com/policy/sports-gaming/6267073-nfl-smucker-uncrustables-shortage-denver-broncos/",
-          "fonte": "The Hill",
-          "data": "2026-12-08T20:55:26.000Z",
+          "data": "2026-12-09T23:47:39.000Z",
           "fontes": 1
         },
         {
-          "titulo": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-          "link": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+          "titulo": "The Fed raised rates again. What's next?",
+          "link": "https://thehill.com/newsletters/business-economy/6270428-the-fed-raised-rates-again-whats-next/",
+          "fonte": "The Hill",
+          "data": "2026-12-09T23:42:26.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "GOP Sen. Capito on shutdown talks and benefits of permitting reform",
+          "link": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
           "fonte": "PBS NewsHour",
-          "data": "2026-12-08T20:47:32.000Z",
+          "data": "2026-12-09T23:40:47.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "82 attorneys' law licenses are suspended over tampered bar exam scores in Arkansas",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6069818/82-attorneys-law-licenses-are-suspended-over-tampered-bar-exam-scores-in-arkansas",
+          "fonte": "NPR",
+          "data": "2026-12-09T23:35:57.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Peterson: Why this could be the last boring Fed meeting",
-          "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+          "titulo": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+          "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
           "fonte": "CNBC",
-          "data": "2026-12-08T16:05:05.000Z",
+          "data": "2026-12-09T22:59:12.000Z",
           "fontes": 1
         },
         {
-          "titulo": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
-          "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-          "fonte": "The Guardian",
-          "data": "2026-12-08T15:45:53.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Fed survey: After a December hike, inflation worries point to another one by spring",
-          "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+          "titulo": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+          "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
           "fonte": "CNBC",
-          "data": "2026-12-08T14:32:57.000Z",
+          "data": "2026-12-09T21:38:45.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+          "titulo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
           "fonte": "NPR",
-          "data": "2026-12-08T10:00:00.000Z",
+          "data": "2026-12-09T19:05:41.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Grand Theft Auto VI helps drive UK card spending to next level",
-          "link": "https://www.theguardian.com/business/2026/dec/08/grand-theft-auto-vi-uk-card-spending-november-barclays-transactions",
+          "titulo": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+          "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
           "fonte": "The Guardian",
-          "data": "2026-12-08T06:00:51.000Z",
+          "data": "2026-12-09T11:06:49.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "How the Fed raising rates might affect the economy",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6069525/how-the-fed-raising-rates-might-affect-the-economy",
+          "fonte": "NPR",
+          "data": "2026-12-09T09:41:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "How AOC 'exploded the possibility' of who can be in politics",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics",
-          "fonte": "NPR",
-          "data": "2026-12-08T20:58:32.000Z",
-          "fontes": 1,
+          "titulo": "How a Supreme Court case could make it harder to register to vote",
+          "link": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-08T23:40:29.000Z",
+          "fontes": 2,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "After Years of Controversy, Notre-Dame Cathedral Unveils Six Brand-New Stained-Glass Windows, Illuminating Biblical Scenes in Contemporary Style",
-          "link": "https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/",
-          "fonte": "Smithsonian",
-          "data": "2026-12-08T19:08:01.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-08T14:30:39.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
-          "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
-          "fonte": "The Guardian",
-          "data": "2026-12-08T14:00:42.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "What is a minyan? Supreme Court case highlights the deep importance of community in Jewish prayer",
-          "link": "https://theconversation.com/what-is-a-minyan-supreme-court-case-highlights-the-deep-importance-of-community-in-jewish-prayer-298423",
+          "titulo": "AI helped find a weakness in internet security – what it means for your digital privacy",
+          "link": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
           "fonte": "The Conversation",
-          "data": "2026-12-08T13:34:06.000Z",
+          "data": "2026-12-09T23:16:13.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
+          "link": "https://www.pbs.org/newshour/politics/aoc-isnt-running-for-president-which-other-bernie-sanders-loyalists-are-stepping-into-the-void",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-09T22:16:43.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
+        },
+        {
+          "titulo": "What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery",
+          "link": "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/",
+          "fonte": "Smithsonian",
+          "data": "2026-12-09T20:50:12.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages",
+          "link": "https://theconversation.com/how-the-federal-reserves-rate-hike-will-affect-your-borrowing-from-credit-cards-to-mortgages-298674",
+          "fonte": "The Conversation",
+          "data": "2026-12-09T19:32:36.000Z",
+          "fontes": 1,
+          "tema": "economia"
         }
       ]
     }
