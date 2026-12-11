@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-09T23:54:04.048Z",
+  "atualizadoEm": "2026-12-11T02:21:46.123Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Europa lleva años intentando limitar el poder de las big tech. Amazon y Microsoft se han hecho con las llaves de su nube",
-          "link": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube",
+          "titulo": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
+          "link": "https://www.xataka.com/aplicaciones/linus-torvalds-llevaba-anos-sufriendo-cortes-wifi-su-portatil-ha-arreglado-tocando-linea-codigo",
           "fonte": "Xataka",
-          "data": "2026-12-09T23:02:00.000Z",
+          "data": "2026-12-10T21:01:20.000Z",
           "fontes": 1
         },
         {
-          "titulo": "ChatGPT y Gemini logran lo impensable y destronan a las apps más populares del iPhone",
-          "link": "https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/",
+          "titulo": "Lo próximo de ChatGPT podrá hacer llamadas por ti",
+          "link": "https://hipertextual.com/tecnologia/openai-chatgpt-dots-llamadas-en-tu-nombre/",
           "fonte": "Hipertextual",
-          "data": "2026-12-09T22:50:00.000Z",
+          "data": "2026-12-10T20:10:47.000Z",
           "fontes": 1
         },
         {
-          "titulo": "«Doom exige tu silencio»: Los hermanos Russo piden que no hagas spoilers de ‘Avengers: Doomsday’",
-          "link": "https://hipertextual.com/cine-television/hermanos-russo-cartas-no-spoilers-avengers-doomsday/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-09T21:46:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Europa se ha asomado esta semana a un \"apagón\". La pregunta es si debemos culpar a las nucleares o a las renovables",
-          "link": "https://www.xataka.com/energia/crisis-electrica-europea-7-diciembre-fallaron-nucleares-francesas-quedo-al-descubierto-vulnerabilidad-sistema-energetico-aleman",
+          "titulo": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
+          "link": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
           "fonte": "Xataka",
-          "data": "2026-12-09T21:00:54.000Z",
+          "data": "2026-12-10T20:01:23.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
-          "link": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
+          "titulo": "Si siempre olvidas dónde dejas las cosas, lo último de Gemini te interesa",
+          "link": "https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-10T18:10:45.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Piratas en las ‘apps’",
+          "link": "https://elpais.com/tecnologia/branded/ocurrio-en-internet/2026-12-10/piratas-en-las-apps.html",
           "fonte": "El País",
-          "data": "2026-12-09T18:09:20.000Z",
+          "data": "2026-12-10T10:44:29.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "TQ Eurocredit y Profitus financian la compra del Marbella Arena",
-          "link": "https://www.expansion.com/empresas/2026/12/10/tq-eurocredit-profitus-financian-compra-marbella-arena.html",
-          "fonte": "Expansión",
-          "data": "2026-12-09T23:04:26.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Adif permite a Renfe, Iryo y Ouigo realizar viajes sin pasajeros en la vía Madrid-Andalucía",
-          "link": "https://www.expansion.com/empresas/transporte/2026/12/09/adif-permite-renfe-iryo-ouigo-realizar-viajes-pasajeros-via-madrid-andalucia.html",
-          "fonte": "Expansión",
-          "data": "2026-12-09T20:25:49.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Red.es respalda con un millón la incorporación de IA conversacional en la plataforma de gestión de compras de Fullstep",
-          "link": "https://cincodias.elpais.com/companias/2026-12-09/redes-respalda-con-un-millon-la-incorporacion-de-ia-conversacional-en-la-plataforma-de-gestion-de-compras-de-fullstep.html",
+          "titulo": "Tendam compra la firma de sastrería española Silbon, su primera adquisición bajo propiedad emiratí",
+          "link": "https://cincodias.elpais.com/companias/2026-12-10/tendam-compra-la-firma-de-sastreria-espanola-silbon-su-primera-adquisicion-bajo-propiedad-emirati.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-09T12:02:59.000Z",
-          "fontes": 1
+          "data": "2026-12-10T16:29:23.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Samsung compra Modexus por 14.500 millones en la mayor adquisición de su historia",
-          "link": "https://cincodias.elpais.com/companias/2026-12-09/samsung-compra-modexus-por-14500-millones-en-la-mayor-adquisicion-de-su-historia.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-09T09:35:22.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Baqueira Beret bate su récord de ingresos con 76 millones de euros",
-          "link": "https://www.expansion.com/catalunya/2026/12/09/baqueira-beret-bate-record-ingresos-76-millones-euros.html",
+          "titulo": "La subida de los tipos amenaza un nuevo récord del M&A europeo en 2027",
+          "link": "https://www.expansion.com/empresas/banca/2026/12/11/subida-tipos-amenaza-nuevo-record-m-europeo-2027.html",
           "fonte": "Expansión",
-          "data": "2026-12-09T20:12:40.000Z",
+          "data": "2026-12-11T00:46:38.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "ING se abre a compras en España en consumo, seguros y pagos",
+          "link": "https://www.expansion.com/empresas/banca/2026/12/11/ing-abre-compras-espana-consumo-seguros-pagos.html",
+          "fonte": "Expansión",
+          "data": "2026-12-11T00:45:40.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Ganvam prevé rozar las ventas de turismos prepandemia en 2027, pero exige un plan de renovación del parque",
+          "link": "https://cincodias.elpais.com/companias/2026-12-10/ganvam-preve-rozar-las-ventas-de-turismos-prepandemia-en-2027-pero-exige-un-plan-de-renovacion-del-parque.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-10T18:31:46.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Telefónica pone a la venta su filial alemana de tecnología BE-terna",
+          "link": "https://www.expansion.com/empresas/telecomunicaciones/2026/12/11/telefonica-pone-venta-filial-alemana-tecnologia-be-terna.html",
+          "fonte": "Expansión",
+          "data": "2026-12-11T00:44:47.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "La Policía cree que las joyas de Zapatero pudieron ser fabricadas por la firma libanesa Tufenkjian",
-          "link": "https://www.abc.es/espana/policia-cree-joyas-zapatero-pudieron-fabricadas-firma-20261209181900-nt.html",
+          "titulo": "El choque por el Consejo Europeo enturbia más el encuentro entre Feijóo y Sánchez",
+          "link": "https://www.abc.es/espana/choque-consejo-europeo-enturbia-encuentro-feijoo-sanchez-20261211013438-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-09T19:56:00.000Z",
-          "fontes": 4
+          "data": "2026-12-11T00:35:31.000Z",
+          "fontes": 3
         },
         {
-          "titulo": "Vox deja el Congreso en vilo con su ofensiva contra el voto exterior",
-          "link": "https://www.eldiario.es/politica/vox-deja-congreso-vilo-ofensiva-voto-exterior_1_13725517.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-09T21:51:52.000Z",
+          "titulo": "La Udef vincula las joyas de Zapatero a la joyería libanesa Tufenkjian",
+          "link": "https://www.elmundo.es/espana/2026/12/09/6b198c66e4d4d8c14d8b45bc.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-09T17:40:58.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "Illa no quiere tener su \"procés\" con el Gobierno de Feijóo",
+          "link": "https://www.elmundo.es/cataluna/2026/12/11/6b1afda2e9cf4a10788b4596.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-10T23:03:02.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Urtasun da un paso atrás y renuncia a su acta de diputado tras el batacazo de Frente Amplio",
-          "link": "https://www.abc.es/espana/urtasun-paso-atras-renuncia-acta-tras-batacazo-20261209190945-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-09T19:18:55.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "La Fundación Disenso, financiada por Vox, pide que el partido de Abascal entre en el Gobierno",
-          "link": "https://www.eldiario.es/politica/fundacion-disenso-financiada-vox-pide-partido-abascal-gobierno_1_13724848.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-09T15:48:14.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "El Consejo del Poder Judicial abre una investigación al juez que pedía “firmas” contra el ministro Marlaska",
-          "link": "https://elpais.com/espana/2026-12-09/el-poder-judicial-abre-una-investigacion-al-juez-en-activo-que-pedia-firmas-contra-marlaska.html",
+          "titulo": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
+          "link": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
           "fonte": "El País",
-          "data": "2026-12-09T14:29:03.000Z",
+          "data": "2026-12-10T17:28:50.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "El PP confirma que derogará la ley de memoria democrática y la de amnistía",
+          "link": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
+          "fonte": "El País",
+          "data": "2026-12-10T12:41:18.000Z",
           "fontes": 2
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Viviendas iniciadas y precio de la vivienda",
-          "link": "https://www.eldiario.es/economia/viviendas-iniciadas-precio-vivienda_129_13723629.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-09T21:51:59.000Z",
-          "fontes": 1
-        },
-        {
           "titulo": "Trump acusa a la Reserva Federal de \"hacer todo lo posible por acabar con la mejor economía de la historia de EEUU\" tras la subida de tipos",
           "link": "https://www.eldiario.es/economia/trump-acusa-reserva-federal-posible-acabar-mejor-economia-historia-eeuu-subida-tipos_1_13725735.html",
           "fonte": "elDiario.es",
           "data": "2026-12-09T21:28:21.000Z",
-          "fontes": 1
+          "fontes": 2
         },
         {
-          "titulo": "Renfe, Iryo y Ouigo reciben permiso para circular en pruebas en el corredor Madrid-Andalucía",
-          "link": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
+          "titulo": "Martín Tolcachir (Dia): “Hemos recuperado la capacidad de pagar dividendo al accionista”",
+          "link": "https://cincodias.elpais.com/companias/2026-12-10/martin-tolcachir-dia-hemos-recuperado-la-capacidad-de-pagar-dividendo-al-accionista.html",
           "fonte": "El País",
-          "data": "2026-12-09T18:38:12.000Z",
+          "data": "2026-12-10T22:23:02.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Bruselas lanza su arsenal de medidas para contener la avalancha comercial china",
-          "link": "https://elpais.com/economia/2026-12-09/bruselas-lanza-su-arsenal-de-medidas-para-contener-la-avalancha-comercial-china.html",
-          "fonte": "El País",
-          "data": "2026-12-09T13:59:48.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "La Reserva Federal desoye a Trump y vuelve a subir los tipos de interés un cuarto de punto ante la escalada de la inflación",
-          "link": "https://www.eldiario.es/economia/reserva-federal-desoye-trump-vuelve-subir-tipos-interes-cuarto-punto-escalada-inflacion_1_13724883.html",
+          "titulo": "Un asesor de Ayuso que cobra 84.703 euros anuales dirige un centro de una universidad privada",
+          "link": "https://www.eldiario.es/economia/asesor-ayuso-cobra-84-703-euros-anuales-dirige-centro-universidad-privada_1_13716315.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-09T19:01:10.000Z",
+          "data": "2026-12-10T21:40:26.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "La presión fiscal en España crece tres veces más que la de la OCDE y se sitúa en el 37,6%",
+          "link": "https://elpais.com/economia/2026-12-10/la-presion-fiscal-en-espana-crece-tres-veces-mas-que-la-de-la-ocde-y-se-situa-en-el-376.html",
+          "fonte": "El País",
+          "data": "2026-12-10T12:36:12.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Los 10.000 millones en ayudas para la compra de vivienda, congelados y pendientes del cambio de Gobierno",
+          "link": "https://www.eldiario.es/economia/10-000-millones-ayudas-compra-vivienda-congelados-pendientes-cambio-gobierno_1_13725055.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-10T21:40:22.000Z",
           "fontes": 1
         }
       ]
@@ -165,6 +165,30 @@
     {
       "id": "curiosidades",
       "itens": [
+        {
+          "titulo": "¿Qué puede hacer el partido de extrema derecha AfD con su nuevo poder en el este de Alemania?",
+          "link": "https://www.bbc.com/mundo/articles/cqrlgwkwlen3o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC Mundo",
+          "data": "2026-12-10T11:16:27.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "¿Cómo ‘no’ activar a un desempleado?",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-10/como-no-activar-a-un-desempleado.html",
+          "fonte": "El País",
+          "data": "2026-12-10T04:45:00.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "Las claves: un oscuro noviembre contribuye a subir aún más el precio de la luz",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-10/las-claves-un-oscuro-noviembre-contribuye-a-subir-aun-mas-el-precio-de-la-luz.html",
+          "fonte": "El País",
+          "data": "2026-12-10T04:40:00.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
         {
           "titulo": "Antes o después de las municipales: cómo influye la fecha de la sucesión de Sánchez en las estrategias orgánicas del PSOE",
           "link": "https://www.eldiario.es/politica/despues-municipales-influye-fecha-sucesion-sanchez-estrategias-organicas-psoe_1_13725344.html",
@@ -180,30 +204,6 @@
           "data": "2026-12-09T18:00:00.000Z",
           "fontes": 1,
           "tema": "negocios"
-        },
-        {
-          "titulo": "Cómo tener tu Dot en ChatGPT: qué necesitas y todo lo que puedes hacer con este agente de IA",
-          "link": "https://www.xataka.com/robotica-e-ia/como-tener-tu-dot-chatgpt-que-necesitas-todo-que-puedes-hacer-este-agente-ia",
-          "fonte": "Xataka",
-          "data": "2026-12-09T15:00:59.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Ni salir a Bolsa ni trabajar con prisa: las claves de Sisley, la empresa cosmética francesa que cumple medio siglo",
-          "link": "https://elpais.com/eps/2026-12-09/ni-salir-a-bolsa-ni-trabajar-con-prisa-las-claves-de-sisley-la-empresa-cosmetica-francesa-que-cumple-medio-siglo.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-09T04:40:00.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "El Congreso que viene: ¿sin pinganillos, con agitadores ultras y con un reforzado ‘jefe de la oposición’?",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-09/el-congreso-que-viene-sin-pinganillos-con-agitadores-ultras-y-con-un-reforzado-jefe-de-la-oposicion.html",
-          "fonte": "El País",
-          "data": "2026-12-09T04:30:01.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
         }
       ]
     }

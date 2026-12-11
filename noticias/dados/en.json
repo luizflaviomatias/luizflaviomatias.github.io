@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-09T23:54:04.048Z",
+  "atualizadoEm": "2026-12-11T02:21:46.123Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+          "titulo": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
           "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-09T23:48:03.000Z",
-          "fontes": 2
+          "data": "2026-12-10T10:10:25.000Z",
+          "fontes": 3
         },
         {
-          "titulo": "Amazon trials step-climbing robot delivery dog in Texas",
-          "link": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+          "titulo": "Your personal information has been stolen in a cyber-attack. Can you sue?",
+          "link": "https://www.theguardian.com/technology/2026/dec/11/your-personal-information-has-been-stolen-in-a-cyber-attack-can-you-sue",
           "fonte": "The Guardian",
-          "data": "2026-12-09T22:39:12.000Z",
+          "data": "2026-12-10T14:00:31.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Why packaging is becoming collectable",
+          "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-09T13:08:04.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-          "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-09T23:04:03.000Z",
+          "data": "2026-12-11T00:02:31.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Microsoft finally addresses years of complaints about Windows Search",
-          "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+          "titulo": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+          "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
           "fonte": "Ars Technica",
-          "data": "2026-12-09T22:18:23.000Z",
+          "data": "2026-12-10T22:31:22.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+          "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-10T21:02:53.000Z",
           "fontes": 1
         }
       ]
@@ -53,31 +53,31 @@
           "fontes": 2
         },
         {
-          "titulo": "Can $34,000 buy you a decent job in China? This family thought so",
-          "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+          "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-09T23:05:22.000Z",
+          "data": "2026-12-11T01:17:07.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
+          "titulo": "Inflation stays high at 3.7% in November even as gas prices fall",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
           "fonte": "NPR",
-          "data": "2026-12-09T16:20:13.000Z",
+          "data": "2026-12-10T13:40:28.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Thousands 'sleep out' in solidarity with homeless this year",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
+          "titulo": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
           "fonte": "NPR",
-          "data": "2026-12-09T10:00:00.000Z",
+          "data": "2026-12-10T09:44:25.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Should you always go to work socials?",
+          "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-09T21:02:37.000Z",
+          "data": "2026-12-11T00:01:36.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown",
-          "link": "https://www.pbs.org/newshour/politics/watch-live-house-passes-short-term-government-funding-bill-in-bid-to-avoid-shutdown",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-09T20:13:39.000Z",
+          "titulo": "Trump administration ends deportation protections for Lebanese immigrants",
+          "link": "https://thehill.com/homenews/administration/6273287-trump-terminates-lebanon-tps/",
+          "fonte": "The Hill",
+          "data": "2026-12-10T22:54:07.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-          "fonte": "NPR",
-          "data": "2026-12-09T23:47:39.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "The Fed raised rates again. What's next?",
-          "link": "https://thehill.com/newsletters/business-economy/6270428-the-fed-raised-rates-again-whats-next/",
+          "titulo": "Outgoing Rep. Scott Perry to lead Freedom Caucus's fundraising arm",
+          "link": "https://thehill.com/homenews/house/6273657-house-freedom-caucus-fund-scott-perry/",
           "fonte": "The Hill",
-          "data": "2026-12-09T23:42:26.000Z",
+          "data": "2026-12-11T02:11:29.000Z",
           "fontes": 1
         },
         {
-          "titulo": "GOP Sen. Capito on shutdown talks and benefits of permitting reform",
-          "link": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
+          "titulo": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
+          "link": "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says",
           "fonte": "PBS NewsHour",
-          "data": "2026-12-09T23:40:47.000Z",
+          "data": "2026-12-11T00:47:37.000Z",
           "fontes": 1
         },
         {
-          "titulo": "82 attorneys' law licenses are suspended over tampered bar exam scores in Arkansas",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6069818/82-attorneys-law-licenses-are-suspended-over-tampered-bar-exam-scores-in-arkansas",
+          "titulo": "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
+          "link": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-11T00:38:48.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
           "fonte": "NPR",
-          "data": "2026-12-09T23:35:57.000Z",
+          "data": "2026-12-10T23:03:18.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-          "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+          "titulo": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
           "fonte": "CNBC",
-          "data": "2026-12-09T22:59:12.000Z",
-          "fontes": 1
+          "data": "2026-12-10T22:57:36.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-          "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-          "fonte": "CNBC",
-          "data": "2026-12-09T21:38:45.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
-          "fonte": "NPR",
-          "data": "2026-12-09T19:05:41.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-          "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+          "titulo": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+          "link": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
           "fonte": "The Guardian",
-          "data": "2026-12-09T11:06:49.000Z",
+          "data": "2026-12-10T23:21:48.000Z",
           "fontes": 1
         },
         {
-          "titulo": "How the Fed raising rates might affect the economy",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6069525/how-the-fed-raising-rates-might-affect-the-economy",
+          "titulo": "US stocks tumble amid fears over AI overspending and higher interest rates",
+          "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+          "fonte": "The Guardian",
+          "data": "2026-12-10T22:02:47.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+          "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+          "fonte": "CNBC",
+          "data": "2026-12-10T19:51:51.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Labor Department releases cost-of-living report",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report",
           "fonte": "NPR",
-          "data": "2026-12-09T09:41:00.000Z",
+          "data": "2026-12-10T09:45:59.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "How a Supreme Court case could make it harder to register to vote",
-          "link": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-08T23:40:29.000Z",
+          "titulo": "How the Fed's interest rate hike could affect consumer prices",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices",
+          "fonte": "NPR",
+          "data": "2026-12-10T09:45:53.000Z",
           "fontes": 2,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "AI helped find a weakness in internet security – what it means for your digital privacy",
-          "link": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
-          "fonte": "The Conversation",
-          "data": "2026-12-09T23:16:13.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
-          "link": "https://www.pbs.org/newshour/politics/aoc-isnt-running-for-president-which-other-bernie-sanders-loyalists-are-stepping-into-the-void",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-09T22:16:43.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery",
-          "link": "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/",
-          "fonte": "Smithsonian",
-          "data": "2026-12-09T20:50:12.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages",
-          "link": "https://theconversation.com/how-the-federal-reserves-rate-hike-will-affect-your-borrowing-from-credit-cards-to-mortgages-298674",
-          "fonte": "The Conversation",
-          "data": "2026-12-09T19:32:36.000Z",
-          "fontes": 1,
           "tema": "economia"
+        },
+        {
+          "titulo": "How Nvidia has tried to influence congressional regulation",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
+          "fonte": "NPR",
+          "data": "2026-12-10T14:13:46.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Venus May Have Once Been Able to Host Life—but Only for a Brief Time Early in Its History, Computer Simulations Suggest",
+          "link": "https://www.smithsonianmag.com/smart-news/venus-may-have-once-been-able-to-host-life-but-only-for-a-brief-time-early-in-its-history-computer-simulations-suggest-180990011/",
+          "fonte": "Smithsonian",
+          "data": "2026-12-10T14:00:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Supreme Court considers the AR-15 ban and the purposes of the 2nd Amendment – what do the oral arguments tell us?",
+          "link": "https://theconversation.com/supreme-court-considers-the-ar-15-ban-and-the-purposes-of-the-2nd-amendment-what-do-the-oral-arguments-tell-us-298186",
+          "fonte": "The Conversation",
+          "data": "2026-12-10T13:16:59.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Ukraine’s 5 defense options to counter Russia’s brutal air campaign as winter looms",
+          "link": "https://theconversation.com/ukraines-5-defense-options-to-counter-russias-brutal-air-campaign-as-winter-looms-298215",
+          "fonte": "The Conversation",
+          "data": "2026-12-10T13:15:38.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
         }
       ]
     }
