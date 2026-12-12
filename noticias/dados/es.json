@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-11T02:21:46.123Z",
+  "atualizadoEm": "2026-12-12T02:11:33.691Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
-          "link": "https://www.xataka.com/aplicaciones/linus-torvalds-llevaba-anos-sufriendo-cortes-wifi-su-portatil-ha-arreglado-tocando-linea-codigo",
+          "titulo": "Dario Amodei, CEO de Anthropic, lanza un dardo indirecto a Jensen Huang y a Mark Zuckerberg: \"No creo que entiendan la naturaleza de estos sistemas\"",
+          "link": "https://www.xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-lanza-dardo-indirecto-a-jensen-huang-a-mark-zuckerberg-no-creo-que-entiendan-naturaleza-estos-sistemas",
           "fonte": "Xataka",
-          "data": "2026-12-10T21:01:20.000Z",
-          "fontes": 1
+          "data": "2026-12-11T11:59:24.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Lo próximo de ChatGPT podrá hacer llamadas por ti",
-          "link": "https://hipertextual.com/tecnologia/openai-chatgpt-dots-llamadas-en-tu-nombre/",
+          "titulo": "Volkswagen sigue los pasos de Tesla y anuncia una iniciativa para diseñar sus propios chips",
+          "link": "https://hipertextual.com/movilidad/volkswagen-chips-propios-coches-futuro/",
           "fonte": "Hipertextual",
-          "data": "2026-12-10T20:10:47.000Z",
+          "data": "2026-12-11T20:20:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
-          "link": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
+          "titulo": "La UE da luz verde al euro digital y prepara el camino para su entrada en vigor",
+          "link": "https://www.xataka.com/empresas-y-economia/ue-da-luz-verde-al-euro-digital-prepara-camino-para-su-entrada-vigor",
           "fonte": "Xataka",
-          "data": "2026-12-10T20:01:23.000Z",
+          "data": "2026-12-11T19:17:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Si siempre olvidas dónde dejas las cosas, lo último de Gemini te interesa",
-          "link": "https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/",
+          "titulo": "Motorola se adelanta a los AirPods: prepara sus propios auriculares con cámaras",
+          "link": "https://hipertextual.com/tecnologia/motorola-se-adelanta-a-los-airpods-prepara-sus-propios-auriculares-con-camaras/",
           "fonte": "Hipertextual",
-          "data": "2026-12-10T18:10:45.000Z",
+          "data": "2026-12-11T19:15:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Piratas en las ‘apps’",
-          "link": "https://elpais.com/tecnologia/branded/ocurrio-en-internet/2026-12-10/piratas-en-las-apps.html",
+          "titulo": "La Organización Nacional de Trasplantes sufre un ciberataque",
+          "link": "https://elpais.com/tecnologia/2026-12-11/la-organizacion-nacional-de-transplantes-sufre-un-ciberataque.html",
           "fonte": "El País",
-          "data": "2026-12-10T10:44:29.000Z",
+          "data": "2026-12-11T14:23:20.000Z",
           "fontes": 1
         }
       ]
@@ -46,6 +46,13 @@
       "id": "negocios",
       "itens": [
         {
+          "titulo": "Segismundo García dimite como administrador de Sargadelos, pero sigue siendo el dueño",
+          "link": "https://www.expansion.com/galicia/2026/12/11/segismundo-garcia-dimite-administrador-sargadelos-sigue-siendo-dueno.html",
+          "fonte": "Expansión",
+          "data": "2026-12-11T15:09:31.000Z",
+          "fontes": 2
+        },
+        {
           "titulo": "Tendam compra la firma de sastrería española Silbon, su primera adquisición bajo propiedad emiratí",
           "link": "https://cincodias.elpais.com/companias/2026-12-10/tendam-compra-la-firma-de-sastreria-espanola-silbon-su-primera-adquisicion-bajo-propiedad-emirati.html",
           "fonte": "Cinco Días",
@@ -53,31 +60,24 @@
           "fontes": 2
         },
         {
-          "titulo": "La subida de los tipos amenaza un nuevo récord del M&A europeo en 2027",
-          "link": "https://www.expansion.com/empresas/banca/2026/12/11/subida-tipos-amenaza-nuevo-record-m-europeo-2027.html",
+          "titulo": "FlixBus rompe el cerco español del autobús con una línea a Ámsterdam",
+          "link": "https://www.expansion.com/empresas/transporte/2026/12/12/flixbus-rompe-cerco-espanol-autobus-linea-amsterdam.html",
           "fonte": "Expansión",
-          "data": "2026-12-11T00:46:38.000Z",
+          "data": "2026-12-11T23:20:35.000Z",
           "fontes": 1
         },
         {
-          "titulo": "ING se abre a compras en España en consumo, seguros y pagos",
-          "link": "https://www.expansion.com/empresas/banca/2026/12/11/ing-abre-compras-espana-consumo-seguros-pagos.html",
-          "fonte": "Expansión",
-          "data": "2026-12-11T00:45:40.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Ganvam prevé rozar las ventas de turismos prepandemia en 2027, pero exige un plan de renovación del parque",
-          "link": "https://cincodias.elpais.com/companias/2026-12-10/ganvam-preve-rozar-las-ventas-de-turismos-prepandemia-en-2027-pero-exige-un-plan-de-renovacion-del-parque.html",
+          "titulo": "Vodafone Lab, un punto de reunión de empresas y expertos del mundo de la tecnología",
+          "link": "https://cincodias.elpais.com/smartlife/pymes/2026-12-11/vodafone-lab-empresas-expertos-tecnologia.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-10T18:31:46.000Z",
+          "data": "2026-12-11T18:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Telefónica pone a la venta su filial alemana de tecnología BE-terna",
-          "link": "https://www.expansion.com/empresas/telecomunicaciones/2026/12/11/telefonica-pone-venta-filial-alemana-tecnologia-be-terna.html",
+          "titulo": "Una odisea espacial europea para salir de la órbita de Musk",
+          "link": "https://www.expansion.com/economia/financial-times/2026/12/12/odisea-espacial-europea-salir-orbita-musk.html",
           "fonte": "Expansión",
-          "data": "2026-12-11T00:44:47.000Z",
+          "data": "2026-12-11T23:20:33.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "El choque por el Consejo Europeo enturbia más el encuentro entre Feijóo y Sánchez",
-          "link": "https://www.abc.es/espana/choque-consejo-europeo-enturbia-encuentro-feijoo-sanchez-20261211013438-nt.html",
+          "titulo": "La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox",
+          "link": "https://www.abc.es/espana/junta-electoral-rechaza-repetir-elecciones-melilla-pedian-20261211140138-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-11T00:35:31.000Z",
+          "data": "2026-12-11T20:21:42.000Z",
           "fontes": 3
         },
         {
-          "titulo": "La Udef vincula las joyas de Zapatero a la joyería libanesa Tufenkjian",
-          "link": "https://www.elmundo.es/espana/2026/12/09/6b198c66e4d4d8c14d8b45bc.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-09T17:40:58.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "Illa no quiere tener su \"procés\" con el Gobierno de Feijóo",
-          "link": "https://www.elmundo.es/cataluna/2026/12/11/6b1afda2e9cf4a10788b4596.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-10T23:03:02.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
+          "titulo": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
+          "link": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html",
           "fonte": "El País",
-          "data": "2026-12-10T17:28:50.000Z",
+          "data": "2026-12-11T17:56:02.000Z",
           "fontes": 2
         },
         {
-          "titulo": "El PP confirma que derogará la ley de memoria democrática y la de amnistía",
-          "link": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
-          "fonte": "El País",
-          "data": "2026-12-10T12:41:18.000Z",
+          "titulo": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
+          "link": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-11T15:43:45.000Z",
           "fontes": 2
+        },
+        {
+          "titulo": "El aplazamiento del Consejo a petición de Sánchez descabalga todo el calendario político de la UE",
+          "link": "https://www.abc.es/espana/aplazamiento-consejo-peticion-sanchez-descabalga-calendario-politico-20261212012028-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-12T01:00:41.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Un político marroquí anexionista entre los asaltantes de Ceuta",
+          "link": "https://www.elmundo.es/espana/2026/12/12/6b1c5117e9cf4aeb158b45ad.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-12T00:20:39.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Trump acusa a la Reserva Federal de \"hacer todo lo posible por acabar con la mejor economía de la historia de EEUU\" tras la subida de tipos",
-          "link": "https://www.eldiario.es/economia/trump-acusa-reserva-federal-posible-acabar-mejor-economia-historia-eeuu-subida-tipos_1_13725735.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-09T21:28:21.000Z",
+          "titulo": "La UE sube los impuestos mínimos al tabaco y obliga a gravar los derivados de la nicotina",
+          "link": "https://elpais.com/economia/2026-12-11/la-ue-sube-los-impuestos-minimos-al-tabaco-y-obliga-a-gravar-los-derivados-de-la-nicotina.html",
+          "fonte": "El País",
+          "data": "2026-12-11T17:32:46.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Martín Tolcachir (Dia): “Hemos recuperado la capacidad de pagar dividendo al accionista”",
-          "link": "https://cincodias.elpais.com/companias/2026-12-10/martin-tolcachir-dia-hemos-recuperado-la-capacidad-de-pagar-dividendo-al-accionista.html",
-          "fonte": "El País",
-          "data": "2026-12-10T22:23:02.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Un asesor de Ayuso que cobra 84.703 euros anuales dirige un centro de una universidad privada",
-          "link": "https://www.eldiario.es/economia/asesor-ayuso-cobra-84-703-euros-anuales-dirige-centro-universidad-privada_1_13716315.html",
+          "titulo": "Primera huelga de riders en toda España: CCOO llama a parar en Navidad y Año Nuevo",
+          "link": "https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-10T21:40:26.000Z",
-          "fontes": 1
+          "data": "2026-12-11T09:49:01.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "La presión fiscal en España crece tres veces más que la de la OCDE y se sitúa en el 37,6%",
-          "link": "https://elpais.com/economia/2026-12-10/la-presion-fiscal-en-espana-crece-tres-veces-mas-que-la-de-la-ocde-y-se-situa-en-el-376.html",
-          "fonte": "El País",
-          "data": "2026-12-10T12:36:12.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Los 10.000 millones en ayudas para la compra de vivienda, congelados y pendientes del cambio de Gobierno",
-          "link": "https://www.eldiario.es/economia/10-000-millones-ayudas-compra-vivienda-congelados-pendientes-cambio-gobierno_1_13725055.html",
+          "titulo": "China arrebata a Europa el cetro de potencia comercial y le gana cuota industrial en su propio mercado",
+          "link": "https://www.eldiario.es/economia/china-arrebata-europa-cetro-potencia-comercial-le-gana-cuota-industrial-propio-mercado_129_13730205.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-10T21:40:22.000Z",
+          "data": "2026-12-11T20:23:53.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El euro digital sortea otra piedra del camino",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-11/el-euro-digital-sortea-otra-piedra-del-camino.html",
+          "fonte": "El País",
+          "data": "2026-12-11T17:38:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "¿Qué pasa con los billetes de tren entre Madrid y Andalucía? Los viajeros, a la espera de saber si circularán para Navidad",
+          "link": "https://www.eldiario.es/economia/pasa-billetes-tren-madrid-andalucia-viajeros-espera-si-circularan-navidad_1_13730844.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-11T20:23:51.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "¿Qué puede hacer el partido de extrema derecha AfD con su nuevo poder en el este de Alemania?",
-          "link": "https://www.bbc.com/mundo/articles/cqrlgwkwlen3o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC Mundo",
-          "data": "2026-12-10T11:16:27.000Z",
+          "titulo": "Así es el Landtrek de Iturri: el todoterreno militar que renueva la flota del Ejército de Tierra",
+          "link": "https://www.abc.es/espana/landtrek-iturri-todoterreno-militar-renueva-flota-ejercito-20261212011320-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-12T00:14:45.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "¿Cómo ‘no’ activar a un desempleado?",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-10/como-no-activar-a-un-desempleado.html",
-          "fonte": "El País",
-          "data": "2026-12-10T04:45:00.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "Las claves: un oscuro noviembre contribuye a subir aún más el precio de la luz",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-10/las-claves-un-oscuro-noviembre-contribuye-a-subir-aun-mas-el-precio-de-la-luz.html",
-          "fonte": "El País",
-          "data": "2026-12-10T04:40:00.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "Antes o después de las municipales: cómo influye la fecha de la sucesión de Sánchez en las estrategias orgánicas del PSOE",
-          "link": "https://www.eldiario.es/politica/despues-municipales-influye-fecha-sucesion-sanchez-estrategias-organicas-psoe_1_13725344.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-09T21:51:54.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Las fusiones de agujeros negros podrían seguir una conjetura de máxima entropía",
-          "link": "https://muyinteresante.okdiario.com/ciencia/fusiones-agujeros-negros-maxima-entropia.html",
+          "titulo": "Los auriculares Beats más buscados caen de precio y se convierten en una compra estrella de diciembre",
+          "link": "https://muyinteresante.okdiario.com/bazar/los-auriculares-beats-mas-buscados-caen-de-precio-y-se-convierten-en-una-compra-estrella-de-diciembre.html",
           "fonte": "Muy Interesante",
-          "data": "2026-12-09T18:00:00.000Z",
+          "data": "2026-12-11T17:19:41.000Z",
           "fontes": 1,
-          "tema": "negocios"
+          "tema": "economia"
+        },
+        {
+          "titulo": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
+          "link": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC Mundo",
+          "data": "2026-12-11T14:49:35.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Una voz humana modificada por ordenador permite observar en menos de cinco minutos qué sucede en el cerebro cuando intentamos escuchar entre el ruido",
+          "link": "https://muyinteresante.okdiario.com/tecnologia/tecnologia-cheech-voz-humana-cerebro-audicion-ruido.html",
+          "fonte": "Muy Interesante",
+          "data": "2026-12-11T09:20:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría cambiar su país tras la salida de Netanyahu del poder?",
+          "link": "https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC Mundo",
+          "data": "2026-12-11T04:52:08.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
         }
       ]
     }

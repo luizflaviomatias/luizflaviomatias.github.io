@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-11T02:21:46.123Z",
+  "atualizadoEm": "2026-12-12T02:11:33.691Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "YouTube lança seção dedicada a livros, audiolivros e clubes de leitura",
-          "link": "https://canaltech.com.br/apps/youtube-lanca-secao-dedicada-a-livros-audiolivros-e-clubes-de-leitura/",
-          "fonte": "Canaltech",
-          "data": "2026-12-11T00:15:05.000Z",
-          "fontes": 2
+          "titulo": "Hackers mantêm acesso a servidores Windows mesmo após atualização",
+          "link": "https://olhardigital.com.br/2026/12/11/seguranca/hackers-mantem-acesso-a-servidores-windows-mesmo-apos-atualizacao/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-12T01:31:33.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "Galaxy S27 pode voltar a ter só 128 GB",
-          "link": "https://tecnoblog.net/noticias/galaxy-s27-pode-voltar-a-ter-so-128-gb-na-versao-basica/",
+          "titulo": "Anthropic adia treinamento de IA após identificar riscos de segurança",
+          "link": "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/anthropic-adia-treinamento-de-ia-apos-identificar-riscos-de-seguranca/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-12T01:12:47.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Leapmotor B10 ganha versão elétrica topo de linha com recarga em 18 min",
+          "link": "https://canaltech.com.br/carros/leapmotor-b10-ganha-versao-eletrica-topo-de-linha-com-recarga-em-18-min/",
+          "fonte": "Canaltech",
+          "data": "2026-12-11T23:31:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Skull & Bones, EA Sports FC 27 e mais jogos grátis deste fim de semana",
+          "link": "https://canaltech.com.br/games/skull-bones-ea-sports-fc-27-e-mais-jogos-gratis-deste-fim-de-semana/",
+          "fonte": "Canaltech",
+          "data": "2026-12-11T22:05:08.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Microsoft apresenta os novos papéis de parede oficiais do Windows",
+          "link": "https://tecnoblog.net/noticias/microsoft-apresenta-os-novos-papeis-de-parede-oficiais-do-windows/",
           "fonte": "Tecnoblog",
-          "data": "2026-12-10T17:43:02.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Dead Rising: Wreckoning marca o retorno de Frank West em 2028",
-          "link": "https://canaltech.com.br/games/dead-rising-wreckoning-frank-west-retorna/",
-          "fonte": "Canaltech",
-          "data": "2026-12-11T02:10:15.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Juiz dos EUA determina mudança na classificação etária do TikTok",
-          "link": "https://olhardigital.com.br/2026/12/10/internet-e-redes-sociais/juiz-dos-eua-determina-mudanca-na-classificacao-etaria-do-tiktok/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-11T01:45:40.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Confira o Olhar Digital News na íntegra (10/12/2026)",
-          "link": "https://olhardigital.com.br/2026/12/10/videos/confira-o-olhar-digital-news-na-integra-10-12-2026/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-11T01:43:55.000Z",
+          "data": "2026-12-11T19:59:44.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Em diplomação, Lula se compromete a governar para toda a população, destacando pequenos negócios",
-          "link": "https://agenciasebrae.com.br/economia-e-politica/em-diplomacao-lula-se-compromete-a-governar-para-toda-a-populacao-destacando-pequenos-negocios/",
-          "fonte": "Agência Sebrae",
-          "data": "2026-12-10T23:41:25.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Por que a Inframerica vai fazer voo solo no leilão do Aeroporto de Brasília",
-          "link": "https://neofeed.com.br/negocios/por-que-a-inframerica-vai-fazer-voo-solo-no-leilao-do-aeroporto-de-brasilia/",
+          "titulo": "Brasil chega a 34,2 mil pontos de recarga para carros elétricos e mais de 40% já são rápidos",
+          "link": "https://neofeed.com.br/negocios/brasil-chega-a-342-mil-pontos-de-recarga-para-carros-eletricos-e-mais-de-40-ja-sao-rapidos/",
           "fonte": "NeoFeed",
-          "data": "2026-12-10T21:53:27.000Z",
+          "data": "2026-12-11T21:30:54.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Conselhão destaca ampliação de exportações e acesso a novos mercados",
-          "link": "https://agenciasebrae.com.br/economia-e-politica/conselhao-destaca-ampliacao-de-exportacoes-e-acesso-a-novos-mercados/",
-          "fonte": "Agência Sebrae",
-          "data": "2026-12-10T21:01:14.000Z",
+          "titulo": "Qualcomm prepara “mini data centers” para o bolso dos brasileiros",
+          "link": "https://neofeed.com.br/negocios/qualcomm-prepara-mini-data-centers-para-o-bolso-dos-brasileiros/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-11T20:03:47.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Factorial faz duas aquisições e lança laboratório de agentes de IA",
-          "link": "https://startups.com.br/negocios/factorial-faz-duas-aquisicoes-e-lanca-laboratorio-de-agentes-de-ia/",
+          "titulo": "O que a comunicação revela sobre a maturidade de um negócio?",
+          "link": "https://startups.com.br/artigo/o-que-a-comunicacao-revela-sobre-a-maturidade-de-um-negocio/",
           "fonte": "Startups",
-          "data": "2026-12-10T20:30:00.000Z",
+          "data": "2026-12-11T20:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Desenvolvimento econômico: se a IA escreve o código, o que diferencia um país desenvolvido?",
-          "link": "https://startups.com.br/coluna/desenvolvimento-economico-se-a-ia-escreve-o-codigo-o-que-diferencia-um-pais-desenvolvido/",
+          "titulo": "PCamp reuniu mais de 3 mil pessoas em São Paulo para discutir produto",
+          "link": "https://startups.com.br/eventos/pcamp-reuniu-mais-de-3-mil-pessoas-em-sao-paulo-para-discutir-produto/",
           "fonte": "Startups",
-          "data": "2026-12-10T20:00:00.000Z",
+          "data": "2026-12-11T19:36:42.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Parte das meninas desiste da matemática aos 9 anos — essa escola achou a fórmula para mudar isso",
+          "link": "https://exame.com/carreira/parte-das-meninas-desiste-da-matematica-aos-9-anos-essa-escola-achou-a-formula-para-mudar-isso/",
+          "fonte": "Exame",
+          "data": "2026-12-11T18:00:02.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Câmara começa a analisar PEC do ajuste fiscal",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-11T00:39:00.000Z",
+          "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
+          "link": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
+          "fonte": "Agência Câmara",
+          "data": "2026-12-11T22:02:00.000Z",
           "fontes": 4
         },
         {
-          "titulo": "PEC do ajuste fiscal: Motta anuncia acordo para retirar limite a repasses aos estados",
-          "link": "https://www.camara.leg.br/noticias/1328515-pec-do-ajuste-fiscal-motta-anuncia-acordo-para-retirar-limite-a-repasses-aos-estados",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-11T00:31:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Deputados analisam PEC do ajuste fiscal vinda do Senado; acompanhe",
-          "link": "https://www.camara.leg.br/noticias/1328416-deputados-analisam-pec-do-ajuste-fiscal-vinda-do-senado-acompanhe",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-10T23:54:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Lula e Alckmin são diplomados para novo mandato presidencial",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial",
+          "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
           "fonte": "Agência Brasil",
-          "data": "2026-12-10T22:03:00.000Z",
+          "data": "2026-12-11T23:08:00.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "Câmara aprova PEC do ajuste fiscal em dois turnos; texto foi promulgado nesta sexta-feira",
+          "link": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira",
+          "fonte": "Agência Câmara",
+          "data": "2026-12-11T16:48:00.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-11T20:45:22.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Centrão faz manobra para liberar financiamento de campanha por empresas sem limites",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-11T02:12:14.000Z",
-          "fontes": 1
+          "titulo": "Limite de repasse para estados e municípios fica fora do ajuste fiscal",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-11T18:35:00.000Z",
+          "fontes": 2
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Como Israel pode mudar com novo primeiro-ministro",
-          "link": "https://www.bbc.com/portuguese/articles/c699e273e2d8o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Como a entrada da China na OMC mudou o comércio global",
+          "link": "https://www.dw.com/pt-br/como-a-entrada-da-china-na-omc-mudou-o-comércio-global/a-80206044?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-11T21:57:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Cubanos expulsos dos EUA vivem em limbo em país da África: 'Tememos pelas nossas vidas'",
+          "link": "https://www.bbc.com/portuguese/articles/c8qlq1wel933o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-10T23:28:34.000Z",
+          "data": "2026-12-11T20:04:23.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Eisenkot toma posse em Israel e encerra era Netanyahu",
-          "link": "https://www.dw.com/pt-br/eisenkot-toma-posse-em-israel-e-encerra-era-netanyahu/a-80195511?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Alemanha tem nova alta de empresas quebradas",
+          "link": "https://www.dw.com/pt-br/alemanha-tem-nova-alta-de-empresas-quebradas/a-80204922?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-10T21:32:00.000Z",
+          "data": "2026-12-11T18:48:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "A guerra ao narcotráfico no México, 20 anos depois",
-          "link": "https://www.dw.com/pt-br/a-guerra-ao-narcotráfico-no-méxico-20-anos-depois/a-80190875?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-10T21:04:00.000Z",
+          "titulo": "Balas de goma, vapes e bebidas de maconha: o que muda com nova lei nos EUA que limita o THC em produtos",
+          "link": "https://www.bbc.com/portuguese/articles/c6vg2d205ex7o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-11T18:05:40.000Z",
           "fontes": 1
         },
         {
-          "titulo": "2026 pode ser o ano mais quente já registrado, diz serviço climático",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/2026-pode-ser-o-ano-mais-quente-ja-registrado-diz-servico-climatico",
+          "titulo": "Papa incentiva católicos a denunciarem suspeitas de abuso sexual",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-incentiva-catolicos-denunciarem-suspeitas-de-abuso-sexual",
           "fonte": "Agência Brasil",
-          "data": "2026-12-10T12:41:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Conferência da ONU sobre água encerra com forte apelo à ação",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855142",
-          "fonte": "ONU News",
-          "data": "2026-12-10T12:00:00.000Z",
+          "data": "2026-12-11T12:39:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
+          "titulo": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
           "fonte": "Agência Brasil",
-          "data": "2026-12-10T23:15:00.000Z",
+          "data": "2026-12-11T22:49:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-10T22:56:00.000Z",
+          "titulo": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-11T21:42:34.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
-          "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
+          "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-11T13:09:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério",
+          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml",
           "fonte": "g1",
-          "data": "2026-12-11T01:34:24.000Z",
+          "data": "2026-12-11T23:47:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Transferência internacional: como enviar dinheiro para outros países pelo celular?",
-          "link": "https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-10T23:45:08.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Reforma exigirá revisão completa para garantir competitividade, dizem tributaristas",
-          "link": "https://www.infomoney.com.br/minhas-financas/reforma-exigira-revisao-completa-para-garantir-competitividade-dizem-tributaristas/",
+          "titulo": "Fed ainda precisa elevar juros mais duas ou três vezes, diz Lisa Cook",
+          "link": "https://www.infomoney.com.br/economia/fed-ainda-precisa-elevar-juros-mais-duas-ou-tres-vezes-diz-lisa-cook/",
           "fonte": "InfoMoney",
-          "data": "2026-12-10T23:40:43.000Z",
+          "data": "2026-12-11T22:41:20.000Z",
           "fontes": 1
         }
       ]
@@ -206,10 +206,34 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Seu Direito Digital: taxa sobre big techs pode encarecer serviços digitais no Brasil?",
-          "link": "https://olhardigital.com.br/2026/12/10/colunistas/seu-direito-digital-taxa-sobre-big-techs-pode-encarecer-servicos-digitais-no-brasil/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-11T01:40:16.000Z",
+          "titulo": "Engenheiro do Google pede demissão por “ritmo irresponsável” de desenvolvimento da IA",
+          "link": "https://super.abril.com.br/coluna/bruno-garattoni/engenheiro-do-google-pede-demissao-por-ritmo-irresponsavel-de-desenvolvimento-da-ia/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-11T19:00:44.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Quão forte está o Hamas após mais de três anos de guerra em Gaza?",
+          "link": "https://www.dw.com/pt-br/quão-forte-está-o-hamas-após-mais-de-três-anos-de-guerra-em-gaza/a-80204750?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-11T18:01:00.000Z",
+          "fontes": 1,
+          "tema": "politica-internacional"
+        },
+        {
+          "titulo": "Quem está confirmado no elenco de The Witcher 4?",
+          "link": "https://canaltech.com.br/games/quem-esta-confirmado-no-elenco-de-the-witcher-4/",
+          "fonte": "Canaltech",
+          "data": "2026-12-11T16:04:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "LG OLED x LG OLED Evo: qual é a diferença entre essas TVs?",
+          "link": "https://canaltech.com.br/tv/lg-oled-x-lg-oled-evo-qual-e-a-diferenca-entre-essas-tvs/",
+          "fonte": "Canaltech",
+          "data": "2026-12-11T10:00:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
@@ -220,30 +244,6 @@
           "data": "2026-12-11T00:09:20.000Z",
           "fontes": 1,
           "tema": "politica-internacional"
-        },
-        {
-          "titulo": "Como os vapes brotaram no debate sobre ajuste fiscal",
-          "link": "https://www.nexojornal.com.br/expresso/2026/12/10/cigarro-eletronico-mercado-vape-jabuti-ajuste-fiscal-tabata-amaral",
-          "fonte": "Nexo",
-          "data": "2026-12-11T00:00:59.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "GTA VI foi feito à mão: o que isso ensina sobre a IA na sua empresa?",
-          "link": "https://exame.com/negocios/gta-vi-foi-feito-a-mao-o-que-isso-ensina-sobre-a-ia-na-sua-empresa/",
-          "fonte": "Exame",
-          "data": "2026-12-10T16:09:43.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "Poluição do ar supera limite em mais de mil cidades brasileiras: qual o impacto na longevidade?",
-          "link": "https://exame.com/esg/poluicao-do-ar-supera-limite-em-mais-de-mil-cidades-brasileiras-o-impacto-na-longevidade/",
-          "fonte": "Exame",
-          "data": "2026-12-10T15:50:58.000Z",
-          "fontes": 1,
-          "tema": "negocios"
         }
       ]
     }

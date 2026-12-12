@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-11T02:21:46.123Z",
+  "atualizadoEm": "2026-12-12T02:11:33.691Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-          "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "titulo": "Who is Time Person of The Year Dario Amodei?",
+          "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-10T10:10:25.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "Your personal information has been stolen in a cyber-attack. Can you sue?",
-          "link": "https://www.theguardian.com/technology/2026/dec/11/your-personal-information-has-been-stolen-in-a-cyber-attack-can-you-sue",
-          "fonte": "The Guardian",
-          "data": "2026-12-10T14:00:31.000Z",
+          "data": "2026-12-11T04:44:15.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Why packaging is becoming collectable",
-          "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Tech Now",
+          "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-11T00:02:31.000Z",
+          "data": "2026-12-12T01:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-          "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-10T22:31:22.000Z",
+          "titulo": "For nine days, millions of Americans have been locked out of their retirement accounts",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+          "fonte": "NPR",
+          "data": "2026-12-11T22:58:14.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-          "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+          "titulo": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+          "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
           "fonte": "Ars Technica",
-          "data": "2026-12-10T21:02:53.000Z",
+          "data": "2026-12-11T22:44:19.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Discord is ditching Electron for a new Rust-based client",
+          "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-11T22:24:07.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Fed raises interest rates as Trump demands a cut - here's what it means",
-          "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Ryanair reports data breach, affecting half a million passengers",
+          "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-09T21:05:59.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-          "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-11T01:17:07.000Z",
+          "data": "2026-12-12T00:28:04.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Inflation stays high at 3.7% in November even as gas prices fall",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+          "titulo": "How insurance quietly reshapes our homes",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6069535/how-insurance-quietly-reshapes-our-homes",
           "fonte": "NPR",
-          "data": "2026-12-10T13:40:28.000Z",
+          "data": "2026-12-11T22:05:06.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+          "titulo": "Millions of Americans locked out of their retirement accounts",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
           "fonte": "NPR",
-          "data": "2026-12-10T09:44:25.000Z",
+          "data": "2026-12-11T21:56:06.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Should you always go to work socials?",
-          "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-11T00:01:36.000Z",
+          "data": "2026-12-11T21:49:15.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Can Jensen Huang survive as Nvidia CEO?",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo",
+          "fonte": "NPR",
+          "data": "2026-12-11T20:51:38.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Trump administration ends deportation protections for Lebanese immigrants",
-          "link": "https://thehill.com/homenews/administration/6273287-trump-terminates-lebanon-tps/",
+          "titulo": "Live updates: Senate passes bill to avoid government shutdown",
+          "link": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
           "fonte": "The Hill",
-          "data": "2026-12-10T22:54:07.000Z",
+          "data": "2026-12-12T02:04:57.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "Kelly's big victory: Court rules Pentagon can't punish senator over video",
+          "link": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/",
+          "fonte": "The Hill",
+          "data": "2026-12-11T23:36:52.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Outgoing Rep. Scott Perry to lead Freedom Caucus's fundraising arm",
-          "link": "https://thehill.com/homenews/house/6273657-house-freedom-caucus-fund-scott-perry/",
-          "fonte": "The Hill",
-          "data": "2026-12-11T02:11:29.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
-          "link": "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says",
+          "titulo": "Democrats ran on affordability. How much can they do to actually bring costs down?",
+          "link": "https://www.pbs.org/newshour/politics/democrats-ran-on-affordability-how-much-can-they-do-to-actually-bring-costs-down",
           "fonte": "PBS NewsHour",
-          "data": "2026-12-11T00:47:37.000Z",
+          "data": "2026-12-12T00:00:20.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
-          "link": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say",
+          "titulo": "What's at stake for the world's major economies at the G20 summit",
+          "link": "https://www.pbs.org/newshour/show/whats-at-stake-for-the-worlds-major-economies-at-the-g20-summit",
           "fonte": "PBS NewsHour",
-          "data": "2026-12-11T00:38:48.000Z",
+          "data": "2026-12-11T23:45:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
+          "titulo": "What we know about the Milwaukee Islamic center shooting",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
           "fonte": "NPR",
-          "data": "2026-12-10T23:03:18.000Z",
+          "data": "2026-12-11T22:58:23.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-          "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "titulo": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+          "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
           "fonte": "CNBC",
-          "data": "2026-12-10T22:57:36.000Z",
-          "fontes": 2
+          "data": "2026-12-11T20:37:45.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "Healey refuses to pledge public sector pay rises in line with inflation next year",
-          "link": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+          "titulo": "Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears – as it happened",
+          "link": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
           "fonte": "The Guardian",
-          "data": "2026-12-10T23:21:48.000Z",
+          "data": "2026-12-11T15:17:55.000Z",
           "fontes": 1
         },
         {
-          "titulo": "US stocks tumble amid fears over AI overspending and higher interest rates",
-          "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-          "fonte": "The Guardian",
-          "data": "2026-12-10T22:02:47.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-          "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-          "fonte": "CNBC",
-          "data": "2026-12-10T19:51:51.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Labor Department releases cost-of-living report",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report",
+          "titulo": "Will this law lower your electricity bill?",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
           "fonte": "NPR",
-          "data": "2026-12-10T09:45:59.000Z",
+          "data": "2026-12-11T12:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Economist discusses latest Consumer Price Index report",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
+          "fonte": "NPR",
+          "data": "2026-12-11T11:38:54.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "AI is about to bestow income inequality we’ve never seen before",
+          "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+          "fonte": "The Guardian",
+          "data": "2026-12-11T11:00:04.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "How the Fed's interest rate hike could affect consumer prices",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices",
-          "fonte": "NPR",
-          "data": "2026-12-10T09:45:53.000Z",
-          "fontes": 2,
-          "tema": "economia"
+          "titulo": "Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan",
+          "link": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
+          "fonte": "Smithsonian",
+          "data": "2026-12-11T22:30:01.000Z",
+          "fontes": 1,
+          "tema": "negocios"
         },
         {
-          "titulo": "How Nvidia has tried to influence congressional regulation",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
-          "fonte": "NPR",
-          "data": "2026-12-10T14:13:46.000Z",
+          "titulo": "Can Democrats loosen stalled housing market?",
+          "link": "https://thehill.com/newsletters/business-economy/6276075-can-democrats-loosen-stalled-housing-market/",
+          "fonte": "The Hill",
+          "data": "2026-12-11T22:28:38.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "Venus May Have Once Been Able to Host Life—but Only for a Brief Time Early in Its History, Computer Simulations Suggest",
-          "link": "https://www.smithsonianmag.com/smart-news/venus-may-have-once-been-able-to-host-life-but-only-for-a-brief-time-early-in-its-history-computer-simulations-suggest-180990011/",
+          "titulo": "The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival",
+          "link": "https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/",
           "fonte": "Smithsonian",
-          "data": "2026-12-10T14:00:00.000Z",
+          "data": "2026-12-11T21:51:53.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Supreme Court considers the AR-15 ban and the purposes of the 2nd Amendment – what do the oral arguments tell us?",
-          "link": "https://theconversation.com/supreme-court-considers-the-ar-15-ban-and-the-purposes-of-the-2nd-amendment-what-do-the-oral-arguments-tell-us-298186",
-          "fonte": "The Conversation",
-          "data": "2026-12-10T13:16:59.000Z",
+          "titulo": "Why I didn’t miss CarPlay while driving the Rivian R2",
+          "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-11T18:13:47.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "Ukraine’s 5 defense options to counter Russia’s brutal air campaign as winter looms",
-          "link": "https://theconversation.com/ukraines-5-defense-options-to-counter-russias-brutal-air-campaign-as-winter-looms-298215",
-          "fonte": "The Conversation",
-          "data": "2026-12-10T13:15:38.000Z",
+          "titulo": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
+          "link": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori",
+          "fonte": "The Guardian",
+          "data": "2026-12-11T16:00:47.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
         }
       ]
     }
