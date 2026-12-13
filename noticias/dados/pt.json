@@ -1,36 +1,36 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-12T02:11:33.691Z",
+  "atualizadoEm": "2026-12-13T00:55:34.815Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Hackers mantêm acesso a servidores Windows mesmo após atualização",
-          "link": "https://olhardigital.com.br/2026/12/11/seguranca/hackers-mantem-acesso-a-servidores-windows-mesmo-apos-atualizacao/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-12T01:31:33.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Anthropic adia treinamento de IA após identificar riscos de segurança",
-          "link": "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/anthropic-adia-treinamento-de-ia-apos-identificar-riscos-de-seguranca/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-12T01:12:47.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Leapmotor B10 ganha versão elétrica topo de linha com recarga em 18 min",
-          "link": "https://canaltech.com.br/carros/leapmotor-b10-ganha-versao-eletrica-topo-de-linha-com-recarga-em-18-min/",
+          "titulo": "\"Detalhe\" mostra hora exata de trocar o pneu, mesmo sem estar careca",
+          "link": "https://canaltech.com.br/carros/detalhe-mostra-hora-exata-de-trocar-o-pneu-mesmo-sem-estar-careca/",
           "fonte": "Canaltech",
-          "data": "2026-12-11T23:31:00.000Z",
+          "data": "2026-12-12T22:06:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Skull & Bones, EA Sports FC 27 e mais jogos grátis deste fim de semana",
-          "link": "https://canaltech.com.br/games/skull-bones-ea-sports-fc-27-e-mais-jogos-gratis-deste-fim-de-semana/",
+          "titulo": "8 jogos que têm o clima de Natal para aproveitar nas festas",
+          "link": "https://canaltech.com.br/games/jogos-com-clima-de-natal/",
           "fonte": "Canaltech",
-          "data": "2026-12-11T22:05:08.000Z",
+          "data": "2026-12-12T21:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "OpenAI apresenta respostas para problemas matemáticos sem solução",
+          "link": "https://olhardigital.com.br/2026/12/12/inteligencia-artificial/openai-apresenta-respostas-para-problemas-matematicos-sem-solucao/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-12T20:33:07.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Geminídeas: noite de domingo será a melhor para observar a chuva de meteoros até 2028",
+          "link": "https://olhardigital.com.br/2026/12/12/ciencia-e-espaco/chuva-de-meteoros-geminideas-atinge-pico-neste-domingo-veja-como-observar/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-12T19:23:20.000Z",
           "fontes": 1
         },
         {
@@ -45,6 +45,20 @@
     {
       "id": "negocios",
       "itens": [
+        {
+          "titulo": "Parque temático mais visitado do Brasil investe R$ 12 milhões e ficará aberto até as 21h no verão",
+          "link": "https://exame.com/negocios/parque-tematico-mais-visitado-do-brasil-investe-r-12-milhoes-e-ficara-aberto-ate-as-21h-no-verao/",
+          "fonte": "Exame",
+          "data": "2026-12-12T19:13:42.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Após 40 anos, Havan investe R$ 100 milhões e chega ao único estado que faltava no Brasil",
+          "link": "https://exame.com/negocios/apos-40-anos-havan-investe-r-100-milhoes-e-chega-ao-unico-estado-que-faltava-no-brasil/",
+          "fonte": "Exame",
+          "data": "2026-12-12T14:34:30.000Z",
+          "fontes": 1
+        },
         {
           "titulo": "Brasil chega a 34,2 mil pontos de recarga para carros elétricos e mais de 40% já são rápidos",
           "link": "https://neofeed.com.br/negocios/brasil-chega-a-342-mil-pontos-de-recarga-para-carros-eletricos-e-mais-de-40-ja-sao-rapidos/",
@@ -65,20 +79,6 @@
           "fonte": "Startups",
           "data": "2026-12-11T20:00:00.000Z",
           "fontes": 1
-        },
-        {
-          "titulo": "PCamp reuniu mais de 3 mil pessoas em São Paulo para discutir produto",
-          "link": "https://startups.com.br/eventos/pcamp-reuniu-mais-de-3-mil-pessoas-em-sao-paulo-para-discutir-produto/",
-          "fonte": "Startups",
-          "data": "2026-12-11T19:36:42.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Parte das meninas desiste da matemática aos 9 anos — essa escola achou a fórmula para mudar isso",
-          "link": "https://exame.com/carreira/parte-das-meninas-desiste-da-matematica-aos-9-anos-essa-escola-achou-a-formula-para-mudar-isso/",
-          "fonte": "Exame",
-          "data": "2026-12-11T18:00:02.000Z",
-          "fontes": 1
         }
       ]
     },
@@ -86,25 +86,11 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
-          "link": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-11T22:02:00.000Z",
-          "fontes": 4
-        },
-        {
           "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
           "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
           "fonte": "Agência Brasil",
           "data": "2026-12-11T23:08:00.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "Câmara aprova PEC do ajuste fiscal em dois turnos; texto foi promulgado nesta sexta-feira",
-          "link": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-11T16:48:00.000Z",
-          "fontes": 3
+          "fontes": 2
         },
         {
           "titulo": "Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos",
@@ -119,6 +105,20 @@
           "fonte": "Agência Brasil",
           "data": "2026-12-11T18:35:00.000Z",
           "fontes": 2
+        },
+        {
+          "titulo": "Câmara aprova PEC do ajuste fiscal em dois turnos; texto foi promulgado nesta sexta-feira",
+          "link": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira",
+          "fonte": "Agência Câmara",
+          "data": "2026-12-11T16:48:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2; STF se prepara para julgar pedido de adiamento",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2-stf-se-prepara-para-julgar-pedido-de-adiamento.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-12T22:00:48.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Como a entrada da China na OMC mudou o comércio global",
-          "link": "https://www.dw.com/pt-br/como-a-entrada-da-china-na-omc-mudou-o-comércio-global/a-80206044?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-11T21:57:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Cubanos expulsos dos EUA vivem em limbo em país da África: 'Tememos pelas nossas vidas'",
-          "link": "https://www.bbc.com/portuguese/articles/c8qlq1wel933o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-11T20:04:23.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Alemanha tem nova alta de empresas quebradas",
-          "link": "https://www.dw.com/pt-br/alemanha-tem-nova-alta-de-empresas-quebradas/a-80204922?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-11T18:48:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Balas de goma, vapes e bebidas de maconha: o que muda com nova lei nos EUA que limita o THC em produtos",
-          "link": "https://www.bbc.com/portuguese/articles/c6vg2d205ex7o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-11T18:05:40.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Papa incentiva católicos a denunciarem suspeitas de abuso sexual",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-incentiva-catolicos-denunciarem-suspeitas-de-abuso-sexual",
+          "titulo": "Britânica considerada a pessoa mais velha do mundo morre aos 117 anos",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/britanica-considerada-pessoa-mais-velha-do-mundo-morre-aos-117-anos",
           "fonte": "Agência Brasil",
-          "data": "2026-12-11T12:39:00.000Z",
+          "data": "2026-12-12T19:36:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "O ladrão responsável pelo roubo de arte mais famoso da história da Europa: 'A divina Mona Lisa apareceu'",
+          "link": "https://www.bbc.com/portuguese/articles/cmd91p74nllyo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-13T00:38:39.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Por que Trump excluiu a África do Sul da cúpula do G20",
+          "link": "https://www.dw.com/pt-br/por-que-trump-excluiu-a-áfrica-do-sul-da-cúpula-do-g20/a-80210196?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-12T22:41:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Trump sanciona projeto que evita paralisação do governo dos EUA",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-12T19:47:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Como dívida de 242% do PIB afeta a recuperação econômica da Venezuela",
+          "link": "https://www.bbc.com/portuguese/articles/cv8e0j51p359o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-12T18:37:42.000Z",
           "fontes": 1
         }
       ]
@@ -180,24 +180,24 @@
           "fontes": 2
         },
         {
-          "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
+          "titulo": "Compras de Natal de última hora exigem atenção contra golpes online",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
           "fonte": "Agência Brasil",
-          "data": "2026-12-11T13:09:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério",
-          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-11T23:47:50.000Z",
+          "data": "2026-12-12T19:25:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Fed ainda precisa elevar juros mais duas ou três vezes, diz Lisa Cook",
-          "link": "https://www.infomoney.com.br/economia/fed-ainda-precisa-elevar-juros-mais-duas-ou-tres-vezes-diz-lisa-cook/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-11T22:41:20.000Z",
+          "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-12T08:00:01.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-12T13:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -206,47 +206,53 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Engenheiro do Google pede demissão por “ritmo irresponsável” de desenvolvimento da IA",
-          "link": "https://super.abril.com.br/coluna/bruno-garattoni/engenheiro-do-google-pede-demissao-por-ritmo-irresponsavel-de-desenvolvimento-da-ia/",
+          "titulo": "Posso usar só um combustível em carro flex ou estraga?",
+          "link": "https://canaltech.com.br/carros/posso-usar-so-um-combustivel-em-carro-flex-ou-estraga/",
+          "fonte": "Canaltech",
+          "data": "2026-12-12T19:02:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "5 coisas que você não deveria colocar na máquina de lavar",
+          "link": "https://canaltech.com.br/eletro/5-coisas-que-voce-nao-deveria-colocar-na-maquina-de-lavar/",
+          "fonte": "Canaltech",
+          "data": "2026-12-12T18:30:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "O que foi a Guerra de Troia? Saiba o que há de real no mito grego",
+          "link": "https://super.abril.com.br/mundo-estranho/o-que-foi-a-guerra-de-troia-saiba-o-que-ha-de-real-no-mito-grego/",
           "fonte": "Superinteressante",
-          "data": "2026-12-11T19:00:44.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Quão forte está o Hamas após mais de três anos de guerra em Gaza?",
-          "link": "https://www.dw.com/pt-br/quão-forte-está-o-hamas-após-mais-de-três-anos-de-guerra-em-gaza/a-80204750?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-11T18:01:00.000Z",
+          "data": "2026-12-12T11:00:13.000Z",
           "fontes": 1,
           "tema": "politica-internacional"
         },
         {
-          "titulo": "Quem está confirmado no elenco de The Witcher 4?",
-          "link": "https://canaltech.com.br/games/quem-esta-confirmado-no-elenco-de-the-witcher-4/",
-          "fonte": "Canaltech",
-          "data": "2026-12-11T16:04:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "LG OLED x LG OLED Evo: qual é a diferença entre essas TVs?",
-          "link": "https://canaltech.com.br/tv/lg-oled-x-lg-oled-evo-qual-e-a-diferenca-entre-essas-tvs/",
-          "fonte": "Canaltech",
-          "data": "2026-12-11T10:00:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Por que os EUA evocam o peronismo ao falar da Venezuela",
-          "link": "https://www.nexojornal.com.br/ensaio/2026/12/10/delcy-rodriguez-venezuela-maria-corina-chavismo-eua-claver-carone",
+          "titulo": "Quem serão os ministros de Lula em 2027",
+          "link": "https://www.nexojornal.com.br/especial/2026/12/12/ministros-lula-2027-anunciados-provaveis",
           "fonte": "Nexo",
-          "data": "2026-12-11T00:09:20.000Z",
+          "data": "2026-12-12T04:35:03.000Z",
           "fontes": 1,
-          "tema": "politica-internacional"
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Doação de empresas para campanhas: por que STF proibiu em 2015 medida agora retomada pela Câmara",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/12/doacao-empresas-stf-entenda.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-12T03:00:00.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
         }
       ]
     }
   ],
-  "fontesComFalha": []
+  "fontesComFalha": [
+    {
+      "fonte": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS",
+      "erro": "não consegui baixar https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS: fetch failed"
+    }
+  ]
 }

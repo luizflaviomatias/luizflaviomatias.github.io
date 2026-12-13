@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-12T02:11:33.691Z",
+  "atualizadoEm": "2026-12-13T00:55:34.815Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Dario Amodei, CEO de Anthropic, lanza un dardo indirecto a Jensen Huang y a Mark Zuckerberg: \"No creo que entiendan la naturaleza de estos sistemas\"",
-          "link": "https://www.xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-lanza-dardo-indirecto-a-jensen-huang-a-mark-zuckerberg-no-creo-que-entiendan-naturaleza-estos-sistemas",
+          "titulo": "En 1962 un remoto pueblo de Tanzania sufrió una epidemia de risas. A día de hoy todavía no hemos logrado curarla",
+          "link": "https://www.xataka.com/magnet/1962-remoto-pueblo-tanzania-sufrio-epidemia-risas-a-dia-hoy-todavia-no-hemos-logrado-curarla-1",
           "fonte": "Xataka",
-          "data": "2026-12-11T11:59:24.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Volkswagen sigue los pasos de Tesla y anuncia una iniciativa para diseñar sus propios chips",
-          "link": "https://hipertextual.com/movilidad/volkswagen-chips-propios-coches-futuro/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-11T20:20:00.000Z",
+          "data": "2026-12-12T21:01:20.000Z",
           "fontes": 1
         },
         {
-          "titulo": "La UE da luz verde al euro digital y prepara el camino para su entrada en vigor",
-          "link": "https://www.xataka.com/empresas-y-economia/ue-da-luz-verde-al-euro-digital-prepara-camino-para-su-entrada-vigor",
+          "titulo": "En 1966, un pozo de gas llevaba tres años ardiendo en Uzbekistán: la URSS lo apagó en 23 segundos con una bomba nuclear",
+          "link": "https://www.xataka.com/magnet/1963-pozo-gas-llevaba-tres-anos-ardiendo-uzbekistan-urss-apago-23-segundos-bomba-nuclear",
           "fonte": "Xataka",
-          "data": "2026-12-11T19:17:50.000Z",
+          "data": "2026-12-12T20:01:20.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Motorola se adelanta a los AirPods: prepara sus propios auriculares con cámaras",
-          "link": "https://hipertextual.com/tecnologia/motorola-se-adelanta-a-los-airpods-prepara-sus-propios-auriculares-con-camaras/",
+          "titulo": "Las peores actuaciones del año 2026",
+          "link": "https://hipertextual.com/cine-television/las-peores-actuaciones-del-ano-2026/",
           "fonte": "Hipertextual",
-          "data": "2026-12-11T19:15:00.000Z",
+          "data": "2026-12-12T19:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "La Organización Nacional de Trasplantes sufre un ciberataque",
-          "link": "https://elpais.com/tecnologia/2026-12-11/la-organizacion-nacional-de-transplantes-sufre-un-ciberataque.html",
+          "titulo": "La escasez de chips amenaza con subir el precio de los coches en 2027",
+          "link": "https://hipertextual.com/movilidad/crisis-memoria-encarece-coches-2027/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-12T17:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad",
+          "link": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html",
           "fonte": "El País",
-          "data": "2026-12-11T14:23:20.000Z",
+          "data": "2026-12-12T04:30:00.000Z",
           "fontes": 1
         }
       ]
@@ -53,31 +53,31 @@
           "fontes": 2
         },
         {
-          "titulo": "Tendam compra la firma de sastrería española Silbon, su primera adquisición bajo propiedad emiratí",
-          "link": "https://cincodias.elpais.com/companias/2026-12-10/tendam-compra-la-firma-de-sastreria-espanola-silbon-su-primera-adquisicion-bajo-propiedad-emirati.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-10T16:29:23.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "FlixBus rompe el cerco español del autobús con una línea a Ámsterdam",
-          "link": "https://www.expansion.com/empresas/transporte/2026/12/12/flixbus-rompe-cerco-espanol-autobus-linea-amsterdam.html",
+          "titulo": "Los mejores móviles del año en la gama 'ultra alta'",
+          "link": "https://www.expansion.com/tecnologia/2026/12/12/mejores-moviles-ano-gama-ultra-alta.html",
           "fonte": "Expansión",
-          "data": "2026-12-11T23:20:35.000Z",
+          "data": "2026-12-12T18:05:28.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Vodafone Lab, un punto de reunión de empresas y expertos del mundo de la tecnología",
-          "link": "https://cincodias.elpais.com/smartlife/pymes/2026-12-11/vodafone-lab-empresas-expertos-tecnologia.html",
+          "titulo": "El negocio de decorar las viviendas de los ricos para acelerar su venta",
+          "link": "https://elpais.com/economia/negocios/2026-12-12/el-negocio-de-decorar-las-viviendas-de-los-ricos-para-acelerar-su-venta.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-11T18:00:00.000Z",
+          "data": "2026-12-12T04:45:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Una odisea espacial europea para salir de la órbita de Musk",
-          "link": "https://www.expansion.com/economia/financial-times/2026/12/12/odisea-espacial-europea-salir-orbita-musk.html",
+          "titulo": "El retraso de Verifactu supone un coste de 127 millones para las pymes",
+          "link": "https://cincodias.elpais.com/extras/la-rioja/2026-12-12/el-retraso-de-verifactu-supone-un-coste-de-127-millones-para-las-pymes.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-12T04:30:01.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "HM Hospitales alerta del robo de datos de sus pacientes",
+          "link": "https://www.expansion.com/empresas/2026/12/12/hm-hospitales-alerta-robo-datos-pacientes.html",
           "fonte": "Expansión",
-          "data": "2026-12-11T23:20:33.000Z",
+          "data": "2026-12-12T14:52:55.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox",
-          "link": "https://www.abc.es/espana/junta-electoral-rechaza-repetir-elecciones-melilla-pedian-20261211140138-nt.html",
+          "titulo": "Abascal promete un cambio político «profundo pero tranquilo»: «No nos votaron para ocupar un sitio»",
+          "link": "https://www.abc.es/espana/abascal-promete-cambio-politico-profundo-tranquilo-votaron-20261212201341-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-11T20:21:42.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
-          "link": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html",
-          "fonte": "El País",
-          "data": "2026-12-11T17:56:02.000Z",
+          "data": "2026-12-12T20:32:55.000Z",
           "fontes": 2
         },
         {
-          "titulo": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
-          "link": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-11T15:43:45.000Z",
+          "titulo": "Álvarez de Toledo vincula la liberación de todos los presos políticos venezolanos y las elecciones al levantamiento de sanciones",
+          "link": "https://www.abc.es/espana/alvarez-toledo-exige-fecha-elecciones-venezuela-junto-20261212202514-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-12T20:15:14.000Z",
           "fontes": 2
         },
         {
-          "titulo": "El aplazamiento del Consejo a petición de Sánchez descabalga todo el calendario político de la UE",
-          "link": "https://www.abc.es/espana/aplazamiento-consejo-peticion-sanchez-descabalga-calendario-politico-20261212012028-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-12T01:00:41.000Z",
-          "fontes": 1
+          "titulo": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
+          "link": "https://www.elmundo.es/espana/2026/12/12/6b1d39a0e85ecefa1d8b4577.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-12T17:51:06.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Un político marroquí anexionista entre los asaltantes de Ceuta",
-          "link": "https://www.elmundo.es/espana/2026/12/12/6b1c5117e9cf4aeb158b45ad.html",
+          "titulo": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+          "link": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html",
           "fonte": "El Mundo",
-          "data": "2026-12-12T00:20:39.000Z",
-          "fontes": 1
+          "data": "2026-12-12T15:34:28.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Álvarez de Toledo se reúne con Machado en Venezuela para trasladarle el apoyo de Feijóo mientras el PP exige mantener las sanciones a Delcy Rodríguez",
+          "link": "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-12T09:39:25.000Z",
+          "fontes": 2
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "La UE sube los impuestos mínimos al tabaco y obliga a gravar los derivados de la nicotina",
-          "link": "https://elpais.com/economia/2026-12-11/la-ue-sube-los-impuestos-minimos-al-tabaco-y-obliga-a-gravar-los-derivados-de-la-nicotina.html",
-          "fonte": "El País",
-          "data": "2026-12-11T17:32:46.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Primera huelga de riders en toda España: CCOO llama a parar en Navidad y Año Nuevo",
-          "link": "https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html",
+          "titulo": "Daniel Fuentes, economista: \"El enemigo de los jóvenes no son los mayores, es el mercado que no funciona\"",
+          "link": "https://www.eldiario.es/economia/daniel-fuentes-economista-enemigo-jovenes-no-son-mayores-mercado-no-funciona_1_13725315.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-11T09:49:01.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "China arrebata a Europa el cetro de potencia comercial y le gana cuota industrial en su propio mercado",
-          "link": "https://www.eldiario.es/economia/china-arrebata-europa-cetro-potencia-comercial-le-gana-cuota-industrial-propio-mercado_129_13730205.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-11T20:23:53.000Z",
+          "data": "2026-12-12T20:53:26.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El euro digital sortea otra piedra del camino",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-11/el-euro-digital-sortea-otra-piedra-del-camino.html",
-          "fonte": "El País",
-          "data": "2026-12-11T17:38:00.000Z",
+          "titulo": "¿Trabajar más años? Un estudio concluye que \"hay salud\" para ello aunque con diferencias por renta y oficios",
+          "link": "https://www.eldiario.es/economia/trabajar-anos-estudio-concluye-hay-salud-diferencias-renta-oficios_1_13729419.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-12T20:53:25.000Z",
           "fontes": 1
         },
         {
-          "titulo": "¿Qué pasa con los billetes de tren entre Madrid y Andalucía? Los viajeros, a la espera de saber si circularán para Navidad",
-          "link": "https://www.eldiario.es/economia/pasa-billetes-tren-madrid-andalucia-viajeros-espera-si-circularan-navidad_1_13730844.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-11T20:23:51.000Z",
+          "titulo": "La nostalgia se convierte en un filón económico para las empresas: por qué el pasado vuelve a vender",
+          "link": "https://elpais.com/economia/negocios/2026-12-12/la-nostalgia-se-convierte-en-un-filon-economico-para-las-empresas-por-que-el-pasado-vuelve-a-vender.html",
+          "fonte": "El País",
+          "data": "2026-12-12T16:30:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El choque de Vox y CEOE resucita el debate sobre las vacantes de empleo: ¿faltan trabajadores o mejores salarios?",
+          "link": "https://elpais.com/economia/2026-12-12/el-choque-de-vox-y-ceoe-resucita-el-debate-sobre-las-vacantes-de-empleo-faltan-trabajadores-o-mejores-salarios.html",
+          "fonte": "El País",
+          "data": "2026-12-12T04:45:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Los próximos pasos del BCE",
+          "link": "https://elpais.com/economia/2026-12-12/los-proximos-pasos-del-bce.html",
+          "fonte": "El País",
+          "data": "2026-12-12T04:45:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,12 +166,20 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Así es el Landtrek de Iturri: el todoterreno militar que renueva la flota del Ejército de Tierra",
-          "link": "https://www.abc.es/espana/landtrek-iturri-todoterreno-militar-renueva-flota-ejercito-20261212011320-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-12T00:14:45.000Z",
+          "titulo": "Cómo escuchar música gratis con Spotube, la alternativa gratuita a Spotify",
+          "link": "https://hipertextual.com/guias/spotube-musica-gratis-spotify-youtube-music/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-12T11:00:00.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "El terciopelo ya no es solo para la cena de empresa: cómo llevar con gracia el tejido más aristocrático del armario",
+          "link": "https://elpais.com/smoda/2026-12-12/el-terciopelo-ya-no-es-solo-para-la-cena-de-empresa-como-llevar-con-gracia-el-tejido-mas-aristocratico-del-armario.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-12T04:30:00.000Z",
+          "fontes": 1,
+          "tema": "negocios"
         },
         {
           "titulo": "Los auriculares Beats más buscados caen de precio y se convierten en una compra estrella de diciembre",
@@ -196,14 +204,6 @@
           "data": "2026-12-11T09:20:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
-        },
-        {
-          "titulo": "Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría cambiar su país tras la salida de Netanyahu del poder?",
-          "link": "https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC Mundo",
-          "data": "2026-12-11T04:52:08.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
         }
       ]
     }
