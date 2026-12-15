@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-14T00:34:06.071Z",
+  "atualizadoEm": "2026-12-15T06:10:56.575Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Quanto custaria um Hyundai i30 hoje, com a inflação?",
-          "link": "https://canaltech.com.br/carros/quanto-custaria-um-hyundai-i30-hoje-com-a-inflacao/",
-          "fonte": "Canaltech",
-          "data": "2026-12-13T22:01:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "4 lojas de jogos de PC que não existem mais",
-          "link": "https://canaltech.com.br/games/lojas-de-jogos-de-pc-que-nao-existem-mais/",
-          "fonte": "Canaltech",
-          "data": "2026-12-13T21:00:07.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Microsoft alerta: haverá grande ataque de IA em 60 dias",
-          "link": "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/microsoft-alerta-havera-grande-ataque-de-ia-em-60-dias/",
+          "titulo": "Meta queria gastar R$ 462 milhões em livros para treinar sua IA",
+          "link": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/meta-queria-gastar-r-462-milhoes-em-livros-para-treinar-sua-ia/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-13T20:30:00.000Z",
+          "data": "2026-12-15T00:33:58.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "NASA divulga imagens de telescópio com 10 bilhões de pixels; veja como explorar",
+          "link": "https://olhardigital.com.br/2026/12/14/ciencia-e-espaco/nasa-divulga-imagens-de-telescopio-com-10-bilhoes-de-pixels-veja-como-explorar/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-15T01:56:53.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Como o Brasil caminha para ser um dos três países com mais desenvolvedores no GitHub",
-          "link": "https://canaltech.com.br/mercado/como-o-brasil-caminha-para-ser-um-dos-tres-paises-com-mais-desenvolvedores-no-github/",
+          "titulo": "The Witcher 4 marca passagem de bastão e não terá Geralt como jogável",
+          "link": "https://canaltech.com.br/games/the-witcher-4-marca-passagem-de-bastao-e-nao-tera-geralt-como-jogavel/",
           "fonte": "Canaltech",
-          "data": "2026-12-13T20:00:00.000Z",
+          "data": "2026-12-14T23:20:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Setup inteligente? Chips com NPU já invadiram todos seus hardwares",
-          "link": "https://canaltech.com.br/hardware/setup-inteligente-chips-com-npu/",
+          "titulo": "Dev faz GPUs Radeon e GeForce compartilharem VRAM para treinar IA",
+          "link": "https://canaltech.com.br/hardware/dev-faz-rtx-3080-e-rx-6800-xt-compartilharem-vram-para-treinar-ia/",
           "fonte": "Canaltech",
-          "data": "2026-12-13T19:30:00.000Z",
+          "data": "2026-12-14T22:07:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Samsung registra nome “Z Flex” e reacende expectativa por celular de tela enrolável",
+          "link": "https://tecnoblog.net/noticias/samsung-registra-nome-z-flex-e-reacende-expectativa-por-celular-de-tela-enrolavel/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-14T22:00:56.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Data center de Elon Musk gera poluição detectável por satélite, aponta estudo",
-          "link": "https://exame.com/esg/data-center-de-elon-musk-gera-poluicao-detectavel-por-satelite-aponta-estudo/",
+          "titulo": "A ação da Kodak sobe 20% (o segredo é um rolo de filme de quase 100 anos)",
+          "link": "https://neofeed.com.br/negocios/a-acao-da-kodak-sobe-20-o-segredo-e-um-rolo-de-filme-de-quase-100-anos/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-14T22:31:03.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Itaú Unibanco abre inscrições para desafio nacional que vai destinar R$ 1,435 milhão a ferramentas gratuitas de educação financeira",
+          "link": "https://startups.com.br/coluna/itau-unibanco-abre-inscricoes-para-desafio-nacional-que-vai-destinar-r-1435-milhao-a-ferramentas-gratuitas-de-educacao-financeira/",
+          "fonte": "Startups",
+          "data": "2026-12-14T20:45:41.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Carl Icahn, o terror dos conselhos, agora está nas mãos dos credores",
+          "link": "https://neofeed.com.br/negocios/carl-icahn-o-terror-dos-conselhos-agora-esta-nas-maos-dos-credores/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-14T20:33:17.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Em meio a “pânico” digital, Kodak revive o microfilme (e as ações sobem)",
+          "link": "https://startups.com.br/ciberseguranca/em-meio-a-panico-digital-kodak-revive-o-microfilme-e-as-acoes-sobem/",
+          "fonte": "Startups",
+          "data": "2026-12-14T19:35:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Redes de fast-food apostam em itens da ceia de Natal para atrair consumidores em dezembro",
+          "link": "https://exame.com/marketing/redes-de-fast-food-apostam-em-itens-da-ceia-de-natal-para-atrair-consumidores-em-dezembro/",
           "fonte": "Exame",
-          "data": "2026-12-13T13:32:52.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Brasil chega a 34,2 mil pontos de recarga para carros elétricos e mais de 40% já são rápidos",
-          "link": "https://neofeed.com.br/negocios/brasil-chega-a-342-mil-pontos-de-recarga-para-carros-eletricos-e-mais-de-40-ja-sao-rapidos/",
-          "fonte": "NeoFeed",
-          "data": "2026-12-11T21:30:54.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Qualcomm prepara “mini data centers” para o bolso dos brasileiros",
-          "link": "https://neofeed.com.br/negocios/qualcomm-prepara-mini-data-centers-para-o-bolso-dos-brasileiros/",
-          "fonte": "NeoFeed",
-          "data": "2026-12-11T20:03:47.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "O que a comunicação revela sobre a maturidade de um negócio?",
-          "link": "https://startups.com.br/artigo/o-que-a-comunicacao-revela-sobre-a-maturidade-de-um-negocio/",
-          "fonte": "Startups",
-          "data": "2026-12-11T20:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "PCamp reuniu mais de 3 mil pessoas em São Paulo para discutir produto",
-          "link": "https://startups.com.br/eventos/pcamp-reuniu-mais-de-3-mil-pessoas-em-sao-paulo-para-discutir-produto/",
-          "fonte": "Startups",
-          "data": "2026-12-11T19:36:42.000Z",
+          "data": "2026-12-14T17:51:00.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Lula chega em Miami, nos EUA, para participar da cúpula do G20",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/13/lula-chega-em-miami-nos-eua-para-participar-da-cupula-do-g20.ghtml",
+          "titulo": "Deputados lamentam morte de Raoni e exaltam legado de luta pelos povos indígenas",
+          "link": "https://www.camara.leg.br/noticias/1329463-deputados-lamentam-morte-de-raoni-e-exaltam-legado-de-luta-pelos-povos-indigenas",
+          "fonte": "Agência Câmara",
+          "data": "2026-12-15T00:40:00.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "Em nota, Davi destaca legado de coragem do cacique Raoni",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/em-nota-davi-destaca-legado-de-coragem-do-cacique-raoni",
+          "fonte": "Agência Senado",
+          "data": "2026-12-14T20:32:49.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 4x0 por início na quarta",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
           "fonte": "g1",
-          "data": "2026-12-13T21:55:08.000Z",
+          "data": "2026-12-15T03:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Dino antecipa voto e propõe manter início da escala 5x2 no dia 16, com jornada de 8 horas e 24 minutos durante transição",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-13T20:50:13.000Z",
+          "titulo": "Governo anuncia prioridades para última semana de votações no Congresso",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/governo-anuncia-prioridades-para-ultima-semana-de-votacoes-no-congresso",
+          "fonte": "Agência Senado",
+          "data": "2026-12-15T00:59:54.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-12T16:46:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Lula contesta pedidos de adiamento da escala 5x2",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-12T16:26:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Lula embarca neste domingo para o G20 nos EUA; presidente terá reuniões com Xi Jinping e sindicalistas americanos",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-13T12:10:16.000Z",
+          "titulo": "Câmara aprova acordo entre Brasil e Mauritânia sobre troca e proteção mútua de informações",
+          "link": "https://www.camara.leg.br/noticias/1329436-camara-aprova-acordo-entre-brasil-e-mauritania-sobre-troca-e-protecao-mutua-de-informacoes",
+          "fonte": "Agência Câmara",
+          "data": "2026-12-15T00:09:00.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
-          "link": "https://www.dw.com/pt-br/enfraquecido-trump-abre-cúpula-do-g20-em-busca-de-holofotes/a-80214163?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Morte de Raoni é destaque na imprensa internacional",
+          "link": "https://www.dw.com/pt-br/morte-de-raoni-é-destaque-na-imprensa-internacional/a-80225149?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-13T22:26:00.000Z",
+          "data": "2026-12-14T23:18:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
-          "link": "https://www.bbc.com/portuguese/articles/c6z74zv2e7e8o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-13T22:22:04.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Novo governo de Israel critica \"tragédia humana\" em Gaza",
-          "link": "https://www.dw.com/pt-br/novo-governo-de-israel-critica-tragédia-humana-em-gaza/a-80213922?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-13T19:21:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "O alto custo da guerra contra o narcotráfico no México, que deixou meio milhão de mortos e 130 mil desaparecidos em 20 anos",
-          "link": "https://www.bbc.com/portuguese/articles/cm702y551d99o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-13T18:58:04.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
+          "titulo": "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\"",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
           "fonte": "Agência Brasil",
-          "data": "2026-12-13T14:07:00.000Z",
+          "data": "2026-12-14T18:34:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Nigéria em 2º lugar na lista de países com mais mortes em conflitos",
+          "link": "https://www.dw.com/pt-br/nigéria-em-2º-lugar-na-lista-de-países-com-mais-mortes-em-conflitos/a-80222510?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-14T17:58:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-14T12:39:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El Niño muito forte coloca mais de 2 milhões de crianças em risco no Burundi",
+          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855165",
+          "fonte": "ONU News",
+          "data": "2026-12-14T12:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-13T03:00:00.000Z",
+          "titulo": "Comissão eleva em R$ 15,1 bi receita do Orçamento de 2027 após pacote fiscal",
+          "link": "https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-14T23:03:16.000Z",
           "fontes": 2
         },
         {
-          "titulo": "China habilita mais sete frigoríficos brasileiros para exportação",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+          "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
           "fonte": "Agência Brasil",
-          "data": "2026-12-13T20:44:00.000Z",
-          "fontes": 1
+          "data": "2026-12-14T22:44:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques",
-          "link": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-13T20:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Presidente do IBGE defende criação de 'big tech' pública nacional englobando Correios, Telebras, Serpro e Dataprev",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml",
+          "titulo": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho, diz pesquisa",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
           "fonte": "g1",
-          "data": "2026-12-13T19:11:15.000Z",
+          "data": "2026-12-15T03:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
+          "titulo": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-14T22:49:52.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
           "fonte": "Agência Brasil",
-          "data": "2026-12-13T12:40:00.000Z",
+          "data": "2026-12-14T22:07:00.000Z",
           "fontes": 1
         }
       ]
@@ -206,42 +206,42 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Quanto custaria um Galaxy S3 hoje, corrigido pela inflação?",
-          "link": "https://canaltech.com.br/smartphone/quanto-custaria-um-galaxy-s3-hoje-corrigido-pela-inflacao/",
-          "fonte": "Canaltech",
-          "data": "2026-12-13T18:30:00.000Z",
+          "titulo": "Violência de gênero digital: velhas práticas, novas máquinas",
+          "link": "https://www.nexojornal.com.br/ensaio/2026/12/14/violencia-contra-mulher-digital-redes-sociais-politica",
+          "fonte": "Nexo",
+          "data": "2026-12-14T20:54:48.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Qual foi o Melhor Remake de jogo em 2026?",
-          "link": "https://canaltech.com.br/games/melhor-jogo-remake-2026/",
-          "fonte": "Canaltech",
-          "data": "2026-12-13T15:00:00.000Z",
+          "titulo": "Assistentes de IA falam português. Mas sabem conversar com brasileiros?",
+          "link": "https://super.abril.com.br/tecnologia/assistentes-de-ia-falam-portugues-mas-sabem-conversar-com-brasileiros/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-14T12:00:54.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Por que Trump excluiu a África do Sul da cúpula do G20",
-          "link": "https://www.dw.com/pt-br/por-que-trump-excluiu-a-áfrica-do-sul-da-cúpula-do-g20/a-80210196?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-12T22:41:00.000Z",
+          "titulo": "Por que a Rússia pode estar por trás de ciberataque ao Reino Unido, segundo o governo britânico",
+          "link": "https://www.bbc.com/portuguese/articles/cv702dl14rjwo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-14T11:03:17.000Z",
           "fontes": 1,
           "tema": "politica-internacional"
         },
         {
-          "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-12T13:00:00.000Z",
+          "titulo": "Como não ser vítima do golpe da quilometragem adulterada?",
+          "link": "https://canaltech.com.br/carros/como-nao-ser-vitima-do-golpe-da-quilometragem-adulterada/",
+          "fonte": "Canaltech",
+          "data": "2026-12-14T10:01:00.000Z",
           "fontes": 1,
-          "tema": "economia"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "O que acontece com a bateria do carro elétrico no calor?",
-          "link": "https://canaltech.com.br/carros/o-que-acontece-com-a-bateria-do-carro-eletrico-no-calor/",
-          "fonte": "Canaltech",
-          "data": "2026-12-13T12:06:00.000Z",
+          "titulo": "O dilema da IA e do jornalismo: como o Brasil quer fazer as “Big Techs” pagarem pelo conteúdo",
+          "link": "https://super.abril.com.br/tecnologia/o-dilema-da-ia-e-do-jornalismo-como-o-brasil-quer-fazer-as-big-techs-pagarem-pelo-conteudo/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-14T09:00:31.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         }

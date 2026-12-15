@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-14T00:34:06.071Z",
+  "atualizadoEm": "2026-12-15T06:10:56.575Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Should India's bank customers be worried about their money?",
-          "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-13T23:34:11.000Z",
+          "data": "2026-12-14T12:53:07.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Will the Nvidia scandal help rival chip makers?",
+          "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-15T00:03:13.000Z",
           "fontes": 1
         },
         {
-          "titulo": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
-          "link": "https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
-          "fonte": "The Guardian",
-          "data": "2026-12-13T22:15:47.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
-          "link": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-          "fonte": "The Guardian",
-          "data": "2026-12-13T15:54:09.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "AI agents are inventing their own languages. Should humans worry?",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry",
-          "fonte": "NPR",
-          "data": "2026-12-13T12:15:49.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-          "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+          "titulo": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+          "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
           "fonte": "Ars Technica",
-          "data": "2026-12-13T12:05:14.000Z",
+          "data": "2026-12-14T21:38:06.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+          "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-14T21:28:02.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
+          "link": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+          "fonte": "The Guardian",
+          "data": "2026-12-14T14:41:21.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
-          "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+          "titulo": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+          "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-14T00:01:45.000Z",
+          "data": "2026-12-15T00:55:35.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia",
+          "titulo": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-14T23:27:58.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "How a company with ties to Donald Trump Jr received millions in federal money",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money",
           "fonte": "NPR",
-          "data": "2026-12-13T12:15:47.000Z",
+          "data": "2026-12-14T23:25:08.000Z",
           "fontes": 1
         },
         {
-          "titulo": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
-          "link": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-13T07:13:08.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "How poetry can help you when you have a beauty emergency",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+          "titulo": "Trump's Truth Social venture is merging with a nuclear fusion company",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6071901/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company",
           "fonte": "NPR",
-          "data": "2026-12-12T22:35:43.000Z",
+          "data": "2026-12-14T23:18:44.000Z",
           "fontes": 1
         },
         {
-          "titulo": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
-          "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+          "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-13T07:12:23.000Z",
+          "data": "2026-12-14T17:52:09.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Philadelphia chosen to host 2028 Democratic National Convention",
-          "link": "https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/",
-          "fonte": "The Hill",
-          "data": "2026-12-13T23:11:41.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Judge blocks Trump's golf course redo in latest setback for the president's D.C. revamp",
-          "link": "https://www.pbs.org/newshour/politics/judge-blocks-trumps-golf-course-redo-in-latest-setback-for-the-presidents-d-c-revamp",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-13T16:17:16.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations",
-          "link": "https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-13T23:16:05.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’",
-          "link": "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
-          "fonte": "The Hill",
-          "data": "2026-12-13T22:51:40.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "How midterm losses are emboldening Republicans to push back against Trump",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
+          "titulo": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
           "fonte": "NPR",
-          "data": "2026-12-13T12:15:52.000Z",
+          "data": "2026-12-14T23:47:09.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+          "fonte": "NPR",
+          "data": "2026-12-14T22:01:23.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Democrats pick Philadelphia to host the party's 2028 national convention",
+          "link": "https://www.pbs.org/newshour/politics/democrats-pick-philadelphia-to-host-the-partys-2028-national-convention",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-14T14:50:12.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Ocasio-Cortez on Trump’s refusal to sign Epstein bill: ‘This guy’s all over the Epstein files’",
+          "link": "https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/",
+          "fonte": "The Hill",
+          "data": "2026-12-15T03:48:58.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Lutnick won’t share private conversations with Trump during Nvidia hearing: Report",
+          "link": "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/",
+          "fonte": "The Hill",
+          "data": "2026-12-15T02:57:13.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Fed's Warsh may not be able to avoid the Cook case much longer",
-          "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+          "titulo": "China's economy shows continued weakness in November as key economic indicators disappoint",
+          "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
           "fonte": "CNBC",
-          "data": "2026-12-13T22:47:31.000Z",
+          "data": "2026-12-15T03:30:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Bank of England expected to raise interest rates for second month in row",
-          "link": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+          "titulo": "What really makes people happy? After analysing 1m data points, these researchers think they know",
+          "link": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
           "fonte": "The Guardian",
-          "data": "2026-12-13T15:00:07.000Z",
+          "data": "2026-12-14T23:30:04.000Z",
           "fontes": 1
         },
         {
-          "titulo": "‘Vitamin Valley’: the European firm taking a stand against Chinese dominance",
-          "link": "https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports",
+          "titulo": "Storks and kingfishers to feature on redesigned euro banknotes",
+          "link": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
           "fonte": "The Guardian",
-          "data": "2026-12-13T13:00:07.000Z",
+          "data": "2026-12-14T18:13:02.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule",
-          "fonte": "NPR",
-          "data": "2026-12-13T12:15:50.000Z",
+          "titulo": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+          "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+          "fonte": "CNBC",
+          "data": "2026-12-14T14:21:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Can we afford to stop growing?",
-          "link": "https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing",
+          "titulo": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+          "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
           "fonte": "The Guardian",
-          "data": "2026-12-13T12:00:03.000Z",
+          "data": "2026-12-14T17:21:14.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Trump stokes drama with G20 invite list: 5 things to know",
-          "link": "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/",
-          "fonte": "The Hill",
-          "data": "2026-12-13T22:00:00.000Z",
+          "titulo": "Trump administration’s crackdown on American Bar Association is about more than law school standards",
+          "link": "https://theconversation.com/trump-administrations-crackdown-on-american-bar-association-is-about-more-than-law-school-standards-299125",
+          "fonte": "The Conversation",
+          "data": "2026-12-14T22:03:28.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
-          "link": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+          "titulo": "How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking",
+          "link": "https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980",
+          "fonte": "The Conversation",
+          "data": "2026-12-14T20:53:18.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "What's happening with BP's sell-off in the North Sea?",
+          "link": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-14T14:38:35.000Z",
+          "fontes": 1,
+          "tema": "negocios"
+        },
+        {
+          "titulo": "Can Andy Burnham’s 10-year plan fix the cost of living crisis? | Politics Weekly",
+          "link": "https://www.theguardian.com/politics/video/2026/dec/14/can-andy-burnhams-10-year-plan-fix-the-cost-of-living-crisis-politics-weekly",
           "fonte": "The Guardian",
-          "data": "2026-12-13T13:00:06.000Z",
+          "data": "2026-12-14T13:09:11.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+          "link": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+          "fonte": "The Guardian",
+          "data": "2026-12-14T07:41:12.000Z",
           "fontes": 1,
           "tema": "tecnologia"
-        },
-        {
-          "titulo": "How to keep your parcels safe from thieves ahead of Christmas",
-          "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-13T01:30:35.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-          "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-13T00:27:57.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
-          "fonte": "NPR",
-          "data": "2026-12-12T22:33:45.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
         }
       ]
     }
