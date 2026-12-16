@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-16T04:07:53.009Z",
+  "atualizadoEm": "2026-12-16T19:17:49.500Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "‘Avengers: Doomsday’ (★★★☆☆): al caos de Marvel le pueden las prisas pero Chris Evans salva el regreso de los Vengadores",
-          "link": "https://hipertextual.com/cine-television/avengers-doomsday-critica/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-15T23:01:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
-          "link": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
+          "titulo": "Qué sabe realmente Muse de ti (y de tus amigos): qué lee, qué no y cómo choca con la ley europea el nuevo agente de IA de Meta",
+          "link": "https://www.xataka.com/robotica-e-ia/que-sabe-realmente-muse-ti-tus-amigos-que-lee-que-no-como-choca-ley-europea-nuevo-agente-ia-meta",
           "fonte": "Xataka",
-          "data": "2026-12-15T22:01:59.000Z",
-          "fontes": 1
+          "data": "2026-12-16T12:32:59.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "La nueva IA de Google no solo crea canciones: también las corrige y remezcla",
-          "link": "https://hipertextual.com/inteligencia-artificial/lyria-4-nueva-ia-musical-google/",
+          "titulo": "Adobe por fin te dejará desactivar la IA en Photoshop y Lightroom",
+          "link": "https://hipertextual.com/inteligencia-artificial/adobe-desactivar-ia-photoshop-lightroom/",
           "fonte": "Hipertextual",
-          "data": "2026-12-15T21:48:00.000Z",
+          "data": "2026-12-16T19:15:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
-          "link": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
+          "titulo": "Unos bloquean, otros vigilan y otros renuevan: qué está haciendo cada banco en España con tu tarjeta tras el ciberataque a Redsys",
+          "link": "https://www.xataka.com/seguridad/unos-bloquean-otros-vigilan-otros-renuevan-que-esta-haciendo-cada-banco-espana-tu-tarjeta-ciberataque-a-redsys",
           "fonte": "Xataka",
-          "data": "2026-12-15T21:02:00.000Z",
+          "data": "2026-12-16T19:01:26.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
-          "link": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
-          "fonte": "El País",
-          "data": "2026-12-15T04:30:01.000Z",
+          "titulo": "El Gemini más sorprendente de Google no sirve para chatear: encuentra fallos de seguridad ocultos",
+          "link": "https://hipertextual.com/inteligencia-artificial/google-gemini-titanium-ia-ciberseguridad/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-16T18:05:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Ya es oficial: la UE cambia las normas y, a partir del 18 de febrero de 2027, los móviles estarán obligados a incorporar una función para alargar su vida útil",
+          "link": "https://www.genbeta.com/actualidad/oficial-ue-cambia-normas-a-partir-18-febrero-2027-moviles-estaran-obligados-a-incorporar-funcion-para-alargar-su-vida-util",
+          "fonte": "Genbeta",
+          "data": "2026-12-16T16:01:56.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Trump: “No aposté por el caballo equivocado con Huang. No quería otro Lehman Brothers”",
-          "link": "https://www.expansion.com/economia/2026/12/16/trump-aposte-caballo-equivocado-huang-queria-lehman-brothers.html",
+          "titulo": "Plus Ultra cierra el ERE sin acuerdo y despedirá a su plantilla sin indemnización",
+          "link": "https://www.expansion.com/empresas/transporte/2026/12/16/plus-ultra-cierra-ere-acuerdo-despedira-plantilla-indemnizacion.html",
           "fonte": "Expansión",
-          "data": "2026-12-16T00:29:50.000Z",
+          "data": "2026-12-16T17:51:16.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Accor se alía con By Salomon para traer su marca Handwritten a España",
+          "link": "https://www.expansion.com/catalunya/2026/12/16/accor-alia-by-salomon-traer-marca-handwritten-espana.html",
+          "fonte": "Expansión",
+          "data": "2026-12-16T19:11:51.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Armani ultima la venta del 15% a L’Oréal y EssilorLuxottica",
-          "link": "https://www.expansion.com/empresas/distribucion/2026/12/16/armani-ultima-venta-15-l-oreal-essilorluxottica.html",
-          "fonte": "Expansión",
-          "data": "2026-12-16T00:25:24.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
-          "link": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
+          "titulo": "CAF gana en Arabia Saudí un contrato equivalente a más del 13% de su facturación anual",
+          "link": "https://cincodias.elpais.com/companias/2026-12-16/caf-gana-en-arabia-saudi-un-contrato-equivalente-a-mas-del-13-de-su-facturacion-anual.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-15T19:16:46.000Z",
+          "data": "2026-12-16T17:12:46.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El Santander espera superar este año los 15.000 millones en beneficio ordinario por primera vez en su historia",
-          "link": "https://cincodias.elpais.com/companias/2026-12-15/el-santander-espera-superar-este-ano-los-15000-millones-en-beneficio-ordinario-por-primera-vez-en-su-historia.html",
+          "titulo": "Inditex destrona a LVMH y recupera el liderazgo de la moda europea en Bolsa",
+          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/inditex-destrona-a-lvmh-y-recupera-el-liderazgo-de-la-moda-europea-en-bolsa.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-15T14:16:58.000Z",
+          "data": "2026-12-16T09:25:58.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El fondo de Pablo Casado mantendrá los Falcon que usarán el Rey y Feijóo",
-          "link": "https://www.expansion.com/empresas/2026/12/16/fondo-pablo-casado-mantendra-falcon-usaran-rey-feijoo.html",
+          "titulo": "Repsol sella con Venezuela un acuerdo de más de 10.000 millones",
+          "link": "https://www.expansion.com/empresas/energia/2026/12/16/repsol-sella-venezuela-acuerdo-10-000-millones.html",
           "fonte": "Expansión",
-          "data": "2026-12-16T00:16:36.000Z",
+          "data": "2026-12-16T18:33:25.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Las claves del caso Kitchen: objetivo recuperar las pruebas de Bárcenas",
-          "link": "https://www.abc.es/espana/claves-kitchen-objetivo-recuperar-pruebas-barcenas-20261215172118-nt.html",
+          "titulo": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado",
+          "link": "https://www.abc.es/espana/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-20261216103026-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-16T00:28:49.000Z",
+          "data": "2026-12-16T18:04:49.000Z",
+          "fontes": 4
+        },
+        {
+          "titulo": "El PSOE pedirá la inmediata entrada en prisión del exministro Fernández Díaz y su ‘número dos’ por la Kitchen",
+          "link": "https://elpais.com/espana/2026-12-16/el-psoe-pedira-la-inmediata-entrada-en-prision-del-exministro-fernandez-diaz-y-su-numero-dos-por-la-kitchen.html",
+          "fonte": "El País",
+          "data": "2026-12-16T14:41:17.000Z",
           "fontes": 3
         },
         {
-          "titulo": "Jorge Fernández Díaz, el ministro que 'pecaba' con los fondos reservados",
-          "link": "https://www.abc.es/espana/jorge-fernandez-diaz-ministro-pecaba-fondos-reservados-20261216012559-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-16T00:27:57.000Z",
+          "titulo": "El PP defiende a Rajoy tras la sentencia de Kitchen: “Si hubiera sido consciente, nos habríamos enterado”",
+          "link": "https://elpais.com/espana/2026-12-16/el-pp-defiende-a-rajoy-tras-la-sentencia-de-kitchen-si-hubiera-sido-consciente-nos-habriamos-enterado.html",
+          "fonte": "El País",
+          "data": "2026-12-16T10:08:04.000Z",
           "fontes": 3
         },
         {
-          "titulo": "De Fernández Díaz a Villarejo: los condenados por la Operación Kitchen, uno a uno",
-          "link": "https://elpais.com/espana/2026-12-15/de-fernandez-diaz-a-villarejo-los-condenados-por-la-operacion-kitchen-uno-a-uno.html",
-          "fonte": "El País",
-          "data": "2026-12-15T17:57:20.000Z",
+          "titulo": "Ada Colau será la portavoz del Grupo Plurinacional Frente Amplio en el Congreso",
+          "link": "https://www.abc.es/espana/ada-colau-portavoz-grupo-plurinacional-frente-amplio-20261216193655-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-16T18:50:51.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla",
-          "link": "https://www.eldiario.es/politica/vox-recurre-supremo-resultados-elecciones-melilla_1_13738448.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-15T14:52:12.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "El PP descarta deportaciones masivas y el Gobierno carga contra Feijóo con palabras de Merz: “La remigración es limpieza étnica”",
-          "link": "https://elpais.com/espana/elecciones-generales/2026-12-15/el-pp-afirma-que-la-remigracion-que-exige-vox-no-son-deportaciones-masivas.html",
-          "fonte": "El País",
-          "data": "2026-12-15T13:31:02.000Z",
+          "titulo": "Rajoy asegura \"respetar\" la sentencia de la 'operación Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
+          "link": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-16T11:51:49.000Z",
           "fontes": 2
         }
       ]
@@ -126,39 +126,39 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "La Eurocámara defiende la venta de coches de combustión en la UE después de 2035",
-          "link": "https://elpais.com/economia/2026-12-15/la-eurocamara-defiende-la-venta-de-coches-de-combustion-en-la-ue-despues-de-2035.html",
-          "fonte": "El País",
-          "data": "2026-12-15T18:53:34.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "La UE prohibirá que la inteligencia artificial decida el despido o la sanción de los trabajadores",
-          "link": "https://elpais.com/economia/2026-12-15/la-ue-prohibira-que-la-inteligencia-artificial-decida-el-despido-o-la-sancion-de-los-trabajadores.html",
-          "fonte": "El País",
-          "data": "2026-12-15T18:14:36.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "El presupuesto de la Unión Europea y España",
-          "link": "https://www.eldiario.es/economia/presupuesto-union-europea-espana_129_13738603.html",
+          "titulo": "Así quedan las cuotas de los autónomos a la Seguridad Social en 2027",
+          "link": "https://www.eldiario.es/economia/quedan-cuotas-autonomos-seguridad-social-2027_1_13740169.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-15T21:43:23.000Z",
+          "data": "2026-12-16T18:45:36.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El PP desmantelará el modelo de reguladores que impuso en 2013 para colocar a afines con la excusa de \"ahorrar\"",
-          "link": "https://www.eldiario.es/economia/pp-desmantelara-modelo-reguladores-impuso-2013-colocar-afines-excusa-ahorrar_1_13737718.html",
+          "titulo": "La fiscalía de Nueva York investiga qué sabía la cúpula de Nvidia sobre las relaciones de Huang con una espía china",
+          "link": "https://www.eldiario.es/economia/fiscalia-nueva-york-investiga-sabia-cupula-nvidia-relaciones-huang-espia-china_1_13741822.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-15T21:43:19.000Z",
+          "data": "2026-12-16T16:42:27.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-          "link": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+          "titulo": "Digi vuelve a congelar sus tarifas para 2027 frente a las subidas de Telefónica, Orange y Vodafone",
+          "link": "https://cincodias.elpais.com/companias/2026-12-16/digi-vuelve-a-congelar-sus-tarifas-para-2027-frente-a-las-subidas-de-telefonica-orange-y-vodafone.html",
           "fonte": "El País",
-          "data": "2026-12-15T11:30:54.000Z",
-          "fontes": 2
+          "data": "2026-12-16T16:21:55.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Murtra releva al representante del Gobierno de la Comisión de Nombramientos de Telefónica",
+          "link": "https://cincodias.elpais.com/companias/2026-12-16/murtra-releva-al-representante-del-gobierno-de-la-comision-de-nombramientos-de-telefonica.html",
+          "fonte": "El País",
+          "data": "2026-12-16T16:21:48.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Un trabajador de 61 años muere aplastado en las obras de ampliación del Puerto de Valencia",
+          "link": "https://elpais.com/economia/2026-12-16/un-trabajador-de-61-anos-muere-aplastado-en-las-obras-en-la-ampliacion-del-puerto-de-valencia.html",
+          "fonte": "El País",
+          "data": "2026-12-16T16:17:11.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -166,42 +166,42 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "El Xiaomi Electric Scooter 6 Pro baja de precio en los últimos días del año y refuerza su dominio",
-          "link": "https://muyinteresante.okdiario.com/bazar/el-xiaomi-electric-scooter-6-pro-baja-de-precio-en-los-ultimos-dias-del-ano-y-refuerza-su-dominio.html",
+          "titulo": "Una inteligencia artificial ayuda a crear una aleación metálica que conserva una gran resistencia a casi 2.000 grados",
+          "link": "https://muyinteresante.okdiario.com/ciencia/inteligencia-artificial-aleacion-metalica-resiste-2000-grados.html",
           "fonte": "Muy Interesante",
-          "data": "2026-12-15T19:30:00.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "Claves de la Operación Kitchen: del germen del espionaje a Bárcenas a los secretos que robó",
-          "link": "https://elpais.com/espana/2026-12-15/claves-de-la-operacion-kitchen-del-germen-del-espionaje-a-barcenas-a-los-secretos-que-robo.html",
-          "fonte": "El País",
-          "data": "2026-12-15T19:29:50.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "¿Qué pasa ahora con los condenados de la Kitchen? ¿Entrarán en prisión?",
-          "link": "https://elpais.com/espana/2026-12-15/claves-que-pasa-ahora-con-los-condenados-de-la-kitchen-entraran-en-prision.html",
-          "fonte": "El País",
-          "data": "2026-12-15T17:56:10.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Cada diciembre compramos la misma cantidad que el resto de meses, pero pagamos un 18,9% más: así es funciona el sobrecoste de la cesta de la compra",
-          "link": "https://www.xataka.com/ecologia-y-naturaleza/cada-diciembre-compramos-cantidad-que-resto-meses-pagamos-18-9-asi-funciona-sobrecoste-cesta-compra",
-          "fonte": "Xataka",
-          "data": "2026-12-15T15:31:57.000Z",
+          "data": "2026-12-16T19:00:41.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
-          "link": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
+          "titulo": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
+          "link": "https://www.bbc.com/mundo/articles/cm3rg50pq8pno?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC Mundo",
-          "data": "2026-12-15T13:40:47.000Z",
+          "data": "2026-12-16T18:38:21.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Qué son los VEEF, los coches de combustión que el Parlamento Europeo quiere contar como \"cero emisiones\"",
+          "link": "https://www.xataka.com/movilidad/que-veef-coches-combustion-que-parlamento-europeo-quiere-contar-como-cero-emisiones",
+          "fonte": "Xataka",
+          "data": "2026-12-16T15:19:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Revolucionario avance tecnológico: científicos del MIT desafían 20 años de ingeniería de nanomateriales y consiguen fabricar estructuras cristalinas inéditas",
+          "link": "https://muyinteresante.okdiario.com/tecnologia/mit-descubrimiento-nanoparticulas-oro-nuevos-materiales-cristalinos.html",
+          "fonte": "Muy Interesante",
+          "data": "2026-12-16T10:46:58.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Las claves: el problema de la deuda francesa no se resolverá fácilmente, con o sin sorpresas",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-16/las-claves-el-problema-de-la-deuda-francesa-no-se-resolvera-facilmente-con-o-sin-sorpresas.html",
+          "fonte": "El País",
+          "data": "2026-12-16T04:40:00.000Z",
           "fontes": 1,
           "tema": "economia"
         }

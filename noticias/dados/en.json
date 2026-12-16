@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-16T04:07:53.009Z",
+  "atualizadoEm": "2026-12-16T19:17:49.500Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-          "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-          "fonte": "The Guardian",
-          "data": "2026-12-16T03:54:28.000Z",
-          "fontes": 1
+          "titulo": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-16T19:05:16.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "FDA approves unproven blood test for multiple cancers; experts wary",
-          "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+          "titulo": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+          "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+          "fonte": "The Guardian",
+          "data": "2026-12-16T11:08:31.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+          "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
           "fonte": "Ars Technica",
-          "data": "2026-12-15T23:33:33.000Z",
+          "data": "2026-12-16T18:47:34.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Trying out South Korea's free official AI chatbot",
-          "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-15T23:08:57.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-          "link": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+          "titulo": "Meta planned to scan and destroy books to train AI systems, documents show",
+          "link": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
           "fonte": "The Guardian",
-          "data": "2026-12-15T21:42:25.000Z",
+          "data": "2026-12-16T18:39:55.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Tech Life",
-          "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-15T21:00:00.000Z",
+          "titulo": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
+          "fonte": "NPR",
+          "data": "2026-12-16T18:37:36.000Z",
           "fontes": 1
         }
       ]
@@ -46,10 +46,24 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Tesco plans grocery deliveries by drone",
-          "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+          "titulo": "New BBC licence fee plan for every household set out by Nandy",
+          "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-16T00:16:03.000Z",
+          "data": "2026-12-16T18:20:26.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Two arrested in fraud investigation at Evri",
+          "link": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-16T16:53:13.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+          "fonte": "NPR",
+          "data": "2026-12-16T11:00:00.000Z",
           "fontes": 1
         },
         {
@@ -60,24 +74,10 @@
           "fontes": 1
         },
         {
-          "titulo": "Credit union closes as members' savings returned",
-          "link": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
+          "titulo": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-15T20:12:06.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-          "fonte": "NPR",
-          "data": "2026-12-15T10:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-          "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-15T16:46:39.000Z",
+          "data": "2026-12-16T14:30:12.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Grand jury rejected Comey indictment in classified leak case",
-          "link": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
-          "fonte": "The Hill",
-          "data": "2026-12-16T02:24:49.000Z",
-          "fontes": 3
+          "titulo": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
+          "link": "https://www.pbs.org/newshour/politics/trump-is-in-the-midst-of-a-lengthy-holiday-stay-in-florida-the-white-house-says-its-no-vacation",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-16T17:19:56.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "4 takeaways from G20 hosted by Trump",
+          "link": "https://www.pbs.org/newshour/world/4-takeaways-from-g20-hosted-by-trump",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-16T14:35:50.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Speaker Mike Johnson delivers farewell speech",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
+          "fonte": "NPR",
+          "data": "2026-12-16T09:04:12.000Z",
+          "fontes": 2
         },
         {
           "titulo": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
           "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
           "fonte": "NPR",
           "data": "2026-12-16T02:03:40.000Z",
-          "fontes": 3
+          "fontes": 2
         },
         {
-          "titulo": "Trump fires back at CNN's Collins: 'You're a corrupt person'",
-          "link": "https://thehill.com/homenews/administration/6283714-trump-kaitlan-collins-corrupt-g20/",
+          "titulo": "Watch live: Senate panel weighs risks of Supreme Court expansion",
+          "link": "https://thehill.com/homenews/senate/6285367-watch-live-senate-judiciary-panel-supreme-court-expansion/",
           "fonte": "The Hill",
-          "data": "2026-12-16T01:29:01.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-          "fonte": "NPR",
-          "data": "2026-12-15T10:16:20.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and social'",
-          "link": "https://www.pbs.org/newshour/politics/watch-rubio-says-his-chat-with-russian-foreign-minister-lavrov-was-mostly-casual-and-social",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-16T01:08:38.000Z",
+          "data": "2026-12-16T19:00:47.000Z",
           "fontes": 1
         }
       ]
@@ -126,10 +126,24 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "As aggressive AI tech threatens to hack global systems, is the worst yet to come – and can we stop it?",
-          "link": "https://www.theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained",
+          "titulo": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
+          "link": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
           "fonte": "The Guardian",
-          "data": "2026-12-16T03:48:29.000Z",
+          "data": "2026-12-16T17:28:12.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? | Greg Jericho",
+          "link": "https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment",
+          "fonte": "The Guardian",
+          "data": "2026-12-16T14:00:42.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Despite near-record taxpayer subsidies, farmers scrape by",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+          "fonte": "NPR",
+          "data": "2026-12-16T09:07:57.000Z",
           "fontes": 1
         },
         {
@@ -140,24 +154,10 @@
           "fontes": 1
         },
         {
-          "titulo": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
-          "fonte": "The Guardian",
-          "data": "2026-12-15T18:30:09.000Z",
-          "fontes": 1
-        },
-        {
           "titulo": "The economy isn't doing Main Street many favors",
           "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
           "fonte": "CNBC",
           "data": "2026-12-15T17:00:32.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-          "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-          "fonte": "CNBC",
-          "data": "2026-12-15T15:45:12.000Z",
           "fontes": 1
         }
       ]
@@ -166,42 +166,42 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Trump seeks tariffs on Brazil’s jets, which could increase US airfares without boosting US aircraft sales",
-          "link": "https://theconversation.com/trump-seeks-tariffs-on-brazils-jets-which-could-increase-us-airfares-without-boosting-us-aircraft-sales-298930",
-          "fonte": "The Conversation",
-          "data": "2026-12-15T20:54:55.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "This Antwerp Museum Was Once a Printing House That Made the World’s Most Esteemed Books, From Early Atlases to a Polyglot Bible",
-          "link": "https://www.smithsonianmag.com/smart-news/this-antwerp-museum-was-once-a-printing-house-that-made-the-world-most-esteemed-books-from-early-atlases-to-a-polyglot-bible-180990055/",
-          "fonte": "Smithsonian",
-          "data": "2026-12-15T19:33:43.000Z",
+          "titulo": "What can a Democrat-controlled Congress do with Trump in the White House?",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+          "fonte": "NPR",
+          "data": "2026-12-16T16:45:02.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "Mis-sold car finance scheme scrapped - what happens now?",
-          "link": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-15T15:22:51.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "The satellite launch market is broken—how might we fix it?",
-          "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-15T14:55:42.000Z",
+          "titulo": "Is 2026 the year games awards finally got political?",
+          "link": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
+          "fonte": "The Guardian",
+          "data": "2026-12-16T15:00:41.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Car finance compensation scheme axed - how does it affect you?",
-          "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+          "titulo": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
+          "link": "https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804",
+          "fonte": "The Conversation",
+          "data": "2026-12-16T13:43:40.000Z",
+          "fontes": 1,
+          "tema": "negocios"
+        },
+        {
+          "titulo": "Why the Supreme Court may have declined a Ten Commandments appeal",
+          "link": "https://theconversation.com/why-the-supreme-court-may-have-declined-a-ten-commandments-appeal-299233",
+          "fonte": "The Conversation",
+          "data": "2026-12-16T13:43:30.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Why cyber hacking is helping revive technology many thought obsolete",
+          "link": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-15T14:30:22.000Z",
+          "data": "2026-12-16T12:39:36.000Z",
           "fontes": 1,
           "tema": "negocios"
         }
