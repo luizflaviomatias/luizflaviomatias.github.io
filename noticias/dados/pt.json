@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-15T06:10:56.575Z",
+  "atualizadoEm": "2026-12-16T04:07:53.009Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Meta queria gastar R$ 462 milhões em livros para treinar sua IA",
-          "link": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/meta-queria-gastar-r-462-milhoes-em-livros-para-treinar-sua-ia/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-15T00:33:58.000Z",
+          "titulo": "Meta planejou destruir até 20 milhões de livros físicos para treinar sua IA",
+          "link": "https://canaltech.com.br/inteligencia-artificial/meta-planejou-destruir-ate-20-milhoes-de-livros-fisicos-para-treinar-sua-ia/",
+          "fonte": "Canaltech",
+          "data": "2026-12-15T20:12:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "NASA divulga imagens de telescópio com 10 bilhões de pixels; veja como explorar",
-          "link": "https://olhardigital.com.br/2026/12/14/ciencia-e-espaco/nasa-divulga-imagens-de-telescopio-com-10-bilhoes-de-pixels-veja-como-explorar/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-15T01:56:53.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "The Witcher 4 marca passagem de bastão e não terá Geralt como jogável",
-          "link": "https://canaltech.com.br/games/the-witcher-4-marca-passagem-de-bastao-e-nao-tera-geralt-como-jogavel/",
-          "fonte": "Canaltech",
-          "data": "2026-12-14T23:20:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Dev faz GPUs Radeon e GeForce compartilharem VRAM para treinar IA",
-          "link": "https://canaltech.com.br/hardware/dev-faz-rtx-3080-e-rx-6800-xt-compartilharem-vram-para-treinar-ia/",
-          "fonte": "Canaltech",
-          "data": "2026-12-14T22:07:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Samsung registra nome “Z Flex” e reacende expectativa por celular de tela enrolável",
-          "link": "https://tecnoblog.net/noticias/samsung-registra-nome-z-flex-e-reacende-expectativa-por-celular-de-tela-enrolavel/",
+          "titulo": "Latam tem app e site fora do ar; empresa atribui voos cancelados ao mau tempo",
+          "link": "https://tecnoblog.net/noticias/latam-fica-fora-do-ar-nesta-terca-feira-15-voos-sao-cancelados-em-sp/",
           "fonte": "Tecnoblog",
-          "data": "2026-12-14T22:00:56.000Z",
+          "data": "2026-12-15T15:20:28.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Nvidia lança modelo de IA que toma decisões sem precisar escrever textos",
+          "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-16T03:45:02.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Confira o Olhar Digital News na íntegra (15/12/2026)",
+          "link": "https://olhardigital.com.br/2026/12/15/videos/confira-o-olhar-digital-news-na-integra-15-12-2026/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-16T02:59:06.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Astra consegue identificar a escrita apenas pelo movimento da sua mão",
+          "link": "https://tecnoblog.net/noticias/astra-consegue-identificar-a-escrita-apenas-pelo-movimento-da-sua-mao/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-16T02:28:57.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "A ação da Kodak sobe 20% (o segredo é um rolo de filme de quase 100 anos)",
-          "link": "https://neofeed.com.br/negocios/a-acao-da-kodak-sobe-20-o-segredo-e-um-rolo-de-filme-de-quase-100-anos/",
+          "titulo": "DataSebrae e crédito ganham destaque no 54° Encontro Nacional de Economia",
+          "link": "https://agenciasebrae.com.br/economia-e-politica/datasebrae-e-credito-ganham-destaque-no-54-encontro-nacional-de-economia/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-12-15T22:22:38.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Queijo, mel e própolis: produtos com indicação geográfica terão rastreabilidade para acessar novos mercados",
+          "link": "https://agenciasebrae.com.br/cultura-empreendedora/queijo-mel-e-propolis-produtos-com-indicacao-geografica-terao-rastreabilidade-para-acessar-novos-mercados/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-12-15T21:20:43.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Ações da América Latina estão na cesta do Santander. Já o Brasil, nem tanto",
+          "link": "https://neofeed.com.br/negocios/acoes-da-america-latina-estao-na-cesta-do-santander-ja-o-brasil-nem-tanto/",
           "fonte": "NeoFeed",
-          "data": "2026-12-14T22:31:03.000Z",
+          "data": "2026-12-15T20:33:22.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Itaú Unibanco abre inscrições para desafio nacional que vai destinar R$ 1,435 milhão a ferramentas gratuitas de educação financeira",
-          "link": "https://startups.com.br/coluna/itau-unibanco-abre-inscricoes-para-desafio-nacional-que-vai-destinar-r-1435-milhao-a-ferramentas-gratuitas-de-educacao-financeira/",
-          "fonte": "Startups",
-          "data": "2026-12-14T20:45:41.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Carl Icahn, o terror dos conselhos, agora está nas mãos dos credores",
-          "link": "https://neofeed.com.br/negocios/carl-icahn-o-terror-dos-conselhos-agora-esta-nas-maos-dos-credores/",
+          "titulo": "Na Suzano, cautela para o curto prazo e “caminho da Índia” no longo prazo",
+          "link": "https://neofeed.com.br/negocios/na-suzano-cautela-para-o-curto-prazo-e-caminho-da-india-no-longo-prazo/",
           "fonte": "NeoFeed",
-          "data": "2026-12-14T20:33:17.000Z",
+          "data": "2026-12-15T19:52:04.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Em meio a “pânico” digital, Kodak revive o microfilme (e as ações sobem)",
-          "link": "https://startups.com.br/ciberseguranca/em-meio-a-panico-digital-kodak-revive-o-microfilme-e-as-acoes-sobem/",
+          "titulo": "Jumpad, de cofundador do Mercado Bitcoin, capta US$ 2,6M",
+          "link": "https://startups.com.br/negocios/rodada-de-investimento/jumpad-de-cofundador-do-mercado-bitcoin-capta-us-26m/",
           "fonte": "Startups",
-          "data": "2026-12-14T19:35:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Redes de fast-food apostam em itens da ceia de Natal para atrair consumidores em dezembro",
-          "link": "https://exame.com/marketing/redes-de-fast-food-apostam-em-itens-da-ceia-de-natal-para-atrair-consumidores-em-dezembro/",
-          "fonte": "Exame",
-          "data": "2026-12-14T17:51:00.000Z",
+          "data": "2026-12-15T19:38:24.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Deputados lamentam morte de Raoni e exaltam legado de luta pelos povos indígenas",
-          "link": "https://www.camara.leg.br/noticias/1329463-deputados-lamentam-morte-de-raoni-e-exaltam-legado-de-luta-pelos-povos-indigenas",
+          "titulo": "Câmara aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs em renegociação de dívidas",
+          "link": "https://www.camara.leg.br/noticias/1330061-camara-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis-em-renegociacao-de-dividas",
           "fonte": "Agência Câmara",
-          "data": "2026-12-15T00:40:00.000Z",
-          "fontes": 3
+          "data": "2026-12-16T01:42:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Em nota, Davi destaca legado de coragem do cacique Raoni",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/em-nota-davi-destaca-legado-de-coragem-do-cacique-raoni",
-          "fonte": "Agência Senado",
-          "data": "2026-12-14T20:32:49.000Z",
-          "fontes": 3
+          "titulo": "Câmara aprova punição para quem induzir ao suicídio mulher em situação de violência doméstica",
+          "link": "https://www.camara.leg.br/noticias/1330136-camara-aprova-punicao-para-quem-induzir-ao-suicidio-mulher-em-situacao-de-violencia-domestica",
+          "fonte": "Agência Câmara",
+          "data": "2026-12-16T03:13:00.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 4x0 por início na quarta",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+          "titulo": "Está falando com uma pessoa ou com um robô? Marco da IA prevê identificação obrigatória de interações automatizadas",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/16/marco-regulatorio-inteligencia-artificial.ghtml",
           "fonte": "g1",
-          "data": "2026-12-15T03:00:00.000Z",
+          "data": "2026-12-16T03:00:01.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Governo anuncia prioridades para última semana de votações no Congresso",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/governo-anuncia-prioridades-para-ultima-semana-de-votacoes-no-congresso",
+          "titulo": "Superior Tribunal de Justiça tem 3 vagas abertas; entenda como funcionam indicações de ministros",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/16/vagas-stj-entenda-como-funcionam-indicacoes-de-ministros.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-16T03:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Aprovada punição para discriminação bancária a pessoas politicamente expostas",
+          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-punicao-para-discriminacao-bancaria-a-pessoas-politicamente-expostas",
           "fonte": "Agência Senado",
-          "data": "2026-12-15T00:59:54.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Câmara aprova acordo entre Brasil e Mauritânia sobre troca e proteção mútua de informações",
-          "link": "https://www.camara.leg.br/noticias/1329436-camara-aprova-acordo-entre-brasil-e-mauritania-sobre-troca-e-protecao-mutua-de-informacoes",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-15T00:09:00.000Z",
+          "data": "2026-12-16T02:41:27.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Morte de Raoni é destaque na imprensa internacional",
-          "link": "https://www.dw.com/pt-br/morte-de-raoni-é-destaque-na-imprensa-internacional/a-80225149?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-14T23:18:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\"",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
+          "titulo": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
           "fonte": "Agência Brasil",
-          "data": "2026-12-14T18:34:00.000Z",
-          "fontes": 1
+          "data": "2026-12-15T23:02:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Nigéria em 2º lugar na lista de países com mais mortes em conflitos",
-          "link": "https://www.dw.com/pt-br/nigéria-em-2º-lugar-na-lista-de-países-com-mais-mortes-em-conflitos/a-80222510?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-14T17:58:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
+          "titulo": "Brasil, México e Canadá anunciam cooperação e aumento do comércio",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-mexico-e-canada-anunciam-cooperacao-e-aumento-do-comercio",
           "fonte": "Agência Brasil",
-          "data": "2026-12-14T12:39:00.000Z",
+          "data": "2026-12-15T19:28:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "'Algo provavelmente irá acontecer' em Cuba: alerta de Trump pode indicar uma invasão americana?",
+          "link": "https://www.bbc.com/portuguese/articles/cw0k60xk6dnmo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-15T17:32:48.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El Niño muito forte coloca mais de 2 milhões de crianças em risco no Burundi",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855165",
-          "fonte": "ONU News",
-          "data": "2026-12-14T12:00:00.000Z",
+          "titulo": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' tarifaço de Trump: 'Não estamos apenas chorando'",
+          "link": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-15T17:03:04.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "A Índia pode desafiar domínio da China na indústria de terras raras?",
+          "link": "https://www.dw.com/pt-br/a-índia-pode-desafiar-domínio-da-china-na-indústria-de-terras-raras/a-80221186?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-15T15:30:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Comissão eleva em R$ 15,1 bi receita do Orçamento de 2027 após pacote fiscal",
-          "link": "https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/",
+          "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-16T00:55:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Quem é Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027",
+          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/quem-e-wesley-batista-filho-sobrinho-de-joesley-escolhido-da-jbs-para-ser-o-novo-ceo-global-em-2027.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-15T23:16:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Acionistas da JBS aprovam Wesley Batista Filho como administrador executivo com 99,83% dos votos",
+          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/jbs-wesley-aprovacao.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-15T23:04:53.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Bolsa volta a cair e fecha no menor nível desde janeiro",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-15T22:28:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "WEG (WEGE3) aprova proventos no valor de R$ 367 mi; veja quem tem direito",
+          "link": "https://www.infomoney.com.br/mercados/weg-wege3-aprova-proventos-no-valor-de-r-367-mi-veja-quem-tem-direito/",
           "fonte": "InfoMoney",
-          "data": "2026-12-14T23:03:16.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-14T22:44:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho, diz pesquisa",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-15T03:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-14T22:49:52.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-14T22:07:00.000Z",
+          "data": "2026-12-15T22:27:26.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Violência de gênero digital: velhas práticas, novas máquinas",
-          "link": "https://www.nexojornal.com.br/ensaio/2026/12/14/violencia-contra-mulher-digital-redes-sociais-politica",
+          "titulo": "E se Raoni pudesse subir a rampa do Planalto mais uma vez?",
+          "link": "https://www.nexojornal.com.br/ensaio/2026/12/15/cacique-raoni-morte-governo-lula-representatividade-indigena",
           "fonte": "Nexo",
-          "data": "2026-12-14T20:54:48.000Z",
+          "data": "2026-12-15T22:33:53.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "politica-nacional"
         },
         {
-          "titulo": "Assistentes de IA falam português. Mas sabem conversar com brasileiros?",
-          "link": "https://super.abril.com.br/tecnologia/assistentes-de-ia-falam-portugues-mas-sabem-conversar-com-brasileiros/",
+          "titulo": "O maior data center de IA dos EUA está emitindo poluição que pode ser vista do espaço",
+          "link": "https://super.abril.com.br/ciencia/o-maior-data-center-de-ia-dos-eua-esta-emitindo-poluicao-que-pode-ser-vista-do-espaco/",
           "fonte": "Superinteressante",
-          "data": "2026-12-14T12:00:54.000Z",
+          "data": "2026-12-15T22:07:48.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Por que a Rússia pode estar por trás de ciberataque ao Reino Unido, segundo o governo britânico",
-          "link": "https://www.bbc.com/portuguese/articles/cv702dl14rjwo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-14T11:03:17.000Z",
+          "titulo": "Da TV de tubo às mídias digitais: Como a Vila Sésamo cria conteúdos infantis educativos",
+          "link": "https://super.abril.com.br/cultura/da-tv-de-tubo-as-midias-digitais-como-a-vila-sesamo-cria-conteudos-infantis-educativos/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-15T22:00:47.000Z",
           "fontes": 1,
-          "tema": "politica-internacional"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "Como não ser vítima do golpe da quilometragem adulterada?",
-          "link": "https://canaltech.com.br/carros/como-nao-ser-vitima-do-golpe-da-quilometragem-adulterada/",
+          "titulo": "Por que a SpaceX decidiu destruir mil satélites Starlink na atmosfera da Terra?",
+          "link": "https://canaltech.com.br/ciencia-e-espaco/por-que-a-spacex-decidiu-destruir-mil-satelites-starlink-na-atmosfera-da-terra/",
           "fonte": "Canaltech",
-          "data": "2026-12-14T10:01:00.000Z",
+          "data": "2026-12-15T21:00:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "O dilema da IA e do jornalismo: como o Brasil quer fazer as “Big Techs” pagarem pelo conteúdo",
-          "link": "https://super.abril.com.br/tecnologia/o-dilema-da-ia-e-do-jornalismo-como-o-brasil-quer-fazer-as-big-techs-pagarem-pelo-conteudo/",
-          "fonte": "Superinteressante",
-          "data": "2026-12-14T09:00:31.000Z",
+          "titulo": "Ibaneis e o Master: como o ex-governador ascendeu e submergiu",
+          "link": "https://www.nexojornal.com.br/externo/2026/12/15/ibaneis-rocha-propina-banco-master-brb-vorcaro-operacao-compliance-zero",
+          "fonte": "Nexo",
+          "data": "2026-12-15T20:05:39.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "politica-nacional"
         }
       ]
     }
