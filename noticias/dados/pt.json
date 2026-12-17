@@ -1,15 +1,22 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-16T19:17:49.500Z",
+  "atualizadoEm": "2026-12-17T15:38:09.151Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Claude permite criar widgets personalizados no iPhone e Android",
-          "link": "https://tecnoblog.net/noticias/claude-permite-criar-widgets-personalizados-no-iphone-e-android/",
+          "titulo": "Toque de recolher no Instagram: app vai limitar uso diário de adolescentes a 2 horas",
+          "link": "https://canaltech.com.br/apps/toque-de-recolher-no-instagram-app-vai-limitar-uso-diario-de-adolescentes-a-2-horas/",
+          "fonte": "Canaltech",
+          "data": "2026-12-17T15:32:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Meta Muse agora cria vídeos com múltiplas cenas",
+          "link": "https://tecnoblog.net/noticias/meta-muse-agora-cria-videos-com-multiplas-cenas/",
           "fonte": "Tecnoblog",
-          "data": "2026-12-16T17:48:48.000Z",
+          "data": "2026-12-17T14:31:33.000Z",
           "fontes": 2
         },
         {
@@ -20,24 +27,17 @@
           "fontes": 2
         },
         {
-          "titulo": "Meta libera modo de voz do Muse para brasileiros",
-          "link": "https://tecnoblog.net/noticias/meta-libera-modo-de-voz-do-muse-para-brasileiros/",
+          "titulo": "Anna’s Archive será encerrado após ação contra o site",
+          "link": "https://tecnoblog.net/noticias/annas-archive-sera-encerrado-apos-acao-contra-o-site/",
           "fonte": "Tecnoblog",
-          "data": "2026-12-16T19:14:02.000Z",
+          "data": "2026-12-17T15:20:39.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Samsung é premiada por invenção que vai deixar celulares mais rápidos em 2027",
-          "link": "https://canaltech.com.br/smartphone/samsung-e-premiada-por-invencao-que-vai-deixar-celulares-mais-rapidos-em-2027/",
-          "fonte": "Canaltech",
-          "data": "2026-12-16T19:07:05.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Silksong: DLC Sea of Sorrow divide opiniões, mas primeiro chefe resgata desafio do jogo original",
-          "link": "https://olhardigital.com.br/2026/12/16/games-e-consoles/hollow-knight-silksong-sea-of-sorrow-primeiras-impressoes/",
+          "titulo": "Jogos grátis toda semana: quanto custa para a Epic e por que ela continua dando",
+          "link": "https://olhardigital.com.br/2026/12/17/games-e-consoles/epic-games-quanto-custa-distribuir-jogos-gratuitos/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-16T19:00:00.000Z",
+          "data": "2026-12-17T15:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "SKF compra catarinense Dynamox por R$ 637M para acelerar serviços com IA",
-          "link": "https://startups.com.br/negocios/ma/skf-compra-catarinense-dynamox-por-r-637m-para-acelerar-servicos-com-ia/",
+          "titulo": "Felipe Cavalcanti assume como CTO na Rivio",
+          "link": "https://startups.com.br/danca-das-cadeiras/felipe-cavalcanti-assume-como-cto-na-rivio/",
           "fonte": "Startups",
-          "data": "2026-12-16T17:58:55.000Z",
+          "data": "2026-12-17T15:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Replit faz sua maior aquisição e leva a Cline para emplacar agentes no B2B",
-          "link": "https://startups.com.br/negocios/ma/replit-faz-sua-maior-aquisicao-e-leva-a-cline-para-emplacar-agentes-no-b2b/",
-          "fonte": "Startups",
-          "data": "2026-12-16T16:43:02.000Z",
+          "titulo": "Caravela investe em startup que ataca o custo oculto das más decisões (com IA, é claro)",
+          "link": "https://neofeed.com.br/startups/caravela-investe-em-startup-que-ataca-o-custo-oculto-das-mas-decisoes-com-ia-e-claro/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-17T13:41:08.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Ele foi de menor aprendiz no Banco do Brasil a CEO da Irani: 'O cargo tem uma certa solidão'",
-          "link": "https://exame.com/carreira/ele-foi-de-menor-aprendiz-no-banco-do-brasil-a-ceo-da-irani-o-cargo-tem-uma-certa-solidao/",
-          "fonte": "Exame",
-          "data": "2026-12-16T16:08:47.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Incorporadora une hotelaria e short stay em projeto com VGV de R$ 330 mi",
-          "link": "https://exame.com/negocios/incorporadora-une-hotelaria-e-short-stay-em-projeto-com-vgv-de-r-330-mi/",
-          "fonte": "Exame",
-          "data": "2026-12-16T15:52:14.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Crédito garantido pelo Sebrae ultrapassa R$ 18 bilhões em quatro anos",
-          "link": "https://agenciasebrae.com.br/cultura-empreendedora/credito-garantido-pelo-sebrae-ultrapassa-r-18-bilhoes-em-quatro-anos/",
+          "titulo": "Do maior Réveillon do mundo à posse presidencial, pequenos negócios se preparam para ampliar faturamento",
+          "link": "https://agenciasebrae.com.br/cultura-empreendedora/do-maior-reveillon-do-mundo-a-posse-presidencial-pequenos-negocios-se-preparam-para-ampliar-faturamento/",
           "fonte": "Agência Sebrae",
-          "data": "2026-12-16T12:54:22.000Z",
+          "data": "2026-12-17T12:45:07.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Da cana-de-açúcar ao pó de rocha: como o Brasil pode liderar a remoção de carbono",
+          "link": "https://exame.com/esg/da-cana-de-acucar-ao-po-de-rocha-como-o-brasil-pode-liderar-a-remocao-de-carbono/",
+          "fonte": "Exame",
+          "data": "2026-12-17T12:30:44.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Sebrae Startups adiciona busca com IA à Vitrine, que reúne mais de 18 mil startups e projetos",
+          "link": "https://agenciasebrae.com.br/inovacao-e-tecnologia/sebrae-startups-adiciona-busca-com-ia-a-vitrine-que-reune-mais-de-18-mil-startups-e-projetos/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-12-17T12:13:36.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
+          "titulo": "Plenário aprova Política Nacional de Bioeconomia",
+          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/plenario-aprova-politica-nacional-de-bioeconomia",
+          "fonte": "Agência Senado",
+          "data": "2026-12-17T13:17:07.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa",
           "fonte": "Agência Brasil",
-          "data": "2026-12-16T19:07:00.000Z",
+          "data": "2026-12-17T14:15:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Vai à CI projeto com regras para o uso de drones",
-          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/vai-a-ci-projeto-com-regras-para-o-uso-de-drones",
+          "titulo": "MP do Desenrola Brasil 3.0 é modificada e volta à Câmara",
+          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/mp-do-desenrola-brasil-3-e-modificada-e-volta-a-camara",
           "fonte": "Agência Senado",
-          "data": "2026-12-16T18:58:48.000Z",
+          "data": "2026-12-17T11:32:57.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Quinze partidos declaram apoio a Hugo Motta na eleição para a Presidência da Câmara",
-          "link": "https://www.camara.leg.br/noticias/1330294-quinze-partidos-declaram-apoio-a-hugo-motta-na-eleicao-para-a-presidencia-da-camara",
+          "titulo": "Câmara aprova projeto que permite circulação de tratores em acostamento; texto segue para sanção",
+          "link": "https://www.camara.leg.br/noticias/1330807-camara-aprova-projeto-que-permite-circulacao-de-tratores-em-acostamento-texto-segue-para-sancao",
           "fonte": "Agência Câmara",
-          "data": "2026-12-16T15:04:00.000Z",
+          "data": "2026-12-17T04:25:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Câmara aprova regulamentação de negociação trabalhista e representação sindical no setor público",
-          "link": "https://www.camara.leg.br/noticias/1330499-camara-aprova-regulamentacao-de-negociacao-trabalhista-e-representacao-sindical-no-setor-publico",
+          "titulo": "Câmara aprova projeto que autoriza jovens de 16 e 17 anos a dirigir automóvel com acompanhante em vias urbanas",
+          "link": "https://www.camara.leg.br/noticias/1330794-camara-aprova-projeto-que-autoriza-jovens-de-16-e-17-anos-a-dirigir-automovel-com-acompanhante-em-vias-urbanas",
           "fonte": "Agência Câmara",
-          "data": "2026-12-16T19:15:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "CTFC aprova regras para mensagens de cobrança ao consumidor",
-          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/ctfc-aprova-regras-para-mensagens-de-cobranca-ao-consumidor",
-          "fonte": "Agência Senado",
-          "data": "2026-12-16T19:10:28.000Z",
-          "fontes": 1
+          "data": "2026-12-17T03:33:00.000Z",
+          "fontes": 2
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-15T23:02:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Brasil, México e Canadá anunciam cooperação e aumento do comércio",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-mexico-e-canada-anunciam-cooperacao-e-aumento-do-comercio",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-15T19:28:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
-          "link": "https://www.bbc.com/portuguese/articles/cqlyjdl97d5zo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Trump veta projeto de lei sobre arquivos de Epstein minutos antes de entrar em vigor",
+          "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-16T19:10:41.000Z",
+          "data": "2026-12-17T11:14:36.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Militarização de crianças avança nas escolas do Irã",
+          "link": "https://www.dw.com/pt-br/militarização-de-crianças-avança-nas-escolas-do-irã/a-80253555?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-17T15:03:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Novo governo em Israel rearranja diplomacia com países árabes",
-          "link": "https://www.dw.com/pt-br/novo-governo-em-israel-rearranja-diplomacia-com-países-árabes/a-80244022?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-16T17:40:00.000Z",
+          "titulo": "A filha de Kim Jong-un será a próxima líder da Coreia do Norte?",
+          "link": "https://www.bbc.com/portuguese/watch/cv62pp4prj40o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-17T10:18:21.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Ucrânia endurece regras para convocação à guerra",
-          "link": "https://www.dw.com/pt-br/ucrânia-endurece-regras-para-convocação-à-guerra/a-80242417?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Trump está prestes a promover uma mudança de regime em Cuba?",
+          "link": "https://www.dw.com/pt-br/trump-está-prestes-a-promover-uma-mudança-de-regime-em-cuba/a-80239524?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-16T16:52:00.000Z",
+          "data": "2026-12-17T09:36:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Guterres concede última entrevista a jornalistas citando “década de extremos”",
+          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
+          "fonte": "ONU News",
+          "data": "2026-12-16T12:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
+          "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-16T23:47:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Magalu (MGLU3): XP prevê lucro maior nos próximos anos, mas mantém avaliação neutra",
+          "link": "https://www.infomoney.com.br/mercados/magalu-mglu3-xp-preve-lucro-maior-nos-proximos-anos-mas-mantem-avaliacao-neutra/",
           "fonte": "InfoMoney",
-          "data": "2026-12-16T18:58:26.000Z",
+          "data": "2026-12-17T15:34:19.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Brasil criou 5,6 milhões de empregos com carteira desde 2023, diz MTE",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-16T18:01:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Luiz Marinho critica resistência empresarial à redução da jornada",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-16T17:49:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Cade aprova compra da Medley, gigante dos genéricos, pela dona da EMS, mas exige venda de dois medicamentos",
-          "link": "https://g1.globo.com/economia/negocios/noticia/2026/12/16/cade-aprova-compra-da-medley-gigante-dos-genericos-pela-dona-da-ems-mas-exige-venda-de-dois-medicamentos.ghtml",
+          "titulo": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml",
           "fonte": "g1",
-          "data": "2026-12-16T17:03:43.000Z",
+          "data": "2026-12-17T15:25:08.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Azul fecha parceria com Air France e KLM para ampliar conexões entre Brasil e Europa",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml",
+          "titulo": "Por que o Ibovespa avança mesmo com as perspectivas desanimadoras do Banco Central?",
+          "link": "https://www.infomoney.com.br/mercados/por-que-o-ibovespa-avanca-mesmo-com-as-perspectivas-desanimadoras-economia-do-banco-central/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-17T15:13:29.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Banco Central não descarta risco de recessão na economia",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-nao-descarta-risco-de-recessao-na-economia.ghtml",
           "fonte": "g1",
-          "data": "2026-12-16T14:50:16.000Z",
+          "data": "2026-12-17T15:09:12.000Z",
           "fontes": 1
         }
       ]
@@ -206,53 +206,47 @@
       "id": "curiosidades",
       "itens": [
         {
+          "titulo": "Quem é Márcio Elias Rosa, o ministro da Defesa de Lula em 2027",
+          "link": "https://www.nexojornal.com.br/expresso/2026/12/17/quem-e-marcio-elias-rosa-ministro-da-defesa-lula",
+          "fonte": "Nexo",
+          "data": "2026-12-17T15:21:53.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Machosfera: como funciona o mercado bilionário que promove ódio às mulheres",
+          "link": "https://super.abril.com.br/sociedade/machosfera-como-funciona-o-mercado-bilionario-que-promove-o-odio-as-mulheres/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-17T12:01:59.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "Por que as big techs são trapaceiras tributárias",
+          "link": "https://www.nexojornal.com.br/colunistas/2026/12/16/big-tech-imposto-paraiso-fiscal-economia-cide-digital",
+          "fonte": "Nexo",
+          "data": "2026-12-16T22:52:16.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Por que o WhatsApp pode protagonizar a próxima transformação do varejo brasileiro",
+          "link": "https://canaltech.com.br/mercado/por-que-o-whatsapp-pode-protagonizar-a-proxima-transformacao-do-varejo-brasileiro/",
+          "fonte": "Canaltech",
+          "data": "2026-12-16T21:00:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
           "titulo": "Por que o Fiat Argo X não se chama novo Uno? Entenda a estratégia",
           "link": "https://canaltech.com.br/carros/por-que-o-fiat-argo-x-nao-se-chama-novo-uno-entenda-a-estrategia/",
           "fonte": "Canaltech",
           "data": "2026-12-16T18:59:44.000Z",
           "fontes": 1,
           "tema": "tecnologia"
-        },
-        {
-          "titulo": "Quem vai impedir que a Lua se transforme em um “Velho Oeste”?",
-          "link": "https://olhardigital.com.br/2026/12/16/ciencia-e-espaco/quem-vai-impedir-que-a-lua-se-transforme-em-um-velho-oeste/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-16T18:21:52.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "O que é o alerta extremo da Defesa Civil que assustou moradores de SP nesta quarta (16)?",
-          "link": "https://canaltech.com.br/apps/o-que-e-o-alerta-extremo-da-defesa-civil-que-assustou-moradores-de-sp/",
-          "fonte": "Canaltech",
-          "data": "2026-12-16T15:44:40.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
-          "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-entenda-a-atualizacao-das-regras-para-o-simples-nacional/",
-          "fonte": "Agência Sebrae",
-          "data": "2026-12-16T12:37:55.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "E se Raoni pudesse subir a rampa do Planalto mais uma vez?",
-          "link": "https://www.nexojornal.com.br/ensaio/2026/12/15/cacique-raoni-morte-governo-lula-representatividade-indigena",
-          "fonte": "Nexo",
-          "data": "2026-12-15T22:33:53.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
         }
       ]
     }
   ],
-  "fontesComFalha": [
-    {
-      "fonte": "NeoFeed",
-      "url": "https://neofeed.com.br/feed/",
-      "erro": "não consegui baixar https://neofeed.com.br/feed/: HTTP 503"
-    }
-  ]
+  "fontesComFalha": []
 }
