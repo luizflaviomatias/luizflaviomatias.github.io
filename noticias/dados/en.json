@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-17T15:38:09.151Z",
+  "atualizadoEm": "2026-12-18T15:36:54.689Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+          "titulo": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-18T15:20:54.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
           "fonte": "NPR",
-          "data": "2026-12-17T10:00:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-          "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-17T01:19:32.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-          "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-17T14:10:45.000Z",
+          "data": "2026-12-18T14:01:47.000Z",
           "fontes": 1
         },
         {
-          "titulo": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "titulo": "007 will return - James Bond game sequel revealed to be in the works",
+          "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-17T14:03:48.000Z",
+          "data": "2026-12-18T14:00:56.000Z",
           "fontes": 1
         },
         {
-          "titulo": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
-          "link": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+          "titulo": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+          "link": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
           "fonte": "The Guardian",
-          "data": "2026-12-17T14:00:42.000Z",
+          "data": "2026-12-18T14:00:10.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Doctors fear AI could hurt patients, but they’re still training it",
+          "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+          "fonte": "The Guardian",
+          "data": "2026-12-18T12:51:48.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Interest rates held at 4% in knife-edge vote but February rise possible",
-          "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Free activities for families over Christmas",
+          "link": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-17T15:34:08.000Z",
+          "data": "2026-12-18T13:30:41.000Z",
           "fontes": 1
         },
         {
-          "titulo": "What's happening to UK interest rates and what does it mean for mortgages?",
-          "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Woman struggles to raise cash to keep elderly warm",
+          "link": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-17T13:43:08.000Z",
+          "data": "2026-12-18T13:17:13.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
+          "titulo": "How does parental leave affect consumption habits?",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
           "fonte": "NPR",
-          "data": "2026-12-16T22:50:52.000Z",
+          "data": "2026-12-18T12:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
+          "titulo": "The EU fines TikTok $2 billion over its 'addictive' design",
+          "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
           "fonte": "NPR",
-          "data": "2026-12-16T18:37:36.000Z",
+          "data": "2026-12-17T22:09:22.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Staff and customers relieved budget retailer Poundland saved",
-          "link": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+          "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-17T13:35:42.000Z",
+          "data": "2026-12-18T12:20:42.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Trump vetoes 2nd Epstein files bill, daring Congress to override him",
-          "link": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-17T14:40:25.000Z",
+          "titulo": "Tulsi Gabbard backs override of Trump's Epstein veto",
+          "link": "https://thehill.com/homenews/administration/6290102-tulsi-gabbard-backs-override-of-trumps-epstein-veto/",
+          "fonte": "The Hill",
+          "data": "2026-12-18T14:48:59.000Z",
           "fontes": 3
         },
         {
-          "titulo": "Deluzio hires former Fetterman finance director ahead of Senate challenge",
-          "link": "https://thehill.com/homenews/campaign/6287516-deluzio-fetterman-staffer-2028-senate-challenge/",
-          "fonte": "The Hill",
-          "data": "2026-12-17T15:34:38.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted",
-          "link": "https://thehill.com/homenews/administration/6287604-lutnick-expects-alice-huang-indictment/",
-          "fonte": "The Hill",
-          "data": "2026-12-17T15:28:15.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+          "titulo": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
           "fonte": "NPR",
-          "data": "2026-12-16T21:52:47.000Z",
+          "data": "2026-12-18T15:26:52.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
-          "link": "https://www.pbs.org/newshour/politics/trump-is-in-the-midst-of-a-lengthy-holiday-stay-in-florida-the-white-house-says-its-no-vacation",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-16T17:19:56.000Z",
+          "titulo": "Mulvaney says Lutnick did 'a halfway decent job' at Senate hearing",
+          "link": "https://thehill.com/homenews/administration/6290109-mick-mulvaney-howard-lutnick-senate-hearing-nvidia-chip-exports-china/",
+          "fonte": "The Hill",
+          "data": "2026-12-18T13:59:07.000Z",
           "fontes": 2
+        },
+        {
+          "titulo": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers",
+          "link": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-18T14:40:13.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "The organization Charlie Kirk founded looks to a post-Trump future",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+          "fonte": "NPR",
+          "data": "2026-12-18T13:03:38.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -126,10 +126,24 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
-          "link": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+          "titulo": "Britain has ‘a household financial resilience problem’ as insolvencies rise – business live",
+          "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
           "fonte": "The Guardian",
-          "data": "2026-12-17T15:17:31.000Z",
+          "data": "2026-12-18T13:48:27.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+          "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+          "fonte": "The Guardian",
+          "data": "2026-12-18T11:00:05.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+          "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "fonte": "CNBC",
+          "data": "2026-12-18T03:58:03.000Z",
           "fontes": 1
         },
         {
@@ -140,24 +154,10 @@
           "fontes": 1
         },
         {
-          "titulo": "Thursday briefing: Britain struggles to stick to 10-year plans, so why do we bother?",
-          "link": "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
+          "titulo": "How will Andy Burnham pay for his 10-year plan for Britain?",
+          "link": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
           "fonte": "The Guardian",
-          "data": "2026-12-17T06:42:20.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-          "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-          "fonte": "CNBC",
-          "data": "2026-12-17T03:52:12.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "How is Russia punching above its economic weight?",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
-          "fonte": "NPR",
-          "data": "2026-12-16T22:54:29.000Z",
+          "data": "2026-12-17T17:39:14.000Z",
           "fontes": 1
         }
       ]
@@ -166,42 +166,42 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Is JD Vance a socialist or a realist?",
-          "link": "https://thehill.com/opinion/finance/6285801-us-wealth-inequality-midterms/",
-          "fonte": "The Hill",
-          "data": "2026-12-17T15:30:00.000Z",
+          "titulo": "How wildland managers in US and Europe are adapting to a changing climate",
+          "link": "https://theconversation.com/how-wildland-managers-in-us-and-europe-are-adapting-to-a-changing-climate-293416",
+          "fonte": "The Conversation",
+          "data": "2026-12-18T13:32:26.000Z",
+          "fontes": 1,
+          "tema": "negocios"
+        },
+        {
+          "titulo": "A century before Netflix’s ‘The Body,’ Pentecostal women were among serpent handling’s fiercest defenders, even as church leaders turned against it",
+          "link": "https://theconversation.com/a-century-before-netflixs-the-body-pentecostal-women-were-among-serpent-handlings-fiercest-defenders-even-as-church-leaders-turned-against-it-298693",
+          "fonte": "The Conversation",
+          "data": "2026-12-18T13:31:57.000Z",
+          "fontes": 1,
+          "tema": "negocios"
+        },
+        {
+          "titulo": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+          "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-18T12:00:01.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Trump’s ‘final nail in the coffin?’",
+          "link": "https://www.politico.com/video/2026/12/18/trumps-final-nail-in-the-coffin-2258434",
+          "fonte": "Politico",
+          "data": "2026-12-18T10:45:00.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-          "link": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+          "titulo": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
+          "link": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
           "fonte": "The Guardian",
-          "data": "2026-12-17T14:00:42.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Tech failures are inevitable – the disruptions they cause don’t have to be",
-          "link": "https://theconversation.com/tech-failures-are-inevitable-the-disruptions-they-cause-dont-have-to-be-296937",
-          "fonte": "The Conversation",
-          "data": "2026-12-17T13:47:01.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Tech and data centers’ insatiable need for critical minerals mining is fueling river pollution around the world",
-          "link": "https://theconversation.com/tech-and-data-centers-insatiable-need-for-critical-minerals-mining-is-fueling-river-pollution-around-the-world-299173",
-          "fonte": "The Conversation",
-          "data": "2026-12-17T13:46:51.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "A company has been hacked and my data has been stolen - what should I do?",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-17T10:07:16.000Z",
+          "data": "2026-12-18T10:00:03.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         }
