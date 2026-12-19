@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-18T15:36:54.689Z",
+  "atualizadoEm": "2026-12-19T14:52:39.134Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-18T15:20:54.000Z",
+          "titulo": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+          "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+          "fonte": "The Guardian",
+          "data": "2026-12-19T14:00:38.000Z",
           "fontes": 1
         },
         {
-          "titulo": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+          "titulo": "Trump aims to cement lax methane rules for oil and gas",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-19T12:15:32.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "‘It’s me but not me’: can AI give good beauty advice?",
+          "link": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+          "fonte": "The Guardian",
+          "data": "2026-12-19T12:00:38.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
           "fonte": "NPR",
-          "data": "2026-12-18T14:01:47.000Z",
+          "data": "2026-12-19T10:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "007 will return - James Bond game sequel revealed to be in the works",
-          "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Tech Now",
+          "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-18T14:00:56.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-          "link": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
-          "fonte": "The Guardian",
-          "data": "2026-12-18T14:00:10.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Doctors fear AI could hurt patients, but they’re still training it",
-          "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-          "fonte": "The Guardian",
-          "data": "2026-12-18T12:51:48.000Z",
+          "data": "2026-12-19T01:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Free activities for families over Christmas",
-          "link": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-18T13:30:41.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Woman struggles to raise cash to keep elderly warm",
-          "link": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-18T13:17:13.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "How does parental leave affect consumption habits?",
-          "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+          "titulo": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
           "fonte": "NPR",
-          "data": "2026-12-18T12:00:00.000Z",
+          "data": "2026-12-19T12:37:30.000Z",
           "fontes": 1
         },
         {
-          "titulo": "The EU fines TikTok $2 billion over its 'addictive' design",
-          "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+          "titulo": "Consumer expert Katie Thomas on what holiday spending says about the economy",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy",
           "fonte": "NPR",
-          "data": "2026-12-17T22:09:22.000Z",
+          "data": "2026-12-19T12:37:28.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-          "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+          "titulo": "Late Christmas shopping surge 'essential' says retail association",
+          "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-18T12:20:42.000Z",
+          "data": "2026-12-19T09:01:46.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Is it still affordable to study in Bristol?",
+          "link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-19T07:20:07.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Flat owners complain about 'unfair' service charges",
+          "link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-19T07:12:39.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Tulsi Gabbard backs override of Trump's Epstein veto",
-          "link": "https://thehill.com/homenews/administration/6290102-tulsi-gabbard-backs-override-of-trumps-epstein-veto/",
+          "titulo": "Rubio: Somali refugees lacking permanent residency eligible for deportation",
+          "link": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
           "fonte": "The Hill",
-          "data": "2026-12-18T14:48:59.000Z",
-          "fontes": 3
+          "data": "2026-12-19T13:05:37.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+          "titulo": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
           "fonte": "NPR",
-          "data": "2026-12-18T15:26:52.000Z",
+          "data": "2026-12-18T23:47:40.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Mulvaney says Lutnick did 'a halfway decent job' at Senate hearing",
-          "link": "https://thehill.com/homenews/administration/6290109-mick-mulvaney-howard-lutnick-senate-hearing-nvidia-chip-exports-china/",
+          "titulo": "FAA officials advocate for AI to take over some air traffic control duties: Report",
+          "link": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/",
           "fonte": "The Hill",
-          "data": "2026-12-18T13:59:07.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for US automakers",
-          "link": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-18T14:40:13.000Z",
+          "data": "2026-12-19T14:22:31.000Z",
           "fontes": 1
         },
         {
-          "titulo": "The organization Charlie Kirk founded looks to a post-Trump future",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+          "titulo": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal",
           "fonte": "NPR",
-          "data": "2026-12-18T13:03:38.000Z",
+          "data": "2026-12-19T12:37:34.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Vance faces his biggest stage yet as he weighs 2028 White House run",
+          "link": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
+          "fonte": "Politico",
+          "data": "2026-12-19T12:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -126,10 +126,17 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Britain has ‘a household financial resilience problem’ as insolvencies rise – business live",
+          "titulo": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
           "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
           "fonte": "The Guardian",
-          "data": "2026-12-18T13:48:27.000Z",
+          "data": "2026-12-18T16:42:48.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "How does parental leave affect consumption habits?",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+          "fonte": "NPR",
+          "data": "2026-12-18T12:00:00.000Z",
           "fontes": 1
         },
         {
@@ -147,17 +154,10 @@
           "fontes": 1
         },
         {
-          "titulo": "European Central Bank follows Fed with rate hike after surprise UK hold",
-          "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-          "fonte": "CNBC",
-          "data": "2026-12-17T15:09:51.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "How will Andy Burnham pay for his 10-year plan for Britain?",
-          "link": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
+          "titulo": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+          "link": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
           "fonte": "The Guardian",
-          "data": "2026-12-17T17:39:14.000Z",
+          "data": "2026-12-18T09:41:21.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
+          "titulo": "Will the AI companion era make us better or worse people?",
+          "link": "https://thehill.com/opinion/technology/6289007-ai-impact-humanity-relationships/",
+          "fonte": "The Hill",
+          "data": "2026-12-19T14:00:00.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "What's your total Christmas present spend?",
+          "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-19T06:39:30.000Z",
+          "fontes": 1,
+          "tema": "negocios"
+        },
+        {
+          "titulo": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
+          "link": "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-18T23:42:52.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
+          "link": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
+          "fonte": "The Conversation",
+          "data": "2026-12-18T18:14:29.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
           "titulo": "How wildland managers in US and Europe are adapting to a changing climate",
           "link": "https://theconversation.com/how-wildland-managers-in-us-and-europe-are-adapting-to-a-changing-climate-293416",
           "fonte": "The Conversation",
           "data": "2026-12-18T13:32:26.000Z",
           "fontes": 1,
           "tema": "negocios"
-        },
-        {
-          "titulo": "A century before Netflix’s ‘The Body,’ Pentecostal women were among serpent handling’s fiercest defenders, even as church leaders turned against it",
-          "link": "https://theconversation.com/a-century-before-netflixs-the-body-pentecostal-women-were-among-serpent-handlings-fiercest-defenders-even-as-church-leaders-turned-against-it-298693",
-          "fonte": "The Conversation",
-          "data": "2026-12-18T13:31:57.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-          "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-18T12:00:01.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Trump’s ‘final nail in the coffin?’",
-          "link": "https://www.politico.com/video/2026/12/18/trumps-final-nail-in-the-coffin-2258434",
-          "fonte": "Politico",
-          "data": "2026-12-18T10:45:00.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
-          "link": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
-          "fonte": "The Guardian",
-          "data": "2026-12-18T10:00:03.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
         }
       ]
     }

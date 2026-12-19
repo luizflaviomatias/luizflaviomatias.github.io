@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-18T15:36:54.689Z",
+  "atualizadoEm": "2026-12-19T14:52:39.134Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Google passa a exigir login para mostrar mais resultados na busca",
-          "link": "https://tecnoblog.net/noticias/google-passa-a-exigir-login-para-mostrar-mais-resultados-na-busca/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-17T18:52:09.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Adeus teclado: Claude agora edita planilhas e responde e-mails só com sua voz",
-          "link": "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/",
+          "titulo": "Windows gamer: O que realmente funciona na hora de otimizar o SO",
+          "link": "https://canaltech.com.br/games/windows-gamer-como-otimizar-sistema-operacional/",
           "fonte": "Canaltech",
-          "data": "2026-12-18T15:33:00.000Z",
+          "data": "2026-12-19T14:30:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "IA na matemática é eleita descoberta científica do ano",
-          "link": "https://tecnoblog.net/noticias/ia-na-matematica-e-eleita-descoberta-cientifica-do-ano/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-18T15:08:27.000Z",
+          "titulo": "Como usar o Muse para as compras da Ceia de Natal e Ano Novo",
+          "link": "https://canaltech.com.br/apps/como-usar-o-muse-para-as-compras-da-ceia-de-natal-e-ano-novo/",
+          "fonte": "Canaltech",
+          "data": "2026-12-19T14:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Ratatan review: o sucessor espiritual de Patapon acerta o ritmo?",
-          "link": "https://olhardigital.com.br/2026/12/18/games-e-consoles/ratatan-review/",
+          "titulo": "É AMANHÃ! Starship decola pela 16ª vez e busca feito inédito; Olhar Digital transmite ao vivo",
+          "link": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/e-amanha-starship-decola-pela-16a-vez-e-busca-feito-inedito-olhar-digital-transmite-ao-vivo/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-18T15:06:38.000Z",
+          "data": "2026-12-19T13:16:12.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Xiaomi lança tablet com bateria gigante e IA que ajuda na lição de casa",
-          "link": "https://canaltech.com.br/tablet/xiaomi-lanca-tablet-com-bateria-gigante-e-ia-que-ajuda-na-licao-de-casa/",
-          "fonte": "Canaltech",
-          "data": "2026-12-18T15:01:16.000Z",
+          "titulo": "Da menor árvore de Natal ao maior foguete do mundo: confira os destaques da semana em Ciência",
+          "link": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/da-menor-arvore-de-natal-ao-maior-foguete-do-mundo-confira-os-destaques-da-semana-em-ciencia/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-19T12:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "PS5 vai bem e Sony não tem pressa para lançar o PS6, diz CEO",
+          "link": "https://tecnoblog.net/noticias/ps5-vai-bem-e-sony-nao-tem-pressa-para-lancar-o-ps6-diz-ceo/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-18T20:02:49.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "O investidor quer uma IA que opere por ele, mas exige um “botão de emergência”",
-          "link": "https://neofeed.com.br/inovacao/o-investidor-quer-uma-ia-que-opere-por-ele-mas-exige-um-botao-de-emergencia/",
+          "titulo": "Human agency: como desenvolver a autonomia dos funcionários sem perder o controle da gestão",
+          "link": "https://exame.com/carreira/human-agency-como-desenvolver-a-autonomia-dos-funcionarios-sem-perder-o-controle-da-gestao/",
+          "fonte": "Exame",
+          "data": "2026-12-19T11:13:06.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "E se a IA revelasse uma empresa que nem seus líderes conhecem?",
+          "link": "https://exame.com/carreira/e-se-a-ia-revelasse-uma-empresa-que-nem-seus-lideres-conhecem/",
+          "fonte": "Exame",
+          "data": "2026-12-19T10:58:20.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Com saída de Trabuco, Alexandre Glüher assume o comando dos conselhos do Bradesco e da Bradespar",
+          "link": "https://neofeed.com.br/negocios/com-saida-de-trabuco-alexandre-gluher-assume-o-comando-dos-conselhos-do-bradesco-e-da-bradespar/",
           "fonte": "NeoFeed",
-          "data": "2026-12-18T14:56:43.000Z",
+          "data": "2026-12-18T22:19:29.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Startups de IA brasileiras batem recorde de captação em 2026",
-          "link": "https://startups.com.br/negocios/inteligencia-artificial/startups-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
+          "titulo": "Casas Bahia anuncia Frederico Oldani como novo CFO",
+          "link": "https://neofeed.com.br/negocios/casas-bahia-anuncia-frederico-oldani-como-novo-cfo/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-18T21:38:30.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Fundação Itaú, Fundação Telefônica Vivo e Cubo Itaú lançam o Cubo Educação para conectar startups aos desafios da educação pública",
+          "link": "https://startups.com.br/coluna/fundacao-itau-fundacao-telefonica-vivo-e-cubo-itau-lancam-o-cubo-educacao-para-conectar-startups-aos-desafios-da-educacao-publica/",
           "fonte": "Startups",
-          "data": "2026-12-18T13:45:55.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Sebrae faz 15 painéis e entrega Prêmio de Economia em encontro da Anpec",
-          "link": "https://agenciasebrae.com.br/economia-e-politica/sebrae-faz-15-paineis-e-entrega-premio-de-economia-em-encontro-da-anpec/",
-          "fonte": "Agência Sebrae",
-          "data": "2026-12-18T13:23:51.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Férias das crianças, trabalho dos pais: pequenos negócios levam recreação aos condomínios",
-          "link": "https://agenciasebrae.com.br/cultura-empreendedora/ferias-das-criancas-trabalho-dos-pais-pequenos-negocios-levam-recreacao-aos-condominios/",
-          "fonte": "Agência Sebrae",
-          "data": "2026-12-18T13:07:05.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Cannect ajusta tese e expande tratamentos para além da cannabis",
-          "link": "https://startups.com.br/negocios/cannect-ajusta-tese-e-expande-tratamentos-para-alem-da-cannabis/",
-          "fonte": "Startups",
-          "data": "2026-12-18T12:42:00.000Z",
+          "data": "2026-12-18T20:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Lei institucionaliza Força Nacional do SUS",
-          "link": "https://www.camara.leg.br/noticias/1331405-lei-institucionaliza-forca-nacional-do-sus",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-18T14:25:00.000Z",
-          "fontes": 4
-        },
-        {
-          "titulo": "Congresso Nacional aprova Orçamento 2027",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027",
-          "fonte": "Agência Senado",
-          "data": "2026-12-18T02:39:02.000Z",
-          "fontes": 4
-        },
-        {
-          "titulo": "Reajustes de servidores e primeiro emprego marcam sessão do Congresso",
-          "link": "https://www12.senado.leg.br/noticias/videos/2026/12/congresso-derruba-vetos-sobre-reajuste-de-servidores-e-lei-do-primeiro-emprego",
-          "fonte": "Agência Senado",
-          "data": "2026-12-18T12:06:18.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Lula destaca papel das Forças Armadas na defesa da democracia",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia",
+          "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
           "fonte": "Agência Brasil",
-          "data": "2026-12-17T22:53:00.000Z",
+          "data": "2026-12-19T01:59:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-17T14:15:00.000Z",
-          "fontes": 2
+          "titulo": "PL da Misoginia parado na Câmara: impasse no governo, resistência de evangélicos e acordos descumpridos",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/19/pl-da-misoginia-parado-na-camara-impasse-no-governo-resistencia-de-evangelicos-e-acordos-descumpridos.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-19T03:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-18T20:55:59.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Defesa do fortalecimento da indústria da informação no DF marca sessão especial",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/defesa-do-fortalecimento-da-industria-da-informacao-no-df-marca-sessao-especial",
+          "fonte": "Agência Senado",
+          "data": "2026-12-18T20:27:34.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Definidos integrantes da Comissão Representativa do Congresso Nacional",
+          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/definidos-integrantes-da-comissao-representativa-do-congresso-nacional",
+          "fonte": "Agência Senado",
+          "data": "2026-12-18T20:07:07.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -126,36 +126,36 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-          "link": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-18T11:25:23.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Governadores da Alemanha abrem caminho para avaliar proibição da AfD",
-          "link": "https://www.dw.com/pt-br/governadores-da-alemanha-abrem-caminho-para-avaliar-proibição-da-afd/a-80262720?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Governo Trump quer deportar mais de 4 mil refugiados somalianos",
+          "link": "https://www.dw.com/pt-br/governo-trump-quer-deportar-mais-de-4-mil-refugiados-somalianos/a-80266025?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-18T14:23:00.000Z",
+          "data": "2026-12-19T11:37:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Ucrânia lança novo ataque contra ponte da Crimeia, diz Rússia",
-          "link": "https://www.dw.com/pt-br/ucrânia-lança-novo-ataque-contra-ponte-da-crimeia-diz-rússia/a-80261874?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Luigi Mangione é condenado a 35 anos de prisão nos EUA",
+          "link": "https://www.dw.com/pt-br/luigi-mangione-é-condenado-a-35-anos-de-prisão-nos-eua/a-80265364?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-18T13:08:00.000Z",
+          "data": "2026-12-18T22:43:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "A batalha por justiça após a morte de moderadora de redes sociais na Espanha",
+          "link": "https://www.bbc.com/portuguese/articles/c6vg220rmm19o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-18T20:20:10.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
+          "link": "https://www.bbc.com/portuguese/articles/cqjd7m24kvx4o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-18T19:56:16.000Z",
           "fontes": 1
         },
         {
           "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
           "link": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
-          "fonte": "ONU News",
-          "data": "2026-12-18T12:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
           "fonte": "ONU News",
           "data": "2026-12-18T12:00:00.000Z",
           "fontes": 1
@@ -166,39 +166,39 @@
       "id": "economia",
       "itens": [
         {
+          "titulo": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-18T19:05:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-18T15:43:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial",
+          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/19/porsche-bmw-e-viagens-ao-exterior-a-vida-de-fazendeiros-em-recuperacao-judicial.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-19T08:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Chester e Fiesta: por que os frangos de Natal são tão maiores que os comuns?",
+          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/19/chester-e-fiesta-por-que-os-frangos-de-natal-sao-tao-maiores-que-os-comuns.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-19T06:00:00.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
           "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
           "fonte": "Agência Brasil",
           "data": "2026-12-18T14:52:00.000Z",
           "fontes": 2
-        },
-        {
-          "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-17T21:11:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Raízen conclui recuperação extrajudicial e abre caminho para separar negócios de energia e combustíveis",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-18T15:28:45.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Raízen: novas ações caem até 27% na estreia, enquanto RAIZ55 sobe após recuperação",
-          "link": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-18T15:16:44.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Startups: Empresas de IA brasileiras batem recorde de captação em 2026",
-          "link": "https://www.infomoney.com.br/mercados/startups-empresas-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-18T14:56:41.000Z",
-          "fontes": 1
         }
       ]
     },
@@ -206,47 +206,53 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Como é calculado o salário mínimo no Brasil?",
-          "link": "https://www.infomoney.com.br/minhas-financas/como-calcula-salario-minimo-brasil/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-18T14:47:53.000Z",
+          "titulo": "O que acontece quando você marca um e-mail como spam no Gmail?",
+          "link": "https://canaltech.com.br/apps/gmail-o-que-acontece-quando-marca-email-como-spam/",
+          "fonte": "Canaltech",
+          "data": "2026-12-19T12:30:00.000Z",
           "fontes": 1,
-          "tema": "economia"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "Seu filho vai ganhar um brinquedo com IA no Natal. Quem vigia o que ele diz?",
-          "link": "https://startups.com.br/negocios/inteligencia-artificial/seu-filho-vai-ganhar-um-brinquedo-com-ia-no-natal-quem-vigia-o-que-ele-diz/",
-          "fonte": "Startups",
-          "data": "2026-12-18T11:00:00.000Z",
+          "titulo": "Testamos o JOVI Y600 Pro: bateria gigante de 10.000 mAh compensa o preço?",
+          "link": "https://canaltech.com.br/smartphone/testamos-o-jovi-y600-pro-bateria-gigante-de-10000-mah-compensa-o-preco/",
+          "fonte": "Canaltech",
+          "data": "2026-12-19T11:00:00.000Z",
           "fontes": 1,
-          "tema": "negocios"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "A dupla armadilha do envelhecimento: quem vai financiar a dívida pública brasileira?",
-          "link": "https://exame.com/negocios/a-dupla-armadilha-do-envelhecimento-quem-vai-financiar-a-divida-publica-brasileira/",
+          "titulo": "‘Narrativa’, a palavra do ano: até onde uma boa história sustenta uma carreira?",
+          "link": "https://exame.com/carreira/narrativa-a-palavra-do-ano-ate-onde-uma-boa-historia-sustenta-uma-carreira/",
           "fonte": "Exame",
-          "data": "2026-12-18T10:01:14.000Z",
+          "data": "2026-12-19T10:50:53.000Z",
           "fontes": 1,
           "tema": "negocios"
         },
         {
-          "titulo": "Testamos: RedMagic 12 Pro é um monstro gamer, mas será que vale o preço?",
-          "link": "https://canaltech.com.br/smartphone/redmagic-12-pro-e-um-monstro-gamer-mas-sera-que-vale-o-preco/",
-          "fonte": "Canaltech",
-          "data": "2026-12-18T10:00:00.000Z",
+          "titulo": "Por que a gente come peru no Natal?",
+          "link": "https://super.abril.com.br/mundo-estranho/por-que-a-gente-come-peru-no-natal/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-19T09:00:25.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "politica-internacional"
         },
         {
-          "titulo": "Como descobrir se a CNH será renovada automaticamente?",
-          "link": "https://canaltech.com.br/carros/como-descobrir-se-a-cnh-sera-renovada-automaticamente/",
-          "fonte": "Canaltech",
-          "data": "2026-12-18T09:49:00.000Z",
+          "titulo": "“As horas trabalhadas não têm relação com a eficiência”, diz ex-primeira-ministra da Finlândia",
+          "link": "https://super.abril.com.br/sociedade/as-horas-trabalhadas-nao-tem-relacao-com-a-eficiencia-diz-ex-primeira-ministra-da-finlandia/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-18T23:01:09.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "politica-nacional"
         }
       ]
     }
   ],
-  "fontesComFalha": []
+  "fontesComFalha": [
+    {
+      "fonte": "Agência Câmara",
+      "url": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
+      "erro": "não consegui baixar https://www.camara.leg.br/noticias/rss/ultimas-noticias: fetch failed"
+    }
+  ]
 }
