@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-19T14:52:39.134Z",
+  "atualizadoEm": "2026-12-20T15:03:34.405Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-          "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+          "titulo": "Stage Tour review – Guitar Hero revival hits a bum note",
+          "link": "https://www.theguardian.com/games/2026/dec/20/stage-tour-rhythm-game-redoctane-review",
           "fonte": "The Guardian",
-          "data": "2026-12-19T14:00:38.000Z",
+          "data": "2026-12-20T14:00:08.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Trump aims to cement lax methane rules for oil and gas",
-          "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+          "titulo": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+          "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+          "fonte": "The Guardian",
+          "data": "2026-12-20T14:00:07.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+          "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
           "fonte": "Ars Technica",
-          "data": "2026-12-19T12:15:32.000Z",
+          "data": "2026-12-20T12:05:36.000Z",
           "fontes": 1
         },
         {
-          "titulo": "‘It’s me but not me’: can AI give good beauty advice?",
-          "link": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
-          "fonte": "The Guardian",
-          "data": "2026-12-19T12:00:38.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "fonte": "NPR",
-          "data": "2026-12-19T10:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Tech Now",
-          "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+          "titulo": "I asked an AI bot to make my phone calls. Here's what happened",
+          "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-19T01:00:00.000Z",
+          "data": "2026-12-20T00:40:33.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-19T23:05:29.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
+          "titulo": "New York City Council passes rules restricting Amazon's use of third-party drivers",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
           "fonte": "NPR",
-          "data": "2026-12-19T12:37:30.000Z",
+          "data": "2026-12-20T12:02:55.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Consumer expert Katie Thomas on what holiday spending says about the economy",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy",
+          "titulo": "What to know about Trump Accounts — and its $1,000 gift",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
           "fonte": "NPR",
-          "data": "2026-12-19T12:37:28.000Z",
+          "data": "2026-12-20T10:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Late Christmas shopping surge 'essential' says retail association",
-          "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Iran bans sale of GTA 6 over violence and nudity",
+          "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-19T09:01:46.000Z",
+          "data": "2026-12-20T09:37:08.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Is it still affordable to study in Bristol?",
-          "link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+          "titulo": "BBQ was used to heat home, fire service says",
+          "link": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-19T07:20:07.000Z",
+          "data": "2026-12-20T07:40:58.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Flat owners complain about 'unfair' service charges",
-          "link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+          "titulo": "The food banks relieving Christmas anxiety",
+          "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-19T07:12:39.000Z",
+          "data": "2026-12-20T06:47:12.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Rubio: Somali refugees lacking permanent residency eligible for deportation",
-          "link": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
-          "fonte": "The Hill",
-          "data": "2026-12-19T13:05:37.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-          "fonte": "NPR",
-          "data": "2026-12-18T23:47:40.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "FAA officials advocate for AI to take over some air traffic control duties: Report",
-          "link": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/",
-          "fonte": "The Hill",
-          "data": "2026-12-19T14:22:31.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal",
-          "fonte": "NPR",
-          "data": "2026-12-19T12:37:34.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Vance faces his biggest stage yet as he weighs 2028 White House run",
-          "link": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
+          "titulo": "JD Vance booed and heckled at Turning Point conference",
+          "link": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
           "fonte": "Politico",
-          "data": "2026-12-19T12:00:00.000Z",
+          "data": "2026-12-19T23:00:47.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Trump submits report on election fraud",
+          "link": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/",
+          "fonte": "The Hill",
+          "data": "2026-12-20T14:56:31.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Senate passes resolution banning sexual relationships between senators, staff",
+          "link": "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/",
+          "fonte": "The Hill",
+          "data": "2026-12-20T14:40:03.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Politics chat: Republicans break with Trump on the Epstein files",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files",
+          "fonte": "NPR",
+          "data": "2026-12-20T12:02:57.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "4 million Americans have no vote in Congress. Who represents them?",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+          "fonte": "NPR",
+          "data": "2026-12-20T10:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -125,6 +125,20 @@
     {
       "id": "economia",
       "itens": [
+        {
+          "titulo": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+          "link": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+          "fonte": "The Guardian",
+          "data": "2026-12-20T13:07:30.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Buy now, pay later loans being used more and more for groceries",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
+          "fonte": "NPR",
+          "data": "2026-12-19T22:19:17.000Z",
+          "fontes": 1
+        },
         {
           "titulo": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
           "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
@@ -140,24 +154,10 @@
           "fontes": 1
         },
         {
-          "titulo": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-          "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-          "fonte": "The Guardian",
-          "data": "2026-12-18T11:00:05.000Z",
-          "fontes": 1
-        },
-        {
           "titulo": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
           "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
           "fonte": "CNBC",
           "data": "2026-12-18T03:58:03.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
-          "link": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
-          "fonte": "The Guardian",
-          "data": "2026-12-18T09:41:21.000Z",
           "fontes": 1
         }
       ]
@@ -166,42 +166,42 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Will the AI companion era make us better or worse people?",
-          "link": "https://thehill.com/opinion/technology/6289007-ai-impact-humanity-relationships/",
-          "fonte": "The Hill",
-          "data": "2026-12-19T14:00:00.000Z",
+          "titulo": "How long can organisations keep your data, and should you be concerned?",
+          "link": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+          "fonte": "The Guardian",
+          "data": "2026-12-20T12:00:05.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+          "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+          "fonte": "The Guardian",
+          "data": "2026-12-20T02:27:23.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal",
+          "fonte": "NPR",
+          "data": "2026-12-19T12:37:34.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Is it still affordable to study in Bristol?",
+          "link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-19T07:20:07.000Z",
+          "fontes": 1,
+          "tema": "negocios"
         },
         {
           "titulo": "What's your total Christmas present spend?",
           "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
           "data": "2026-12-19T06:39:30.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
-          "link": "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-18T23:42:52.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
-          "link": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
-          "fonte": "The Conversation",
-          "data": "2026-12-18T18:14:29.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "How wildland managers in US and Europe are adapting to a changing climate",
-          "link": "https://theconversation.com/how-wildland-managers-in-us-and-europe-are-adapting-to-a-changing-climate-293416",
-          "fonte": "The Conversation",
-          "data": "2026-12-18T13:32:26.000Z",
           "fontes": 1,
           "tema": "negocios"
         }

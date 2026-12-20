@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-19T14:52:39.134Z",
+  "atualizadoEm": "2026-12-20T15:03:34.405Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Windows gamer: O que realmente funciona na hora de otimizar o SO",
-          "link": "https://canaltech.com.br/games/windows-gamer-como-otimizar-sistema-operacional/",
+          "titulo": "Por que os chips da MediaTek ainda sofrem preconceito no Brasil?",
+          "link": "https://canaltech.com.br/smartphone/por-que-os-chips-da-mediatek-ainda-sofrem-preconceito-no-brasil/",
           "fonte": "Canaltech",
-          "data": "2026-12-19T14:30:00.000Z",
+          "data": "2026-12-20T15:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Como usar o Muse para as compras da Ceia de Natal e Ano Novo",
-          "link": "https://canaltech.com.br/apps/como-usar-o-muse-para-as-compras-da-ceia-de-natal-e-ano-novo/",
+          "titulo": "Você já viu? Saiba o que significa o ponto azul no Google Messages",
+          "link": "https://olhardigital.com.br/2026/12/20/olha-isso/voce-ja-viu-saiba-o-que-significa-o-ponto-azul-no-google-messages/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-20T14:41:44.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos",
+          "link": "https://canaltech.com.br/games/gta-6-online-quando-estrear-o-que-ja-sabemos/",
           "fonte": "Canaltech",
-          "data": "2026-12-19T14:00:00.000Z",
+          "data": "2026-12-20T14:30:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "É AMANHÃ! Starship decola pela 16ª vez e busca feito inédito; Olhar Digital transmite ao vivo",
-          "link": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/e-amanha-starship-decola-pela-16a-vez-e-busca-feito-inedito-olhar-digital-transmite-ao-vivo/",
+          "titulo": "Ataque hacker afeta abastecimento de supermercados na Austrália",
+          "link": "https://olhardigital.com.br/2026/12/20/seguranca/ataque-hacker-afeta-abastecimento-de-supermercados-na-australia/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-19T13:16:12.000Z",
+          "data": "2026-12-20T13:01:17.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Da menor árvore de Natal ao maior foguete do mundo: confira os destaques da semana em Ciência",
-          "link": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/da-menor-arvore-de-natal-ao-maior-foguete-do-mundo-confira-os-destaques-da-semana-em-ciencia/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-19T12:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "PS5 vai bem e Sony não tem pressa para lançar o PS6, diz CEO",
-          "link": "https://tecnoblog.net/noticias/ps5-vai-bem-e-sony-nao-tem-pressa-para-lancar-o-ps6-diz-ceo/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-18T20:02:49.000Z",
+          "titulo": "6 coisas que eu nunca deixaria a Alexa fazer sozinha na minha casa",
+          "link": "https://canaltech.com.br/casa-conectada/7-coisas-que-eu-nunca-deixaria-a-alexa-fazer-sozinha-na-minha-casa/",
+          "fonte": "Canaltech",
+          "data": "2026-12-20T13:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Human agency: como desenvolver a autonomia dos funcionários sem perder o controle da gestão",
-          "link": "https://exame.com/carreira/human-agency-como-desenvolver-a-autonomia-dos-funcionarios-sem-perder-o-controle-da-gestao/",
+          "titulo": "Casal se divorciou, mas manteve a sorveteria: negócio que nasceu num caminhão já passa de 100 lojas",
+          "link": "https://exame.com/negocios/casal-se-divorciou-mas-manteve-a-sorveteria-negocio-que-nasceu-num-caminhao-ja-passa-de-100-lojas/",
           "fonte": "Exame",
-          "data": "2026-12-19T11:13:06.000Z",
+          "data": "2026-12-20T09:45:31.000Z",
           "fontes": 1
         },
         {
-          "titulo": "E se a IA revelasse uma empresa que nem seus líderes conhecem?",
-          "link": "https://exame.com/carreira/e-se-a-ia-revelasse-uma-empresa-que-nem-seus-lideres-conhecem/",
+          "titulo": "Vizinha de Balneário Camboriú ganha roda-gigante de 60 metros e R$ 60 milhões às vésperas do Natal",
+          "link": "https://exame.com/negocios/vizinha-de-balneario-camboriu-ganha-roda-gigante-de-60-metros-e-r-60-milhoes-as-vesperas-do-natal/",
           "fonte": "Exame",
-          "data": "2026-12-19T10:58:20.000Z",
+          "data": "2026-12-20T09:06:46.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Com saída de Trabuco, Alexandre Glüher assume o comando dos conselhos do Bradesco e da Bradespar",
-          "link": "https://neofeed.com.br/negocios/com-saida-de-trabuco-alexandre-gluher-assume-o-comando-dos-conselhos-do-bradesco-e-da-bradespar/",
-          "fonte": "NeoFeed",
-          "data": "2026-12-18T22:19:29.000Z",
+          "titulo": "Empresa de saúde de R$ 360 milhões quer encurtar caminho entre dúvidas no ChatGPT e o médico",
+          "link": "https://exame.com/negocios/empresa-de-saude-de-r-360-milhoes-quer-encurtar-caminho-entre-duvidas-no-chatgpt-e-o-medico/",
+          "fonte": "Exame",
+          "data": "2026-12-20T09:00:07.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Casas Bahia anuncia Frederico Oldani como novo CFO",
-          "link": "https://neofeed.com.br/negocios/casas-bahia-anuncia-frederico-oldani-como-novo-cfo/",
-          "fonte": "NeoFeed",
-          "data": "2026-12-18T21:38:30.000Z",
+          "titulo": "Gigante dos supermercados com 310 lojas terá cestas por R$ 45,90 e até triciclos elétricos no Natal",
+          "link": "https://exame.com/negocios/gigante-dos-supermercados-com-310-lojas-tera-cestas-por-r-4590-e-ate-triciclos-eletricos-no-natal/",
+          "fonte": "Exame",
+          "data": "2026-12-20T08:33:07.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Fundação Itaú, Fundação Telefônica Vivo e Cubo Itaú lançam o Cubo Educação para conectar startups aos desafios da educação pública",
-          "link": "https://startups.com.br/coluna/fundacao-itau-fundacao-telefonica-vivo-e-cubo-itau-lancam-o-cubo-educacao-para-conectar-startups-aos-desafios-da-educacao-publica/",
-          "fonte": "Startups",
-          "data": "2026-12-18T20:00:00.000Z",
+          "titulo": "O rei do interior de SP fatura R$ 7,9 bilhões com supermercados e divide o lucro com funcionários",
+          "link": "https://exame.com/negocios/o-rei-do-interior-de-sp-fatura-r-79-bilhoes-com-supermercados-e-divide-o-lucro-com-funcionarios/",
+          "fonte": "Exame",
+          "data": "2026-12-20T08:14:03.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+          "titulo": "Lula diz que não tem nada contra Trump, mas critica 'lambeção' entre presidentes",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-20T14:48:38.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
           "fonte": "Agência Brasil",
-          "data": "2026-12-19T01:59:00.000Z",
-          "fontes": 2
+          "data": "2026-12-20T14:48:00.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "PL da Misoginia parado na Câmara: impasse no governo, resistência de evangélicos e acordos descumpridos",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/19/pl-da-misoginia-parado-na-camara-impasse-no-governo-resistencia-de-evangelicos-e-acordos-descumpridos.ghtml",
+          "titulo": "Lula critica empresários que recorreram ao STF contra início da escala 5x2: 'Tentaram atrapalhar'",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-critica-empresarios-que-recorreram-ao-stf-contra-inicio-da-escala-5x2-tentaram-atrapalhar.ghtml",
           "fonte": "g1",
-          "data": "2026-12-19T03:00:00.000Z",
+          "data": "2026-12-20T14:09:26.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml",
+          "titulo": "Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-nao-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml",
           "fonte": "g1",
-          "data": "2026-12-18T20:55:59.000Z",
+          "data": "2026-12-20T03:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Defesa do fortalecimento da indústria da informação no DF marca sessão especial",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/defesa-do-fortalecimento-da-industria-da-informacao-no-df-marca-sessao-especial",
-          "fonte": "Agência Senado",
-          "data": "2026-12-18T20:27:34.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Definidos integrantes da Comissão Representativa do Congresso Nacional",
-          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/definidos-integrantes-da-comissao-representativa-do-congresso-nacional",
-          "fonte": "Agência Senado",
-          "data": "2026-12-18T20:07:07.000Z",
+          "titulo": "Lei da Dosimetria: Moraes assina redução de pena de mais 40 condenados por atos golpistas",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/19/lei-da-dosimetria-moraes-assina-reducao-de-pena-de-mais-40-condenados-por-atos-golpistas.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-19T16:16:47.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Governo Trump quer deportar mais de 4 mil refugiados somalianos",
-          "link": "https://www.dw.com/pt-br/governo-trump-quer-deportar-mais-de-4-mil-refugiados-somalianos/a-80266025?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-19T11:37:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Luigi Mangione é condenado a 35 anos de prisão nos EUA",
-          "link": "https://www.dw.com/pt-br/luigi-mangione-é-condenado-a-35-anos-de-prisão-nos-eua/a-80265364?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-18T22:43:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "A batalha por justiça após a morte de moderadora de redes sociais na Espanha",
-          "link": "https://www.bbc.com/portuguese/articles/c6vg220rmm19o?at_medium=RSS&at_campaign=rss",
+          "titulo": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
+          "link": "https://www.bbc.com/portuguese/articles/c60mdm31mjemo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-18T20:20:10.000Z",
+          "data": "2026-12-20T00:03:10.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "EUA suspeitam de sabotagem russa em explosões na Sérvia, diz NYT",
+          "link": "https://www.dw.com/pt-br/eua-suspeitam-de-sabotagem-russa-em-explosões-na-sérvia-diz-nyt/a-80268053?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-20T14:41:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
-          "link": "https://www.bbc.com/portuguese/articles/cqjd7m24kvx4o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Premiê de Israel diz que não vai ceder após protestos violentos",
+          "link": "https://www.dw.com/pt-br/premiê-de-israel-diz-que-não-vai-ceder-após-protestos-violentos/a-80267755?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-20T11:35:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
+          "link": "https://www.bbc.com/portuguese/articles/cvrllr86y3kwo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-18T19:56:16.000Z",
+          "data": "2026-12-20T10:51:02.000Z",
           "fontes": 1
         },
         {
-          "titulo": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
-          "fonte": "ONU News",
-          "data": "2026-12-18T12:00:00.000Z",
+          "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+          "link": "https://www.bbc.com/portuguese/articles/ck7v22lr0zy1o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-20T09:35:37.000Z",
           "fontes": 1
         }
       ]
@@ -166,39 +166,39 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-18T19:05:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-18T15:43:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial",
-          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/19/porsche-bmw-e-viagens-ao-exterior-a-vida-de-fazendeiros-em-recuperacao-judicial.ghtml",
+          "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
           "fonte": "g1",
-          "data": "2026-12-19T08:00:00.000Z",
+          "data": "2026-12-20T03:00:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-19T20:26:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-19T15:05:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-20T08:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Chester e Fiesta: por que os frangos de Natal são tão maiores que os comuns?",
-          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/19/chester-e-fiesta-por-que-os-frangos-de-natal-sao-tao-maiores-que-os-comuns.ghtml",
+          "titulo": "'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml",
           "fonte": "g1",
-          "data": "2026-12-19T06:00:00.000Z",
+          "data": "2026-12-20T08:00:00.000Z",
           "fontes": 1
-        },
-        {
-          "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-18T14:52:00.000Z",
-          "fontes": 2
         }
       ]
     },
@@ -206,53 +206,47 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "O que acontece quando você marca um e-mail como spam no Gmail?",
-          "link": "https://canaltech.com.br/apps/gmail-o-que-acontece-quando-marca-email-como-spam/",
+          "titulo": "O que é neuralese e como funciona o raciocínio interno das IAs",
+          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/",
           "fonte": "Canaltech",
-          "data": "2026-12-19T12:30:00.000Z",
+          "data": "2026-12-20T12:30:04.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Testamos o JOVI Y600 Pro: bateria gigante de 10.000 mAh compensa o preço?",
-          "link": "https://canaltech.com.br/smartphone/testamos-o-jovi-y600-pro-bateria-gigante-de-10000-mah-compensa-o-preco/",
-          "fonte": "Canaltech",
-          "data": "2026-12-19T11:00:00.000Z",
+          "titulo": "Macho vira salsicha, fêmea vai à ceia: entenda por que o peru de Natal é, na verdade, uma perua",
+          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/macho-vira-salsicha-femea-vai-a-ceia-entenda-por-que-o-peru-de-natal-e-na-verdade-uma-perua.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-20T07:00:00.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "Telefone fixo para crianças? Um ritual para adiar o 1º celular",
+          "link": "https://www.nexojornal.com.br/externo/2026/12/19/telefone-fixo-ligacao-criancas-sem-celular-uso-de-tela",
+          "fonte": "Nexo",
+          "data": "2026-12-19T21:07:44.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "‘Narrativa’, a palavra do ano: até onde uma boa história sustenta uma carreira?",
-          "link": "https://exame.com/carreira/narrativa-a-palavra-do-ano-ate-onde-uma-boa-historia-sustenta-uma-carreira/",
-          "fonte": "Exame",
-          "data": "2026-12-19T10:50:53.000Z",
+          "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-19T19:44:15.000Z",
           "fontes": 1,
-          "tema": "negocios"
+          "tema": "economia"
         },
         {
-          "titulo": "Por que a gente come peru no Natal?",
-          "link": "https://super.abril.com.br/mundo-estranho/por-que-a-gente-come-peru-no-natal/",
-          "fonte": "Superinteressante",
-          "data": "2026-12-19T09:00:25.000Z",
+          "titulo": "Como acontece o burn-in em monitores OLED e como evitá-lo?",
+          "link": "https://canaltech.com.br/hardware/burn-in-monitores-como-acontece-como-evitar/",
+          "fonte": "Canaltech",
+          "data": "2026-12-19T18:00:00.000Z",
           "fontes": 1,
-          "tema": "politica-internacional"
-        },
-        {
-          "titulo": "“As horas trabalhadas não têm relação com a eficiência”, diz ex-primeira-ministra da Finlândia",
-          "link": "https://super.abril.com.br/sociedade/as-horas-trabalhadas-nao-tem-relacao-com-a-eficiencia-diz-ex-primeira-ministra-da-finlandia/",
-          "fonte": "Superinteressante",
-          "data": "2026-12-18T23:01:09.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
         }
       ]
     }
   ],
-  "fontesComFalha": [
-    {
-      "fonte": "Agência Câmara",
-      "url": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
-      "erro": "não consegui baixar https://www.camara.leg.br/noticias/rss/ultimas-noticias: fetch failed"
-    }
-  ]
+  "fontesComFalha": []
 }

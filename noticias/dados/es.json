@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-19T14:52:39.134Z",
+  "atualizadoEm": "2026-12-20T15:03:34.405Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "La UE prohibirá en 2027 vender champús, geles y otros cosméticos con aclarado que contengan ciertos microplásticos",
-          "link": "https://www.xataka.com/ecologia-y-naturaleza/ue-prohibira-2027-vender-champus-geles-otros-cosmeticos-aclarado-que-contengan-ciertos-microplasticos",
-          "fonte": "Xataka",
-          "data": "2026-12-19T14:45:17.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "He probado la cámara del Huawei Mate 90 Pro Max: uno de los mejores zooms que he visto, para quien sepa lo que busca",
-          "link": "https://www.xataka.com/analisis/he-probado-camara-huawei-mate-90-pro-max-uno-mejores-zooms-que-he-visto-para-quien-sepa-que-busca",
-          "fonte": "Xataka",
-          "data": "2026-12-19T14:31:10.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Los 5 fracasos de taquilla más sonados de 2026",
-          "link": "https://hipertextual.com/cine-television/los-5-fracasos-de-taquilla-mas-sonados-de-2026/",
+          "titulo": "¿Qué puede ocurrir en ‘Avengers: Secret Wars’? 5 posibilidades de cómo podrá culminar la historia de Marvel",
+          "link": "https://hipertextual.com/cine-television/que-puede-ocurrir-en-avengers-secret-wars-5-posibilidades-de-como-podra-culminar-la-historia-de-marvel/",
           "fonte": "Hipertextual",
-          "data": "2026-12-19T13:00:00.000Z",
+          "data": "2026-12-20T15:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "‘Dune: Parte 3’ es el gran evento de ciencia ficción de los últimos años y estas son las razones",
-          "link": "https://hipertextual.com/cine-television/dune-parte-3-es-el-gran-evento-de-ciencia-ficcion-de-los-ultimos-anos-y-estas-son-las-razones/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-19T12:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "La Estación Espacial Internacional tiene los días contados y su relevo privado ya está vendiendo asientos a astronautas",
-          "link": "https://www.xataka.com/espacio/estaciones-espaciales-comerciales-no-estan-listas-buscan-clientes",
+          "titulo": "Los geólogos analizan un sondeo de 93 metros en Doñana: revela un tsunami que inundó las marismas hace al menos 44.000 años",
+          "link": "https://www.xataka.com/ecologia-y-naturaleza/geologos-analizan-sondeo-93-metros-donana-revela-tsunami-que-inundo-marismas-hace-al-44-000-anos",
           "fonte": "Xataka",
-          "data": "2026-12-19T14:01:14.000Z",
+          "data": "2026-12-20T14:31:08.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "EEUU va a construir un centro espacial militar en Qatar: la carrera por el espacio también se libra en Oriente Medio",
+          "link": "https://www.xataka.com/magnet/eeuu-va-a-construir-centro-espacial-militar-qatar-carrera-espacio-tambien-se-libra-oriente-medio",
+          "fonte": "Xataka",
+          "data": "2026-12-20T14:01:11.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Los 10 escándalos de la cultura pop en 2026",
+          "link": "https://hipertextual.com/cine-television/los-10-escandalos-de-la-cultura-pop-en-2026/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-20T13:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Hay una serie de Netflix que está volviendo locos a los perros. La ciencia tiene algunas pistas para explicarlo",
+          "link": "https://www.xataka.com/magnet/hay-serie-netflix-que-esta-volviendo-locos-a-perros-ciencia-tiene-algunas-pistas-para-explicarlo",
+          "fonte": "Xataka",
+          "data": "2026-12-20T13:31:11.000Z",
           "fontes": 1
         }
       ]
@@ -45,13 +45,6 @@
     {
       "id": "negocios",
       "itens": [
-        {
-          "titulo": "La cena de empresa es un termómetro de la salud laboral: si hay poca asistencia saltan las alarmas",
-          "link": "https://elpais.com/economia/negocios/2026-12-19/la-cena-de-empresa-es-un-termometro-de-la-salud-laboral-si-hay-poca-asistencia-saltan-las-alarmas.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-19T04:30:00.000Z",
-          "fontes": 1
-        },
         {
           "titulo": "Los nuevos gigantes tecnológicos ya buscan el billón de dólares de facturación con la magia de la IA",
           "link": "https://elpais.com/economia/2026-12-19/los-nuevos-gigantes-tecnologicos-ya-buscan-el-billon-de-dolares-de-facturacion-con-la-magia-de-la-ia.html",
@@ -74,6 +67,13 @@
           "fontes": 1
         },
         {
+          "titulo": "Mercadona sube los sueldos de la plantilla un 6,5% más el IPC",
+          "link": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-18T11:17:55.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Narayan Subramaniam, CEO de Ultraviolette Automotive: “España es un mercado muy interesante”",
           "link": "https://www.expansion.com/empresas/2026/12/18/narayan-subramaniam-ceo-ultraviolette-automotive-espana-mercado-interesante.html",
           "fonte": "Expansión",
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez",
-          "link": "https://www.elmundo.es/espana/2026/12/18/6b251cc8fdddff94658b457b.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-18T16:44:49.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "El papa León XIV recibe en audiencia privada a Juan Carlos I",
-          "link": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html",
-          "fonte": "El País",
-          "data": "2026-12-19T13:53:46.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Última hora sobre la actualidad política, en directo: negociaciones de PP y Vox para formar Gobierno y traspaso de poderes entre Pedro Sánchez y Feijóo hoy",
-          "link": "https://www.abc.es/espana/ultima-hora-sobre-actualidad-politica-directo-negociaciones-pp-vox-20261219112606-di.html",
+          "titulo": "Montse Lluis, la 'legionaria' de Abascal que resuelve todo en Vox",
+          "link": "https://www.abc.es/espana/montse-lluis-legionaria-abascal-resuelve-vox-20261220025611-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-19T12:36:13.000Z",
+          "data": "2026-12-20T13:19:58.000Z",
           "fontes": 2
         },
         {
-          "titulo": "El Congreso y el Parlamento Europeo blindan las actividades mercantiles de José María Sánchez ante el 'caso Buxadé'",
-          "link": "https://www.elmundo.es/espana/2026/12/19/6b2580d8e85ece03788b45a2.html",
+          "titulo": "Inmenso don Ramón",
+          "link": "https://www.abc.es/espana/galicia/inmenso-don-ramon-20261220164600-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-20T14:47:21.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Una mujer muerta, un herido grave y siete atendidos en Urgencias por un incendio en un piso de Pamplona",
+          "link": "https://www.elmundo.es/espana/2026/12/20/6b27cb40fc6c832f3e8b457b.html",
           "fonte": "El Mundo",
-          "data": "2026-12-19T01:07:42.000Z",
-          "fontes": 2
+          "data": "2026-12-20T12:34:10.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "Las hijas de Zapatero entregan al juez 127 facturas y contratos para justificar su actividad de marketing",
-          "link": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-18T20:43:57.000Z",
-          "fontes": 2
+          "titulo": "La Guardia Civil felicita la Navidad a los 113 años a la mujer más longeva de España en Zambroncinos del Páramo (León)",
+          "link": "https://www.elmundo.es/espana/2026/12/20/6b27ca15fc6c833a2d8b459a.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-20T12:29:32.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
+          "link": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
+          "fonte": "El País",
+          "data": "2026-12-20T04:30:01.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
-          "link": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+          "titulo": "Elizabeth Holmes, un personaje de película en Silicon Valley",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-20/elizabeth-holmes-un-personaje-de-pelicula-en-silicon-valley.html",
           "fonte": "El País",
-          "data": "2026-12-18T11:00:22.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "El Gobierno valora prorrogar el escudo antiopas y las ayudas por la guerra en Irán en su último Consejo de Ministros",
-          "link": "https://www.eldiario.es/economia/gobierno-valora-prorrogar-escudo-antiopas-ayudas-guerra-iran-ultimo-consejo-ministros_1_13745681.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-18T10:05:14.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones",
-          "link": "https://www.eldiario.es/economia/firma-hipotecas-cae-20-octubre-41-626-operaciones_1_13745829.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-18T09:35:45.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
-          "link": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
-          "fonte": "El País",
-          "data": "2026-12-19T04:45:01.000Z",
+          "data": "2026-12-20T04:40:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "GLS denuncia un ciberataque que ha extraído direcciones, números de teléfono y nombres de destinatarios de envíos",
+          "titulo": "Las claves: el freno del mercado inmobiliario en octubre es otra señal del cambio de ritmo",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-20/las-claves-el-freno-del-mercado-inmobiliario-en-octubre-es-otra-senal-del-cambio-de-ritmo.html",
+          "fonte": "El País",
+          "data": "2026-12-20T04:40:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "David, desahuciado el mismo día que Maricarmen, sigue en lucha contra Morgan Stanley",
+          "link": "https://www.eldiario.es/economia/david-desahuciado-dia-maricarmen-sigue-lucha-morgan-stanley_1_13734712.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-19T20:41:45.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El gigante de la paquetería GLS denuncia un ciberataque que ha extraído teléfonos, direcciones y nombres de destinarios de envíos",
           "link": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
           "fonte": "elDiario.es",
           "data": "2026-12-19T12:03:53.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
+          "link": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
+          "fonte": "El País",
+          "data": "2026-12-20T04:30:01.000Z",
           "fontes": 1
         }
       ]
@@ -166,42 +166,42 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "¿Por qué es tan esponjoso el panettone? La explicación científica",
-          "link": "https://www.abc.es/espana/comunidad-valenciana/esponjoso-panettone-20261219125802-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-19T12:02:38.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Cómo crear un PDF con marca de agua a partir de un documento de Word",
-          "link": "https://hipertextual.com/guias/crear-pdf-con-marca-de-agua-documento-texto-word/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-19T11:00:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "El primer coche del mundo con Google integrado se despide tras siete años, 200.000 unidades y más de 25 actualizaciones por internet",
-          "link": "https://muyinteresante.okdiario.com/actualidad/polestar-2-el-primer-coche-con-google-integrado-se-despide.html",
-          "fonte": "Muy Interesante",
-          "data": "2026-12-19T08:31:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
-          "link": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss",
+          "titulo": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
+          "link": "https://www.bbc.com/mundo/articles/cm0rkkr7wvvwo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC Mundo",
-          "data": "2026-12-19T05:00:42.000Z",
+          "data": "2026-12-20T11:00:13.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "La nueva Nox Genius 12K Alum Xtrem 2027 de Agustín Tapia baja de precio nada más llegar al mercado",
-          "link": "https://muyinteresante.okdiario.com/bazar/la-nueva-nox-genius-12k-alum-xtrem-2027-de-agustin-tapia-baja-de-precio-nada-mas-llegar-al-mercado.html",
+          "titulo": "Cómo pasar tus libros de Calibre a cualquier Kindle sin utilizar Amazon",
+          "link": "https://hipertextual.com/guias/pasar-libros-kindle-calibre-amazon/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-20T11:00:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Cómo prevenir estafas bancarias y qué hacer si ya le han robado dinero de la cuenta",
+          "link": "https://elpais.com/economia/2026-12-20/como-prevenir-estafas-bancarias-y-que-hacer-si-ya-le-han-robado-dinero-de-la-cuenta.html",
+          "fonte": "El País",
+          "data": "2026-12-20T04:30:01.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "El nuevo coche de carreras de Opel supera los 800 CV y es capaz de recuperar hasta 700 kW de potencia al frenar",
+          "link": "https://muyinteresante.okdiario.com/actualidad/astra-gse-line-innovaciones-en-frenado-eficiente.html",
           "fonte": "Muy Interesante",
-          "data": "2026-12-18T20:00:00.000Z",
+          "data": "2026-12-19T20:00:00.000Z",
+          "fontes": 1,
+          "tema": "negocios"
+        },
+        {
+          "titulo": "pple quiere seguir ganando terreno estas Navidades y reduce al mínimo el precio de sus auriculares Beats Studio Buds+",
+          "link": "https://muyinteresante.okdiario.com/bazar/pple-quiere-seguir-ganando-terreno-estas-navidades-y-reduce-al-minimo-el-precio-de-sus-auriculares-beats-studio-buds.html",
+          "fonte": "Muy Interesante",
+          "data": "2026-12-19T19:30:00.000Z",
           "fontes": 1,
           "tema": "economia"
         }
