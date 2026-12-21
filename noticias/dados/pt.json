@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-20T15:03:34.405Z",
+  "atualizadoEm": "2026-12-21T18:38:48.070Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Por que os chips da MediaTek ainda sofrem preconceito no Brasil?",
-          "link": "https://canaltech.com.br/smartphone/por-que-os-chips-da-mediatek-ainda-sofrem-preconceito-no-brasil/",
+          "titulo": "SportyNet supera 1,5 bilhão de visualizações nas redes sociais em 2026",
+          "link": "https://canaltech.com.br/internet-e-redes-sociais/sportynet-supera-15-bilhao-de-visualizacoes-nas-redes-sociais-em-2026/",
           "fonte": "Canaltech",
-          "data": "2026-12-20T15:00:00.000Z",
+          "data": "2026-12-21T18:36:25.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Você já viu? Saiba o que significa o ponto azul no Google Messages",
-          "link": "https://olhardigital.com.br/2026/12/20/olha-isso/voce-ja-viu-saiba-o-que-significa-o-ponto-azul-no-google-messages/",
+          "titulo": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google?",
+          "link": "https://canaltech.com.br/inteligencia-artificial/gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-google/",
+          "fonte": "Canaltech",
+          "data": "2026-12-21T18:34:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "SpaceX fará nova tentativa de captura da Starship nesta segunda. Acompanhe no OD",
+          "link": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/spacex-fara-nova-tentativa-de-captura-da-starship-nesta-segunda-acompanhe-no-od/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-20T14:41:44.000Z",
+          "data": "2026-12-21T18:05:48.000Z",
           "fontes": 1
         },
         {
-          "titulo": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos",
-          "link": "https://canaltech.com.br/games/gta-6-online-quando-estrear-o-que-ja-sabemos/",
-          "fonte": "Canaltech",
-          "data": "2026-12-20T14:30:00.000Z",
+          "titulo": "Epic Games proíbe treinamento de IA com seus jogos",
+          "link": "https://tecnoblog.net/noticias/epic-games-proibe-treinamento-de-ia-com-seus-jogos/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-21T17:56:17.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Ataque hacker afeta abastecimento de supermercados na Austrália",
-          "link": "https://olhardigital.com.br/2026/12/20/seguranca/ataque-hacker-afeta-abastecimento-de-supermercados-na-australia/",
+          "titulo": "OpenAI libera acesso a modelos avançados pelo programa Voyager",
+          "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/openai-libera-acesso-a-modelos-avancados-pelo-programa-voyager/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-20T13:01:17.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "6 coisas que eu nunca deixaria a Alexa fazer sozinha na minha casa",
-          "link": "https://canaltech.com.br/casa-conectada/7-coisas-que-eu-nunca-deixaria-a-alexa-fazer-sozinha-na-minha-casa/",
-          "fonte": "Canaltech",
-          "data": "2026-12-20T13:00:00.000Z",
+          "data": "2026-12-21T17:33:01.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Casal se divorciou, mas manteve a sorveteria: negócio que nasceu num caminhão já passa de 100 lojas",
-          "link": "https://exame.com/negocios/casal-se-divorciou-mas-manteve-a-sorveteria-negocio-que-nasceu-num-caminhao-ja-passa-de-100-lojas/",
-          "fonte": "Exame",
-          "data": "2026-12-20T09:45:31.000Z",
+          "titulo": "Sob recuperação judicial, Casas Bahia encolhe rede e elege prioridades",
+          "link": "https://neofeed.com.br/negocios/sob-recuperacao-judicial-casas-bahia-encolhe-rede-e-elege-prioridades/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-21T18:32:30.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Vizinha de Balneário Camboriú ganha roda-gigante de 60 metros e R$ 60 milhões às vésperas do Natal",
-          "link": "https://exame.com/negocios/vizinha-de-balneario-camboriu-ganha-roda-gigante-de-60-metros-e-r-60-milhoes-as-vesperas-do-natal/",
-          "fonte": "Exame",
-          "data": "2026-12-20T09:06:46.000Z",
+          "titulo": "Câmara adia votação do PL da IA para fevereiro",
+          "link": "https://startups.com.br/negocios/inteligencia-artificial/camara-adia-votacao-do-pl-da-ia-para-fevereiro/",
+          "fonte": "Startups",
+          "data": "2026-12-21T16:57:01.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Empresa de saúde de R$ 360 milhões quer encurtar caminho entre dúvidas no ChatGPT e o médico",
-          "link": "https://exame.com/negocios/empresa-de-saude-de-r-360-milhoes-quer-encurtar-caminho-entre-duvidas-no-chatgpt-e-o-medico/",
-          "fonte": "Exame",
-          "data": "2026-12-20T09:00:07.000Z",
+          "titulo": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
+          "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-12-21T15:38:32.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Gigante dos supermercados com 310 lojas terá cestas por R$ 45,90 e até triciclos elétricos no Natal",
-          "link": "https://exame.com/negocios/gigante-dos-supermercados-com-310-lojas-tera-cestas-por-r-4590-e-ate-triciclos-eletricos-no-natal/",
-          "fonte": "Exame",
-          "data": "2026-12-20T08:33:07.000Z",
+          "titulo": "O diagnóstico do CEO da Microsoft sobre o “imposto permanente” da IA às empresas",
+          "link": "https://neofeed.com.br/inovacao/o-diagnostico-do-ceo-da-microsoft-sobre-o-imposto-permanente-da-ia-as-empresas/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-21T14:35:25.000Z",
           "fontes": 1
         },
         {
-          "titulo": "O rei do interior de SP fatura R$ 7,9 bilhões com supermercados e divide o lucro com funcionários",
-          "link": "https://exame.com/negocios/o-rei-do-interior-de-sp-fatura-r-79-bilhoes-com-supermercados-e-divide-o-lucro-com-funcionarios/",
-          "fonte": "Exame",
-          "data": "2026-12-20T08:14:03.000Z",
+          "titulo": "Mariana Paiva assume como Diretora de RH na Pravaler",
+          "link": "https://startups.com.br/negocios/mariana-paiva-assume-como-diretora-de-rh-na-pravaler/",
+          "fonte": "Startups",
+          "data": "2026-12-21T14:30:00.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Lula diz que não tem nada contra Trump, mas critica 'lambeção' entre presidentes",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-20T14:48:38.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+          "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
           "fonte": "Agência Brasil",
-          "data": "2026-12-20T14:48:00.000Z",
+          "data": "2026-12-21T17:35:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Medida Provisória prevê empréstimo de R$ 3 bilhões ao Banco de Brasília e proteção a depósitos judiciais",
+          "link": "https://www.camara.leg.br/noticias/1331796-medida-provisoria-preve-emprestimo-de-r-3-bilhoes-ao-banco-de-brasilia-e-protecao-a-depositos-judiciais",
+          "fonte": "Agência Câmara",
+          "data": "2026-12-21T13:32:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-20T21:02:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Câmara aprova integrantes da comissão representativa do Congresso Nacional",
+          "link": "https://www.camara.leg.br/noticias/1331993-camara-aprova-integrantes-da-comissao-representativa-do-congresso-nacional",
+          "fonte": "Agência Câmara",
+          "data": "2026-12-21T18:30:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Lula critica empresários que recorreram ao STF contra início da escala 5x2: 'Tentaram atrapalhar'",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-critica-empresarios-que-recorreram-ao-stf-contra-inicio-da-escala-5x2-tentaram-atrapalhar.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-20T14:09:26.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-nao-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-20T03:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Lei da Dosimetria: Moraes assina redução de pena de mais 40 condenados por atos golpistas",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/19/lei-da-dosimetria-moraes-assina-reducao-de-pena-de-mais-40-condenados-por-atos-golpistas.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-19T16:16:47.000Z",
+          "titulo": "Confira os destaques do Senado na área da saúde em 2026",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/confira-os-destaques-do-senado-na-area-da-saude-em-2026",
+          "fonte": "Agência Senado",
+          "data": "2026-12-21T18:17:49.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
-          "link": "https://www.bbc.com/portuguese/articles/c60mdm31mjemo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-20T00:03:10.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "EUA suspeitam de sabotagem russa em explosões na Sérvia, diz NYT",
-          "link": "https://www.dw.com/pt-br/eua-suspeitam-de-sabotagem-russa-em-explosões-na-sérvia-diz-nyt/a-80268053?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Suicídios na Alemanha crescem com morte assistida descriminalizada",
+          "link": "https://www.dw.com/pt-br/suicídios-na-alemanha-crescem-com-morte-assistida-descriminalizada/a-80272469?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-20T14:41:00.000Z",
+          "data": "2026-12-21T17:59:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Premiê de Israel diz que não vai ceder após protestos violentos",
-          "link": "https://www.dw.com/pt-br/premiê-de-israel-diz-que-não-vai-ceder-após-protestos-violentos/a-80267755?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Ministro francês do Exterior é o 1º a visitar Gaza desde a guerra",
+          "link": "https://www.dw.com/pt-br/ministro-francês-do-exterior-é-o-1º-a-visitar-gaza-desde-a-guerra/a-80272140?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-20T11:35:00.000Z",
+          "data": "2026-12-21T16:50:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
-          "link": "https://www.bbc.com/portuguese/articles/cvrllr86y3kwo?at_medium=RSS&at_campaign=rss",
+          "titulo": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
+          "link": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-20T10:51:02.000Z",
+          "data": "2026-12-21T15:46:38.000Z",
           "fontes": 1
         },
         {
-          "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
-          "link": "https://www.bbc.com/portuguese/articles/ck7v22lr0zy1o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-20T09:35:37.000Z",
+          "titulo": "China emite alerta sobre infecções por coronavírus do tipo Mers-CoV",
+          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855220",
+          "fonte": "ONU News",
+          "data": "2026-12-21T12:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Estudo revela pedidos de crianças brasileiras a Papai Noel no Natal",
+          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855207",
+          "fonte": "ONU News",
+          "data": "2026-12-21T12:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-20T03:00:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Governo aceita aumentar período de testes da reforma tributária",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+          "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
           "fonte": "Agência Brasil",
-          "data": "2026-12-19T20:26:00.000Z",
+          "data": "2026-12-21T17:46:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
+          "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
           "fonte": "Agência Brasil",
-          "data": "2026-12-19T15:05:00.000Z",
+          "data": "2026-12-21T16:41:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-20T08:00:00.000Z",
+          "titulo": "Bolsas da Europa fecham em alta com otimismo sobre IA em semana curta antes do Natal",
+          "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-21T18:26:27.000Z",
           "fontes": 1
         },
         {
-          "titulo": "'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml",
+          "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3",
+          "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-21T18:16:51.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Boletim Focus: mercado reduz projeção do PIB de 2026 de 1,70% para 1,69%",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/21/economistas-do-mercado-financeiro-reduzem-projecao-do-pib-de-2026-de-170percent-para-169percent.ghtml",
           "fonte": "g1",
-          "data": "2026-12-20T08:00:00.000Z",
+          "data": "2026-12-21T13:12:50.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "O que é neuralese e como funciona o raciocínio interno das IAs",
-          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/",
+          "titulo": "Como funciona o carro da Hyundai que rodou 1.468 km a hidrogênio - e sem parar",
+          "link": "https://canaltech.com.br/carros/como-funciona-o-carro-da-hyundai-que-rodou-1468-km-a-hidrogenio-e-sem-parar/",
           "fonte": "Canaltech",
-          "data": "2026-12-20T12:30:04.000Z",
+          "data": "2026-12-21T18:00:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Macho vira salsicha, fêmea vai à ceia: entenda por que o peru de Natal é, na verdade, uma perua",
-          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/macho-vira-salsicha-femea-vai-a-ceia-entenda-por-que-o-peru-de-natal-e-na-verdade-uma-perua.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-20T07:00:00.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "Telefone fixo para crianças? Um ritual para adiar o 1º celular",
-          "link": "https://www.nexojornal.com.br/externo/2026/12/19/telefone-fixo-ligacao-criancas-sem-celular-uso-de-tela",
+          "titulo": "Lula 4: o que construir e onde avançar nas políticas públicas",
+          "link": "https://www.nexojornal.com.br/especial/2026/12/21/lula-4-politicas-publicas-novo-governo",
           "fonte": "Nexo",
-          "data": "2026-12-19T21:07:44.000Z",
+          "data": "2026-12-21T17:39:58.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Novos (?) desafios urbanos no governo Lula 4: coordenação, capacidades e desigualdades",
+          "link": "https://www.nexojornal.com.br/debate/2026/12/21/cidade-desigualdade-politica-governo-lula",
+          "fonte": "Nexo",
+          "data": "2026-12-21T17:26:35.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Mistério de 1999 resolvido: por que o vento solar quase sumiu perto da Terra",
+          "link": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/misterio-de-1999-resolvido-por-que-o-vento-solar-quase-sumiu-perto-da-terra/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-21T16:30:34.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-19T19:44:15.000Z",
+          "titulo": "Entre chuva e calor extremos, o que esperar do verão com Super El Niño no Brasil?",
+          "link": "https://exame.com/esg/entre-chuva-e-calor-extremos-o-que-esperar-do-verao-com-super-el-nino-no-brasil/",
+          "fonte": "Exame",
+          "data": "2026-12-21T13:00:46.000Z",
           "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "Como acontece o burn-in em monitores OLED e como evitá-lo?",
-          "link": "https://canaltech.com.br/hardware/burn-in-monitores-como-acontece-como-evitar/",
-          "fonte": "Canaltech",
-          "data": "2026-12-19T18:00:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "negocios"
         }
       ]
     }
