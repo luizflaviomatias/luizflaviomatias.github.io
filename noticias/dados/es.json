@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-21T18:38:48.070Z",
+  "atualizadoEm": "2026-12-22T16:29:40.616Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija»",
-          "link": "https://hipertextual.com/inteligencia-artificial/agentes-ia-openai-crean-hija-boda-virtual/",
+          "titulo": "Xbox Live sufre una caída global que impide a los usuarios iniciar sesión",
+          "link": "https://elpais.com/tecnologia/2026-12-22/xbox-live-sufre-una-caida-global-que-impide-a-los-usuarios-iniciar-sesion.html",
+          "fonte": "El País",
+          "data": "2026-12-22T16:12:32.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Emocionante primer tráiler de ‘The Legend of Zelda’: la adorada saga de Nintendo cobra vida en la gran pantalla",
+          "link": "https://hipertextual.com/cine-television/the-legend-of-zelda/",
           "fonte": "Hipertextual",
-          "data": "2026-12-21T18:10:00.000Z",
-          "fontes": 1
+          "data": "2026-12-22T15:02:38.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "‘Vengadores: Doomsday’ es un desastre por el motivo más previsible",
-          "link": "https://www.xataka.com/opinion/vengadores-doomsday-desastre-motivo-previsible",
+          "titulo": "Xiaomi quiere que los proyectores baratos se vean mejor con luz ambiental: su nuevo Redmi apuesta por dos paneles LCD y 120 Hz",
+          "link": "https://www.xataka.com/proyector-de-video/xiaomi-quiere-que-proyectores-baratos-se-vean-mejor-luz-ambiental-su-nuevo-redmi-apuesta-dos-paneles-lcd-120-hz",
           "fonte": "Xataka",
-          "data": "2026-12-21T17:31:13.000Z",
+          "data": "2026-12-22T16:15:17.000Z",
           "fontes": 1
         },
         {
-          "titulo": "La DGT sufre un ciberataque que tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan",
-          "link": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan",
+          "titulo": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel",
+          "link": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
           "fonte": "Xataka",
-          "data": "2026-12-21T17:16:00.000Z",
+          "data": "2026-12-22T15:35:12.000Z",
           "fontes": 1
         },
         {
-          "titulo": "‘Puedes verlo todo’ (★★★★½), la rareza imposible que va directa al Oscar",
-          "link": "https://hipertextual.com/cine-television/puedes-verlo-todo-critica/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-21T17:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El nuevo modelo de IA de OpenAI resolvió un misterio histórico de 200 años en 20 minutos",
-          "link": "https://www.genbeta.com/inteligencia-artificial/nuevo-modelo-ia-openai-resolvio-misterio-historico-200-anos-20-minutos",
-          "fonte": "Genbeta",
-          "data": "2026-12-21T13:01:13.000Z",
+          "titulo": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
+          "link": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+          "fonte": "El País",
+          "data": "2026-12-22T15:02:00.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Terras Gauda reestructura deuda para volcarse en el exterior y el mercado premium",
-          "link": "https://www.expansion.com/galicia/2026/12/21/terras-gauda-reestructura-deuda-volcarse-exterior-mercado-premium.html",
+          "titulo": "Acciona logra un préstamo de 1.130 millones de euros",
+          "link": "https://www.expansion.com/empresas/2026/12/22/acciona-logra-prestamo-1-130-millones-euros.html",
           "fonte": "Expansión",
-          "data": "2026-12-21T18:05:39.000Z",
+          "data": "2026-12-22T16:02:01.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Copark cierra la adquisición del negocio de aparcamientos de Sacyr",
-          "link": "https://www.expansion.com/catalunya/2026/12/21/copark-cierra-adquisicion-negocio-aparcamientos-sacyr.html",
+          "titulo": "El ERE en la filial tecnológica de Santander afectará a 1.730 empleados, el 26% de la plantilla",
+          "link": "https://www.expansion.com/empresas/banca/2026/12/22/ere-filial-tecnologica-santander-afectara-1-730-empleados-26-plantilla.html",
           "fonte": "Expansión",
-          "data": "2026-12-21T17:50:55.000Z",
+          "data": "2026-12-22T14:37:32.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
-          "link": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
+          "titulo": "CAF aspira a crecer más de un 49% en ventas de cara a 2030",
+          "link": "https://cincodias.elpais.com/companias/2026-12-22/caf-aspira-a-crecer-mas-de-un-49-en-ventas-de-cara-a-2030.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-21T12:53:10.000Z",
+          "data": "2026-12-22T13:57:53.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Estas son las empresas que mejor compiten por el talento en España, según Merco",
-          "link": "https://cincodias.elpais.com/branded-content/2026-12-21/estas-son-las-empresas-que-mejor-compiten-por-el-talento-en-espana-segun-merco.html",
+          "titulo": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
+          "link": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-21T09:52:47.000Z",
+          "data": "2026-12-22T13:15:06.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Werfen ficha como consejero al exCEO de Novo Nordisk",
-          "link": "https://www.expansion.com/catalunya/2026/12/21/werfen-ficha-consejero-exceo-novo-nordisk.html",
+          "titulo": "¿Será ‘Doomsday’ un éxito lo suficientemente grande como para salvar a los Vengadores?",
+          "link": "https://www.expansion.com/economia/financial-times/2026/12/22/sera-doomsday-exito-suficientemente-grande-salvar-vengadores.html",
           "fonte": "Expansión",
-          "data": "2026-12-21T16:23:54.000Z",
+          "data": "2026-12-22T13:56:49.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "González Amador recurrirá el indulto del ex fiscal general del Estado",
-          "link": "https://www.abc.es/espana/gonzalez-amador-recurrira-indulto-fiscal-general-estado-20261221094212-nt.html",
+          "titulo": "La juez que investiga la entrada masiva en Ceuta cita como testigos al jefe de Gabinete de Sánchez y a la directora de la Guardia Civil",
+          "link": "https://www.abc.es/espana/juez-investiga-entrada-masiva-ceuta-cita-jefe-20261222133737-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-21T18:07:35.000Z",
+          "data": "2026-12-22T16:09:35.000Z",
           "fontes": 4
         },
         {
-          "titulo": "El PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox",
-          "link": "https://www.abc.es/espana/pp-presidira-congreso-senado-tras-llegar-acuerdo-20261221140642-nt.html",
+          "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
+          "link": "https://www.abc.es/espana/cayetana-alvarez-toledo-presidira-congreso-diputados-20261222130208-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-21T17:59:17.000Z",
+          "data": "2026-12-22T15:35:56.000Z",
           "fontes": 3
         },
         {
-          "titulo": "El PP y Vox pactan conceder rango de ley a la \"prioridad nacional\" en vivienda en Castilla y León",
-          "link": "https://www.elmundo.es/espana/2026/12/21/6b29527bfc6c831d548b4592.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-21T17:25:21.000Z",
-          "fontes": 1
+          "titulo": "De la condena al indulto: la cronología del caso del ex fiscal general",
+          "link": "https://www.eldiario.es/politica/condena-indulto-cronologia-caso-ex-fiscal-general_1_13749951.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-21T21:01:53.000Z",
+          "fontes": 3
         },
         {
-          "titulo": "Desmantelada una red de comercio de carne ilegal con seis detenidos de España y Portugal",
-          "link": "https://www.elmundo.es/espana/2026/12/21/6b2957f1e85ece73158b458d.html",
+          "titulo": "Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez desde la Transición un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado",
+          "link": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
           "fonte": "El Mundo",
-          "data": "2026-12-21T16:47:23.000Z",
-          "fontes": 1
+          "data": "2026-12-22T08:52:03.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-          "link": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-          "fonte": "El País",
-          "data": "2026-12-21T16:30:43.000Z",
-          "fontes": 1
+          "titulo": "El primer 'pacto de sillones' permite al PP controlar el Congreso y el Senado con Vox antes de cerrar el programa del Gobierno",
+          "link": "https://www.eldiario.es/politica/primer-pacto-sillones-permite-pp-controlar-congreso-senado-vox-cerrar-programa-gobierno_1_13751484.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-21T21:01:52.000Z",
+          "fontes": 2
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
-          "link": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html",
+          "titulo": "Banco Santander cierra con CCOO y FITC en 1.730 los afectados por el ERE en su filial tecnológica",
+          "link": "https://www.eldiario.es/economia/banco-santander-cierra-ccoo-fitc-1-730-afectados-ere-filial-tecnologica_1_13754315.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-22T15:45:11.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El Congreso aprueba la subida del 3,5% de las pensiones y la prórroga de las cuotas de autónomos de 2027",
+          "link": "https://www.eldiario.es/economia/congreso-aprueba-subida-3-5-pensiones-prorroga-cuotas-autonomos-2027_1_13751573.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-22T14:03:37.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
+          "link": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
           "fonte": "El País",
-          "data": "2026-12-21T13:49:53.000Z",
-          "fontes": 2
+          "data": "2026-12-22T04:45:01.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "El País Vasco saca adelante los presupuestos autonómicos y EH Bildu se abstiene",
-          "link": "https://elpais.com/espana/2026-12-21/el-pais-vasco-saca-adelante-los-presupuestos-autonomicos-con-la-abstencion-de-eh-bildu.html",
+          "titulo": "China eclipsará a Japón en la repatriación de capitales",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-22/china-eclipsara-a-japon-en-la-repatriacion-de-capitales.html",
           "fonte": "El País",
-          "data": "2026-12-21T14:40:18.000Z",
+          "data": "2026-12-22T04:40:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Cosentino dejará de producir con sílice tras la prohibición en California y disparar las indemnizaciones a trabajadores",
-          "link": "https://www.eldiario.es/economia/cosentino-dejara-producir-silice-prohibicion-california-disparar-indemnizaciones-trabajadores_1_13750258.html",
+          "titulo": "20 semanas por nacimiento y 10 días por duelo: los nuevos permisos que ha convalidado la Diputación Permanente",
+          "link": "https://www.eldiario.es/economia/20-semanas-nacimiento-10-dias-duelo-nuevos-permisos-convalidado-diputacion-permanente_1_13752977.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-21T13:18:38.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El Gobierno da luz verde al nuevo mapa concesional de autobuses: estas son las 34 rutas",
-          "link": "https://www.eldiario.es/economia/gobierno-da-luz-verde-nuevo-mapa-concesional-autobuses-son-34-rutas_1_13751037.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-21T12:51:14.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El Gobierno retira medallas a franquistas como Pilar Primo de Rivera, líder de la Sección Femenina, y el Sindicato Vertical",
-          "link": "https://www.eldiario.es/economia/gobierno-retira-medallas-franquistas-pilar-primo-rivera-lider-seccion-femenina-sindicato-vertical_1_13750889.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-21T12:44:22.000Z",
+          "data": "2026-12-22T14:00:54.000Z",
           "fontes": 1
         }
       ]
@@ -166,12 +166,28 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Por qué está habiendo tantos ciberataques en España (y en el mundo) este 2026: la IA ha disparado la productividad de los hackers",
-          "link": "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers",
-          "fonte": "Xataka",
-          "data": "2026-12-21T16:33:28.000Z",
+          "titulo": "Las claves: las telecos de ambos lados del Atlántico se protegen ante Musk",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-22/las-claves-las-telecos-de-ambos-lados-del-atlantico-se-protegen-ante-musk.html",
+          "fonte": "El País",
+          "data": "2026-12-22T04:40:00.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "economia"
+        },
+        {
+          "titulo": "El euro digital, ¿un paso hacia la soberanía europea?",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-22/el-euro-digital-un-paso-hacia-la-soberania-europea.html",
+          "fonte": "El País",
+          "data": "2026-12-22T04:40:00.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
+          "link": "https://www.bbc.com/mundo/watch/cwz007v3zej8o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC Mundo",
+          "data": "2026-12-21T18:50:09.000Z",
+          "fontes": 1,
+          "tema": "economia"
         },
         {
           "titulo": "Un diminuto cable de seis nanómetros desafía las limitaciones del cobre y podría cambiar para siempre la fabricación de chips",
@@ -182,28 +198,12 @@
           "tema": "tecnologia"
         },
         {
-          "titulo": "España ingresará 93 millones de euros por conectar su red eléctrica con Francia y Portugal: así funciona el mercado de las interconexiones",
-          "link": "https://www.xataka.com/energia/espana-ingresara-93-millones-euros-conectar-su-red-electrica-francia-portugal-asi-funciona-mercado-interconexiones",
-          "fonte": "Xataka",
-          "data": "2026-12-21T13:35:12.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "¿También romperá Feijóo la UE cuando se lo exija Vox?",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-21/tambien-rompera-feijoo-la-ue-cuando-se-lo-exija-vox.html",
+          "titulo": "Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo?",
+          "link": "https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html",
           "fonte": "El País",
-          "data": "2026-12-21T04:40:00.000Z",
+          "data": "2026-12-21T12:59:59.000Z",
           "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "Cómo el Ozempic está cambiando el gran consumo: menos gasto en alimentación y adiós a las tallas 4XL",
-          "link": "https://www.eldiario.es/economia/ozempic-cambiando-gran-consumo-gasto-alimentacion-adios-tallas-4xl_1_13747179.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-20T20:24:10.000Z",
-          "fontes": 1,
-          "tema": "economia"
+          "tema": "politica-nacional"
         }
       ]
     }
