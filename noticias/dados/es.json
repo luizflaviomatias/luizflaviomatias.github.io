@@ -1,6 +1,6 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-22T16:29:40.616Z",
+  "atualizadoEm": "2026-12-23T16:19:11.251Z",
   "categorias": [
     {
       "id": "tecnologia",
@@ -13,31 +13,31 @@
           "fontes": 2
         },
         {
-          "titulo": "Emocionante primer tráiler de ‘The Legend of Zelda’: la adorada saga de Nintendo cobra vida en la gran pantalla",
-          "link": "https://hipertextual.com/cine-television/the-legend-of-zelda/",
+          "titulo": "¿Nothing rompe el mercado con un portátil y un plegable? La marca podría expandirse a nuevos productos",
+          "link": "https://hipertextual.com/mobile/nothing-podria-lanzar-su-propio-portatil-y-movil-plegable/",
           "fonte": "Hipertextual",
-          "data": "2026-12-22T15:02:38.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Xiaomi quiere que los proyectores baratos se vean mejor con luz ambiental: su nuevo Redmi apuesta por dos paneles LCD y 120 Hz",
-          "link": "https://www.xataka.com/proyector-de-video/xiaomi-quiere-que-proyectores-baratos-se-vean-mejor-luz-ambiental-su-nuevo-redmi-apuesta-dos-paneles-lcd-120-hz",
-          "fonte": "Xataka",
-          "data": "2026-12-22T16:15:17.000Z",
+          "data": "2026-12-23T16:13:16.000Z",
           "fontes": 1
         },
         {
-          "titulo": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel",
-          "link": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
+          "titulo": "Un camión eléctrico promete baterías de un millón de kilómetros. Es chino y ya ha recorrido 70.000 kilómetros por Europa",
+          "link": "https://www.xataka.com/movilidad/camion-electrico-promete-baterias-millon-kilometros-chino-ha-recorrido-70-000-kilometros-europa",
           "fonte": "Xataka",
-          "data": "2026-12-22T15:35:12.000Z",
+          "data": "2026-12-23T16:00:28.000Z",
           "fontes": 1
         },
         {
-          "titulo": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
-          "link": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+          "titulo": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
+          "link": "https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html",
           "fonte": "El País",
-          "data": "2026-12-22T15:02:00.000Z",
+          "data": "2026-12-23T15:37:35.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Dos investigadores han buscado grietas en los agentes de IA de Anthropic. Han encontrado al empleado con todas las llaves de la oficina",
+          "link": "https://www.xataka.com/robotica-e-ia/dos-investigadores-han-buscado-grietas-agentes-ia-anthropic-han-encontrado-al-empleado-todas-llaves-oficina",
+          "fonte": "Xataka",
+          "data": "2026-12-23T14:30:26.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Acciona logra un préstamo de 1.130 millones de euros",
-          "link": "https://www.expansion.com/empresas/2026/12/22/acciona-logra-prestamo-1-130-millones-euros.html",
+          "titulo": "Indra y Amper se alían para desarrollar el sistema contra drones de Defensa",
+          "link": "https://www.expansion.com/empresas/industria/2026/12/23/indra-amper-alian-desarrollar-sistema-drones-defensa.html",
           "fonte": "Expansión",
-          "data": "2026-12-22T16:02:01.000Z",
+          "data": "2026-12-23T16:01:12.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El ERE en la filial tecnológica de Santander afectará a 1.730 empleados, el 26% de la plantilla",
-          "link": "https://www.expansion.com/empresas/banca/2026/12/22/ere-filial-tecnologica-santander-afectara-1-730-empleados-26-plantilla.html",
+          "titulo": "Las acciones donadas por Elon Musk y SpaceX a los niños estadounidenses podrían superar los 20.000 millones de dólares",
+          "link": "https://www.expansion.com/economia/financial-times/2026/12/23/acciones-donadas-elon-musk-spacex-ninos-estadounidenses-podrian-superar-20-000-millones-dolares.html",
           "fonte": "Expansión",
-          "data": "2026-12-22T14:37:32.000Z",
+          "data": "2026-12-23T15:34:45.000Z",
           "fontes": 1
         },
         {
-          "titulo": "CAF aspira a crecer más de un 49% en ventas de cara a 2030",
-          "link": "https://cincodias.elpais.com/companias/2026-12-22/caf-aspira-a-crecer-mas-de-un-49-en-ventas-de-cara-a-2030.html",
+          "titulo": "El 83% de las grandes empresas españolas detecta más ciberataques con IA, pero solo el 17% ha adaptado sus defensas",
+          "link": "https://cincodias.elpais.com/companias/2026-12-23/el-83-de-las-grandes-empresas-espanolas-detecta-mas-ciberataques-con-ia-pero-solo-el-17-ha-adaptado-sus-defensas.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-22T13:57:53.000Z",
+          "data": "2026-12-23T12:34:45.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
-          "link": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
+          "titulo": "Jensen Huang, CEO de Nvidia: “Vamos a construir una de las mayores empresas del mundo por ingresos”",
+          "link": "https://elpais.com/economia/2026-12-23/jensen-huang-ceo-de-nvidia-vamos-a-construir-una-de-las-mayores-empresas-del-mundo-por-ingresos.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-22T13:15:06.000Z",
+          "data": "2026-12-23T08:53:19.000Z",
           "fontes": 1
         },
         {
-          "titulo": "¿Será ‘Doomsday’ un éxito lo suficientemente grande como para salvar a los Vengadores?",
-          "link": "https://www.expansion.com/economia/financial-times/2026/12/22/sera-doomsday-exito-suficientemente-grande-salvar-vengadores.html",
+          "titulo": "Santander inicia la opa por el 10% que no controla de su filial en Brasil",
+          "link": "https://www.expansion.com/empresas/banca/2026/12/23/santander-inicia-opa-10-controla-filial-brasil.html",
           "fonte": "Expansión",
-          "data": "2026-12-22T13:56:49.000Z",
+          "data": "2026-12-23T14:35:45.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "La juez que investiga la entrada masiva en Ceuta cita como testigos al jefe de Gabinete de Sánchez y a la directora de la Guardia Civil",
-          "link": "https://www.abc.es/espana/juez-investiga-entrada-masiva-ceuta-cita-jefe-20261222133737-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-22T16:09:35.000Z",
-          "fontes": 4
-        },
-        {
-          "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
-          "link": "https://www.abc.es/espana/cayetana-alvarez-toledo-presidira-congreso-diputados-20261222130208-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-22T15:35:56.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "De la condena al indulto: la cronología del caso del ex fiscal general",
-          "link": "https://www.eldiario.es/politica/condena-indulto-cronologia-caso-ex-fiscal-general_1_13749951.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-21T21:01:53.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez desde la Transición un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado",
-          "link": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
+          "titulo": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
+          "link": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
           "fonte": "El Mundo",
-          "data": "2026-12-22T08:52:03.000Z",
+          "data": "2026-12-23T15:47:53.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
+          "link": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-23T12:24:29.000Z",
+          "fontes": 3
+        },
+        {
+          "titulo": "La Mesa del Congreso cesa al letrado mayor que nombró Armengol y allanó la ley de amnistía",
+          "link": "https://www.abc.es/espana/mesa-congreso-cesa-letrado-mayor-nombro-armengol-20261223163914-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-23T16:06:17.000Z",
           "fontes": 2
         },
         {
-          "titulo": "El primer 'pacto de sillones' permite al PP controlar el Congreso y el Senado con Vox antes de cerrar el programa del Gobierno",
-          "link": "https://www.eldiario.es/politica/primer-pacto-sillones-permite-pp-controlar-congreso-senado-vox-cerrar-programa-gobierno_1_13751484.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-21T21:01:52.000Z",
+          "titulo": "Constitución de las Cortes y formación del nuevo Congreso y Senado, en directo: últimas noticias del inicio de la XVI Legislatura hoy",
+          "link": "https://www.abc.es/espana/constitucion-cortes-formacion-nuevo-congreso-senado-directo-20261223091839-di.html",
+          "fonte": "ABC",
+          "data": "2026-12-23T16:01:15.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+          "link": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+          "fonte": "El País",
+          "data": "2026-12-23T12:34:03.000Z",
           "fontes": 2
         }
       ]
@@ -126,39 +126,39 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Banco Santander cierra con CCOO y FITC en 1.730 los afectados por el ERE en su filial tecnológica",
-          "link": "https://www.eldiario.es/economia/banco-santander-cierra-ccoo-fitc-1-730-afectados-ere-filial-tecnologica_1_13754315.html",
+          "titulo": "CCOO denuncia a Glovo, Uber Eats y sus flotas ante la Inspección por posibles obstrucciones al derecho de huelga",
+          "link": "https://www.eldiario.es/economia/ccoo-denuncia-glovo-uber-eats-flotas-inspeccion-posibles-obstrucciones-derecho-huelga_1_13755822.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-22T15:45:11.000Z",
-          "fontes": 1
+          "data": "2026-12-23T11:28:18.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "El Congreso aprueba la subida del 3,5% de las pensiones y la prórroga de las cuotas de autónomos de 2027",
-          "link": "https://www.eldiario.es/economia/congreso-aprueba-subida-3-5-pensiones-prorroga-cuotas-autonomos-2027_1_13751573.html",
+          "titulo": "La huelga del 11N por la vivienda alcanzó la mitad de seguimiento que los grandes paros de 2012",
+          "link": "https://www.eldiario.es/economia/huelga-11n-vivienda-alcanzo-mitad-seguimiento-grandes-paros-2012_1_13755206.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-22T14:03:37.000Z",
-          "fontes": 1
+          "data": "2026-12-23T10:42:07.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
-          "link": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
+          "titulo": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+          "link": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
           "fonte": "El País",
-          "data": "2026-12-22T04:45:01.000Z",
-          "fontes": 1
+          "data": "2026-12-23T09:30:18.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "China eclipsará a Japón en la repatriación de capitales",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-22/china-eclipsara-a-japon-en-la-repatriacion-de-capitales.html",
+          "titulo": "Bruselas descuenta 1.555 millones de euros del último pago del plan de recuperación a España",
+          "link": "https://elpais.com/economia/2026-12-22/bruselas-descuenta-1555-millones-de-euros-del-ultimo-pago-del-plan-de-recuperacion-a-espana.html",
           "fonte": "El País",
-          "data": "2026-12-22T04:40:00.000Z",
-          "fontes": 1
+          "data": "2026-12-22T15:35:47.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "20 semanas por nacimiento y 10 días por duelo: los nuevos permisos que ha convalidado la Diputación Permanente",
-          "link": "https://www.eldiario.es/economia/20-semanas-nacimiento-10-dias-duelo-nuevos-permisos-convalidado-diputacion-permanente_1_13752977.html",
+          "titulo": "No hay agujero fiscal en España",
+          "link": "https://www.eldiario.es/economia/no-hay-agujero-fiscal-espana_129_13754236.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-22T14:00:54.000Z",
-          "fontes": 1
+          "data": "2026-12-22T20:30:25.000Z",
+          "fontes": 2
         }
       ]
     },
@@ -166,42 +166,42 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Las claves: las telecos de ambos lados del Atlántico se protegen ante Musk",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-22/las-claves-las-telecos-de-ambos-lados-del-atlantico-se-protegen-ante-musk.html",
-          "fonte": "El País",
-          "data": "2026-12-22T04:40:00.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "El euro digital, ¿un paso hacia la soberanía europea?",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-22/el-euro-digital-un-paso-hacia-la-soberania-europea.html",
-          "fonte": "El País",
-          "data": "2026-12-22T04:40:00.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
-          "link": "https://www.bbc.com/mundo/watch/cwz007v3zej8o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC Mundo",
-          "data": "2026-12-21T18:50:09.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "Un diminuto cable de seis nanómetros desafía las limitaciones del cobre y podría cambiar para siempre la fabricación de chips",
-          "link": "https://muyinteresante.okdiario.com/tecnologia/fosfuro-niobio-alternativa-cobre-chips.html",
-          "fonte": "Muy Interesante",
-          "data": "2026-12-21T14:57:00.000Z",
+          "titulo": "El milagro que nadie esperaba: cómo Clint Eastwood pasó del cine de serie B a clásicos aclamados por la crítica",
+          "link": "https://www.xataka.com/cine-y-tv/milagro-que-nadie-esperaba-como-clint-eastwood-paso-cine-serie-b-a-clasicos-aclamados-critica",
+          "fonte": "Xataka",
+          "data": "2026-12-23T13:00:31.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo?",
-          "link": "https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html",
+          "titulo": "¿A qué hora se estrena ‘Emily en París’ temporada 6?",
+          "link": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-emily-en-paris-temporada-6/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-23T11:00:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Cómo jugar a Amazon Luna en tu tele: qué marcas tienen app y qué hacer si la tuya no",
+          "link": "https://www.xataka.com/videojuegos/como-jugar-a-amazon-luna-tu-tele-que-marcas-tienen-app-que-hacer-tuya-no",
+          "fonte": "Xataka",
+          "data": "2026-12-23T09:01:16.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Ley de atención a la clientela: ¿están las empresas realmente preparadas?",
+          "link": "https://cincodias.elpais.com/legal/2026-12-23/ley-de-atencion-a-la-clientela-estan-las-empresas-realmente-preparadas.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-23T07:30:00.000Z",
+          "fontes": 1,
+          "tema": "negocios"
+        },
+        {
+          "titulo": "España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?",
+          "link": "https://elpais.com/espana/2026-12-23/espana-en-350-escanos-cuanto-se-parece-el-nuevo-congreso-al-pais-que-representa.html",
           "fonte": "El País",
-          "data": "2026-12-21T12:59:59.000Z",
+          "data": "2026-12-23T04:40:00.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         }

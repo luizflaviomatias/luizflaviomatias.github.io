@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-22T16:29:40.616Z",
+  "atualizadoEm": "2026-12-23T16:19:11.251Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Atende e não fala nada? Empresa que fez 32 mil ligações em 24h foi bloqueada",
-          "link": "https://canaltech.com.br/telecom/atende-e-nao-fala-nada-empresa-que-fez-32-mil-ligacoes-em-24h-foi-bloqueada/",
+          "titulo": "Google admite que IA reduz acessos a sites e depois apaga post",
+          "link": "https://canaltech.com.br/internet-e-redes-sociais/google-admite-que-ia-reduz-acessos-a-sites-e-depois-apaga-post/",
           "fonte": "Canaltech",
-          "data": "2026-12-22T16:19:13.000Z",
-          "fontes": 1
+          "data": "2026-12-23T15:40:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "O que realmente transformou as empresas em 2026 e o que ficou só no discurso",
-          "link": "https://canaltech.com.br/mercado/o-que-realmente-transformou-as-empresas-em-2026-e-o-que-ficou-so-no-discurso/",
-          "fonte": "Canaltech",
-          "data": "2026-12-22T16:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Samsung lança chip Exynos 2700, cotado para o Galaxy S27",
-          "link": "https://tecnoblog.net/noticias/samsung-lanca-chip-exynos-2700-cotado-para-o-galaxy-s27/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-22T15:58:41.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "ANPD abre primeiro concurso público com salário de R$ 17 mil",
-          "link": "https://tecnoblog.net/noticias/anpd-abre-primeiro-concurso-publico-salario-comeca-em-r-17-mil/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-22T15:50:59.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Filme de Zelda ganha primeiro trailer; veja elenco e estreia",
-          "link": "https://olhardigital.com.br/2026/12/22/games-e-consoles/filme-zelda-primeiro-trailer-elenco-data-estreia/",
+          "titulo": "“Vamos ver”. Trump hesita sobre lei que restringe chips de IA para a China",
+          "link": "https://olhardigital.com.br/2026/12/23/pro/vamos-ver-trump-hesita-sobre-lei-que-restringe-chips-de-ia-para-a-china/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-22T15:20:29.000Z",
+          "data": "2026-12-23T16:06:24.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Esses foram os 10 carros mais roubados de 2026 em São Paulo",
+          "link": "https://canaltech.com.br/carros/esses-foram-os-10-carros-mais-roubados-de-2026-em-sao-paulo/",
+          "fonte": "Canaltech",
+          "data": "2026-12-23T15:54:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Matemáticos cobram provas de descobertas da OpenAI e Anthropic",
+          "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/matematicos-cobram-provas-de-descobertas-da-openai-e-anthropic/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-23T15:18:58.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Claude copia ChatGPT e agora salva senhas de sites",
+          "link": "https://tecnoblog.net/noticias/claude-copia-chatgpt-e-agora-salva-senhas-de-sites/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-23T14:28:06.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Esqueçam os unicórnios: a nova corrida do venture capital é por startups de US$ 1 trilhão",
-          "link": "https://neofeed.com.br/startups/esquecam-os-unicornios-a-nova-corrida-do-venture-capital-e-por-startups-de-us-1-trilhao/",
+          "titulo": "Dona da Ticket reforça ofensiva no Cade contra compra da Caju pelo iFood",
+          "link": "https://neofeed.com.br/negocios/dona-da-ticket-reforca-ofensiva-no-cade-contra-compra-da-caju-pelo-ifood/",
           "fonte": "NeoFeed",
-          "data": "2026-12-22T15:33:28.000Z",
+          "data": "2026-12-23T15:33:53.000Z",
           "fontes": 1
         },
         {
-          "titulo": "iFood Pago contrata Carolina Fera como General Manager B2B",
-          "link": "https://startups.com.br/danca-das-cadeiras/ifood-pago-contrata-carolina-fera-como-general-manager-b2b/",
+          "titulo": "Moody’s vê risco para a Caixa no resgate do BRB",
+          "link": "https://neofeed.com.br/negocios/moodys-ve-risco-para-a-caixa-no-resgate-do-brb/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-23T15:16:24.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Sua Foto anuncia a chegada de Eduardo Vieira e Cassio Alves",
+          "link": "https://startups.com.br/danca-das-cadeiras/sua-foto-anuncia-a-chegada-de-eduardo-vieira-e-cassio-alves/",
           "fonte": "Startups",
-          "data": "2026-12-22T15:07:57.000Z",
+          "data": "2026-12-23T15:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
-          "link": "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/",
+          "titulo": "Dos muros de Curitiba ao mundo, Paulo Auma transforma grafite em profissão e ferramenta de transformação",
+          "link": "https://agenciasebrae.com.br/cultura-empreendedora/dos-muros-de-curitiba-ao-mundo-paulo-auma-transforma-grafite-em-profissao-e-ferramenta-de-transformacao/",
           "fonte": "Agência Sebrae",
-          "data": "2026-12-22T13:42:26.000Z",
+          "data": "2026-12-23T12:34:44.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Norma, de IA para gestão tributária, capta US$ 2M",
-          "link": "https://startups.com.br/negocios/norma-de-ia-para-gestao-tributaria-capta-us-2m/",
-          "fonte": "Startups",
-          "data": "2026-12-22T13:21:22.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Rede de conexões fortalece empreendedorismo com arte",
-          "link": "https://agenciasebrae.com.br/cultura-empreendedora/rede-de-conexoes-fortalece-empreendedorismo-com-arte/",
-          "fonte": "Agência Sebrae",
-          "data": "2026-12-22T13:02:41.000Z",
+          "titulo": "Rede com 31 supermercados e 6 mil funcionários vai fechar mais cedo até aos domingos com fim da 6x1",
+          "link": "https://exame.com/negocios/rede-com-31-supermercados-e-6-mil-funcionarios-vai-fechar-mais-cedo-ate-aos-domingos-com-fim-da-6x1/",
+          "fonte": "Exame",
+          "data": "2026-12-23T12:29:45.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-22T14:59:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Motta diz que inquérito no caso Master comprovará correção de conduta",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-22T01:10:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Fim da reeleição, regras para IA, misoginia e maioridade penal: Congresso adia para 2027 votação de projetos polêmicos",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/21/fim-da-reeleicao-regras-para-ia-misoginia-e-maioridade-penal-congresso-adia-para-2027-votacao-de-projetos-polemicos.ghtml",
+          "titulo": "Fachin relata a colegas operação contra grupo que planejava ataques a ministros do STF",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/23/fachin-envia-mensagem-a-colegas-falando-sobre-ameacas-a-ministros-do-stf.ghtml",
           "fonte": "g1",
-          "data": "2026-12-21T20:59:20.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Marcos Pereira diz que recusou convite para ser ministro de Lula por respeito a eleitor de centro-direita",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/22/marcos-pereira-diz-que-recusou-convite-para-ministro-de-lula-fui-convidado-mas-nao-pude-aceitar.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-22T16:22:56.000Z",
+          "data": "2026-12-23T16:15:34.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Veneziano defende mais investigações sobre Daniel Vorcaro e a influência das bets",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/veneziano-defende-mais-investigacoes-sobre-daniel-vorcaro-e-a-influencia-das-bets",
+          "titulo": "Planalto afirma que segurança para a posse de Lula está garantida",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-23T15:56:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Igualdade salarial no esporte é tema de projeto no Senado",
+          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/igualdade-salarial-no-esporte-e-tema-de-projeto-no-senado",
           "fonte": "Agência Senado",
-          "data": "2026-12-22T16:18:32.000Z",
+          "data": "2026-12-23T15:32:04.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Projeto aumenta pena para crimes cometidos com uso de máscara",
+          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-aumenta-pena-para-crimes-cometidos-com-uso-de-mascara",
+          "fonte": "Agência Senado",
+          "data": "2026-12-23T15:17:03.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Operação desta quarta garante que posse vai ocorrer em 'ambiente de paz e segurança', diz diretor da PF",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/23/operacao-desta-quarta-garante-que-posse-vai-ocorrer-em-ambiente-de-paz-e-seguranca-diz-diretor-da-pf.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-23T14:53:31.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "A infame história dos zoológicos humanos na Europa",
-          "link": "https://www.bbc.com/portuguese/watch/cqrkkdn31rzxo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-22T16:22:10.000Z",
+          "titulo": "Paraguai declara catástrofe climática em todo o país",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-23T14:48:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "A escalada da guerra de sabotagem da Rússia na Europa",
-          "link": "https://www.dw.com/pt-br/a-escalada-da-guerra-de-sabotagem-da-rússia-na-europa/a-80277854?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Coreia do Norte transforma roubo de criptomoedas em indústria estatal",
+          "link": "https://www.dw.com/pt-br/coreia-do-norte-transforma-roubo-de-criptomoedas-em-indústria-estatal/a-80280882?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-22T15:12:00.000Z",
+          "data": "2026-12-23T13:23:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
-          "link": "https://www.bbc.com/portuguese/articles/cwvgglegvx02o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-22T13:58:31.000Z",
+          "titulo": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-23T13:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Como a Alemanha quer transformar suas Forças Armadas em 2027",
-          "link": "https://www.dw.com/pt-br/como-a-alemanha-quer-transformar-suas-forças-armadas-em-2027/a-80270694?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-22T10:15:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "China emite alerta sobre infecções por coronavírus do tipo Mers-CoV",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855220",
+          "titulo": "Português também é língua de ópera, diz tenor angolano Nelson Ebo",
+          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855233",
           "fonte": "ONU News",
-          "data": "2026-12-21T12:00:00.000Z",
+          "data": "2026-12-23T12:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "ONU supera meta de ajuda humanitária e alcança 95 milhões de pessoas este ano",
+          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855236",
+          "fonte": "ONU News",
+          "data": "2026-12-23T12:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+          "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
           "fonte": "Agência Brasil",
-          "data": "2026-12-21T16:41:00.000Z",
+          "data": "2026-12-23T13:36:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/",
+          "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-22T22:49:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais",
+          "link": "https://www.infomoney.com.br/mercados/ubs-ve-cenario-dificil-para-bolsa-brasileira-em-2027-e-prefere-ativos-globais/",
           "fonte": "InfoMoney",
-          "data": "2026-12-22T16:20:07.000Z",
+          "data": "2026-12-23T16:15:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Minério está perto de “ruptura” a US$ 85? Mercado vê impactos para VALE3 e CMIN3",
-          "link": "https://www.infomoney.com.br/mercados/minerio-esta-no-ponto-de-ruptura-a-us-85-mercado-ve-impactos-para-vale3-e-cmin3/",
+          "titulo": "Trabuco anuncia equipe econômica do próximo mandato de Lula",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-equipe-economica-do-proximo-mandato-de-lula.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-23T16:02:43.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027",
+          "link": "https://www.infomoney.com.br/economia/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027/",
           "fonte": "InfoMoney",
-          "data": "2026-12-22T15:53:47.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Casas Bahia apresenta plano de recuperação judicial para renegociar R$ 17,3 bilhões em dívidas",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-22T13:06:57.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Dólar sobe a R$ 5,67 com adiamento da reforma tributária e inflação no radar; Ibovespa cai mais de 1%",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-22T12:00:00.000Z",
+          "data": "2026-12-23T16:01:16.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Chuva e neblina: usar pisca-alerta com carro em movimento dá multa?",
-          "link": "https://canaltech.com.br/carros/chuva-e-neblina-usar-pisca-alerta-com-carro-em-movimento-da-multa/",
-          "fonte": "Canaltech",
-          "data": "2026-12-22T15:58:00.000Z",
-          "fontes": 1,
+          "titulo": "Entenda por que o Canadá recomenda guardar dinheiro em espécie em casa",
+          "link": "https://olhardigital.com.br/2026/12/23/seguranca/entenda-por-que-o-canada-recomenda-guardar-dinheiro-em-especie-em-casa/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-23T14:02:28.000Z",
+          "fontes": 2,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Dos EUA para Osasco: a saga do tender até a mesa de Natal brasileira",
-          "link": "https://super.abril.com.br/historia/dos-eua-para-osasco-a-saga-do-tender-ate-a-mesa-de-natal-brasileira/",
+          "titulo": "A história de Roger, o primeiro chimpanzé a receber um marcapasso",
+          "link": "https://super.abril.com.br/ciencia/a-historia-de-roger-o-primeiro-chimpanze-a-receber-um-marcapasso/",
           "fonte": "Superinteressante",
-          "data": "2026-12-22T14:00:57.000Z",
-          "fontes": 1,
-          "tema": "politica-internacional"
-        },
-        {
-          "titulo": "Galaxy Buds Core: presente barato que ainda chega até o Natal?",
-          "link": "https://canaltech.com.br/fone-de-ouvido/galaxy-buds-core-presente-barato-que-ainda-chega-ate-o-natal/",
-          "fonte": "Canaltech",
-          "data": "2026-12-22T13:31:28.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha?",
-          "link": "https://www.bbc.com/portuguese/articles/c69w90ryyjw7o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-22T11:49:16.000Z",
-          "fontes": 1,
-          "tema": "politica-internacional"
-        },
-        {
-          "titulo": "Por que o ICMS pode encarecer a conta de luz mesmo após decisão do STF?",
-          "link": "https://exame.com/esg/por-que-o-icms-pode-encarecer-a-conta-de-luz-mesmo-apos-decisao-do-stf/",
-          "fonte": "Exame",
-          "data": "2026-12-22T11:48:18.000Z",
+          "data": "2026-12-22T22:00:00.000Z",
           "fontes": 1,
           "tema": "negocios"
+        },
+        {
+          "titulo": "Como clonar a voz com o Gemini?",
+          "link": "https://canaltech.com.br/inteligencia-artificial/como-clonar-a-voz-com-o-gemini/",
+          "fonte": "Canaltech",
+          "data": "2026-12-22T21:00:02.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "As suspeitas em torno de Flávio Bolsonaro e Willer Tomaz",
+          "link": "https://www.nexojornal.com.br/expresso/2026/12/22/flavio-bolsonaro-willer-tomaz-investigacao-corrupcao",
+          "fonte": "Nexo",
+          "data": "2026-12-22T20:45:39.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Astrônomos brasileiros alertam para riscos de megaconstelação de satélites da SpaceX",
+          "link": "https://super.abril.com.br/ciencia/astronomos-brasileiros-alertam-para-riscos-de-megaconstelacao-de-satelites-da-spacex/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-22T19:00:27.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
         }
       ]
     }
