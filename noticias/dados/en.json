@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-23T16:19:11.251Z",
+  "atualizadoEm": "2026-12-24T16:09:32.912Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Ars Technica's top video games of 2026",
-          "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-23T12:00:48.000Z",
+          "titulo": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "fonte": "The Guardian",
+          "data": "2026-12-24T14:01:14.000Z",
           "fontes": 2
         },
         {
-          "titulo": "action Legend of Zelda gets first trailer",
-          "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-22T19:30:18.000Z",
+          "titulo": "40 video games you may have missed in 2026",
+          "link": "https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026",
+          "fonte": "The Guardian",
+          "data": "2026-12-24T10:00:04.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-          "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-          "fonte": "The Guardian",
-          "data": "2026-12-23T14:38:20.000Z",
+          "titulo": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-24T15:00:23.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Pension provider Fidelity says customer data stolen in cyber-attack",
-          "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-          "fonte": "The Guardian",
-          "data": "2026-12-23T12:48:31.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Anthropic's internal AI agents could cheat safety controls, report says",
-          "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-23T12:36:17.000Z",
+          "data": "2026-12-24T12:52:12.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "We made some big predictions for 2026 in spaceflight. How did we do?",
+          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-24T12:00:10.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Pet owners given more information on vet costs as reforms kick in",
-          "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+          "titulo": "US and China agree to extend trade truce by six months",
+          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-23T15:14:00.000Z",
+          "data": "2026-12-24T14:25:11.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Council seeks to reassure people over bank details request",
+          "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-24T15:44:29.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Why new US chip controls will be all but impossible to enforce",
-          "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-23T09:57:01.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Nvidia to hire first-ever compliance officer after scandal",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
+          "titulo": "Diesel falls below $5 a gallon for the first time in months",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
           "fonte": "NPR",
-          "data": "2026-12-22T22:05:39.000Z",
+          "data": "2026-12-24T08:43:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-          "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+          "titulo": "Did your holiday flight get delayed or canceled? Here's what to do first",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
           "fonte": "NPR",
-          "data": "2026-12-22T11:00:00.000Z",
+          "data": "2026-12-23T09:40:59.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Cost of living squeeze hitting foodbank donations",
-          "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-23T06:09:08.000Z",
+          "data": "2026-12-24T15:28:06.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Trump eyes Red Cross building for White House complex: What to know",
-          "link": "https://thehill.com/homenews/administration/6299079-donald-trump-american-red-cross-dc-hq-sale-explainer/",
+          "titulo": "UAE official ditches stake in Trump family crypto company: Report",
+          "link": "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/",
           "fonte": "The Hill",
-          "data": "2026-12-23T14:59:52.000Z",
+          "data": "2026-12-24T15:30:19.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
+          "titulo": "U.S. and China agree to extend their trade truce for 6 months",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
           "fonte": "NPR",
-          "data": "2026-12-23T11:41:50.000Z",
+          "data": "2026-12-24T06:33:05.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Your last-minute gifts and year-end donations cost more here than in Europe",
-          "link": "https://thehill.com/opinion/finance/6298136-holiday-shopping-hidden-costs/",
+          "titulo": "New rule must not be allowed to strip patients' control of their healthcare data",
+          "link": "https://thehill.com/opinion/healthcare/6286635-care-coordination-rule-patient-privacy/",
           "fonte": "The Hill",
-          "data": "2026-12-23T16:00:00.000Z",
+          "data": "2026-12-24T16:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+          "titulo": "Poll: Americans are all over the place on who should run in 2028",
+          "link": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
+          "fonte": "Politico",
+          "data": "2026-12-24T11:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
           "fonte": "NPR",
-          "data": "2026-12-23T15:15:40.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "European Union and the Netherlands push back on new U.S. chip restrictions",
-          "link": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-23T14:30:57.000Z",
+          "data": "2026-12-24T10:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Imperial Brands receives ‘best and final’ takeover offer, as Santa rally drives FTSE 100 higher – business live",
-          "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+          "titulo": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
+          "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
           "fonte": "The Guardian",
-          "data": "2026-12-23T16:09:17.000Z",
+          "data": "2026-12-24T15:44:59.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-          "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "titulo": "How this year's spending compares to previous years and predictions for the future",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+          "fonte": "NPR",
+          "data": "2026-12-24T09:46:52.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Economist discusses the record spending expected this holiday season",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+          "fonte": "NPR",
+          "data": "2026-12-24T09:46:41.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+          "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
           "fonte": "CNBC",
-          "data": "2026-12-23T15:16:06.000Z",
+          "data": "2026-12-24T06:41:17.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-          "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+          "titulo": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+          "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
           "fonte": "The Guardian",
-          "data": "2026-12-23T11:00:31.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Japan’s megabanks are betting billions on India’s credit boom",
-          "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-          "fonte": "CNBC",
-          "data": "2026-12-23T05:07:39.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
-          "fonte": "The Guardian",
-          "data": "2026-12-22T18:25:10.000Z",
+          "data": "2026-12-24T06:00:54.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Saudi Arabia wants peace with Israel. Is Israel willing to pay the price?",
-          "link": "https://thehill.com/opinion/international/6297913-trump-eisenkot-middle-east-peace/",
+          "titulo": "Did you know about these different 'Capitals' of Texas?",
+          "link": "https://thehill.com/homenews/state-watch/6301004-texas-legislature-approved-city-designations/",
           "fonte": "The Hill",
-          "data": "2026-12-23T15:30:00.000Z",
+          "data": "2026-12-24T13:35:11.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
-          "link": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
+          "titulo": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+          "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
           "fonte": "The Guardian",
-          "data": "2026-12-23T10:00:29.000Z",
+          "data": "2026-12-24T12:00:22.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Trump upended education in America. What can a new Congress do about it?",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-          "fonte": "NPR",
-          "data": "2026-12-23T10:00:00.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Why TV prices are beating inflation",
-          "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Chris Mason: How a chart about disposable income helps explain politics now",
+          "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-23T00:01:37.000Z",
+          "data": "2026-12-24T10:01:04.000Z",
+          "fontes": 1,
+          "tema": "negocios"
+        },
+        {
+          "titulo": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+          "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+          "fonte": "The Guardian",
+          "data": "2026-12-24T07:00:54.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "British PM Andy Burnham wants to abolish the House of Lords — but what exactly is the 700-year-old body, and can his plan work?",
-          "link": "https://theconversation.com/british-pm-andy-burnham-wants-to-abolish-the-house-of-lords-but-what-exactly-is-the-700-year-old-body-and-can-his-plan-work-299402",
-          "fonte": "The Conversation",
-          "data": "2026-12-22T21:18:57.000Z",
+          "titulo": "AI agents planned their 'wedding' — can we call them conscious?",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
+          "fonte": "NPR",
+          "data": "2026-12-23T23:12:34.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
         }
       ]
     }

@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-23T16:19:11.251Z",
+  "atualizadoEm": "2026-12-24T16:09:32.912Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Xbox Live sufre una caída global que impide a los usuarios iniciar sesión",
-          "link": "https://elpais.com/tecnologia/2026-12-22/xbox-live-sufre-una-caida-global-que-impide-a-los-usuarios-iniciar-sesion.html",
-          "fonte": "El País",
-          "data": "2026-12-22T16:12:32.000Z",
-          "fontes": 2
+          "titulo": "La psicología tiene claro por qué volvemos siempre a las mismas películas de Navidad y no es solo por la nostalgia",
+          "link": "https://www.xataka.com/investigacion/psicologia-tiene-claro-que-volvemos-siempre-a-mismas-peliculas-navidad-no-solo-nostalgia",
+          "fonte": "Xataka",
+          "data": "2026-12-24T16:00:31.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "¿Nothing rompe el mercado con un portátil y un plegable? La marca podría expandirse a nuevos productos",
-          "link": "https://hipertextual.com/mobile/nothing-podria-lanzar-su-propio-portatil-y-movil-plegable/",
+          "titulo": "SpaceX admite que frenó Starlink en Ucrania: supuestamente se estaban saltando las normas, pero Ucrania lo niega",
+          "link": "https://www.xataka.com/espacio/spacex-admite-que-freno-starlink-ucrania-supuestamente-se-estaban-saltando-normas-ucrania-niega",
+          "fonte": "Xataka",
+          "data": "2026-12-24T15:30:32.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+          "link": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
+          "fonte": "El País",
+          "data": "2026-12-24T13:06:22.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "¿A qué hora se estrena la serie de ‘Harry Potter’ en HBO?",
+          "link": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-la-serie-de-harry-potter-en-hbo/",
           "fonte": "Hipertextual",
-          "data": "2026-12-23T16:13:16.000Z",
+          "data": "2026-12-24T11:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Un camión eléctrico promete baterías de un millón de kilómetros. Es chino y ya ha recorrido 70.000 kilómetros por Europa",
-          "link": "https://www.xataka.com/movilidad/camion-electrico-promete-baterias-millon-kilometros-chino-ha-recorrido-70-000-kilometros-europa",
-          "fonte": "Xataka",
-          "data": "2026-12-23T16:00:28.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
-          "link": "https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html",
-          "fonte": "El País",
-          "data": "2026-12-23T15:37:35.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Dos investigadores han buscado grietas en los agentes de IA de Anthropic. Han encontrado al empleado con todas las llaves de la oficina",
-          "link": "https://www.xataka.com/robotica-e-ia/dos-investigadores-han-buscado-grietas-agentes-ia-anthropic-han-encontrado-al-empleado-todas-llaves-oficina",
-          "fonte": "Xataka",
-          "data": "2026-12-23T14:30:26.000Z",
+          "titulo": "‘Jumanji: Mundo abierto’ (★★½☆☆), un final de la saga repetitivo pero divertido",
+          "link": "https://hipertextual.com/cine-television/jumanji-mundo-abierto-critica/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-24T09:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Indra y Amper se alían para desarrollar el sistema contra drones de Defensa",
-          "link": "https://www.expansion.com/empresas/industria/2026/12/23/indra-amper-alian-desarrollar-sistema-drones-defensa.html",
+          "titulo": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
+          "link": "https://www.expansion.com/empresas/energia/2026/12/24/endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes.html",
           "fonte": "Expansión",
-          "data": "2026-12-23T16:01:12.000Z",
+          "data": "2026-12-24T13:52:08.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Las acciones donadas por Elon Musk y SpaceX a los niños estadounidenses podrían superar los 20.000 millones de dólares",
-          "link": "https://www.expansion.com/economia/financial-times/2026/12/23/acciones-donadas-elon-musk-spacex-ninos-estadounidenses-podrian-superar-20-000-millones-dolares.html",
-          "fonte": "Expansión",
-          "data": "2026-12-23T15:34:45.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El 83% de las grandes empresas españolas detecta más ciberataques con IA, pero solo el 17% ha adaptado sus defensas",
-          "link": "https://cincodias.elpais.com/companias/2026-12-23/el-83-de-las-grandes-empresas-espanolas-detecta-mas-ciberataques-con-ia-pero-solo-el-17-ha-adaptado-sus-defensas.html",
+          "titulo": "Endesa se suma a la lista de empresas ciberatacadas este diciembre",
+          "link": "https://elpais.com/economia/2026-12-24/endesa-se-suma-a-la-lista-de-empresas-ciberatacadas-este-diciembre.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-23T12:34:45.000Z",
+          "data": "2026-12-24T10:37:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Jensen Huang, CEO de Nvidia: “Vamos a construir una de las mayores empresas del mundo por ingresos”",
-          "link": "https://elpais.com/economia/2026-12-23/jensen-huang-ceo-de-nvidia-vamos-a-construir-una-de-las-mayores-empresas-del-mundo-por-ingresos.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-23T08:53:19.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Santander inicia la opa por el 10% que no controla de su filial en Brasil",
-          "link": "https://www.expansion.com/empresas/banca/2026/12/23/santander-inicia-opa-10-controla-filial-brasil.html",
+          "titulo": "Mercadona modifica el horario de sus supermercados en Nochebuena en toda España",
+          "link": "https://www.expansion.com/empresas/distribucion/2026/12/24/mercadona-modifica-horario-supermercados-nochebuena-toda-espana.html",
           "fonte": "Expansión",
-          "data": "2026-12-23T14:35:45.000Z",
+          "data": "2026-12-24T06:26:21.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Sumar exige a la Audiencia que le entregue la información sobre los beneficios de la banca por la facilidad de depósito",
+          "link": "https://cincodias.elpais.com/companias/2026-12-24/sumar-exige-a-la-audiencia-que-le-entregue-la-informacion-sobre-los-beneficios-de-la-banca-por-la-facilidad-de-deposito.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-24T04:15:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Pontegadea acelera su actividad con 4.500 millones en operaciones",
+          "link": "https://www.expansion.com/inmobiliario/2026/12/24/pontegadea-acelera-actividad-4-500-millones-operaciones.html",
+          "fonte": "Expansión",
+          "data": "2026-12-24T00:39:34.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
-          "link": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-23T15:47:53.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
-          "link": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-23T12:24:29.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "La Mesa del Congreso cesa al letrado mayor que nombró Armengol y allanó la ley de amnistía",
-          "link": "https://www.abc.es/espana/mesa-congreso-cesa-letrado-mayor-nombro-armengol-20261223163914-nt.html",
+          "titulo": "Álvarez de Toledo traslada su apoyo al presidente del Parlamento de Ucrania y asegura que viajará al país cuanto antes",
+          "link": "https://www.abc.es/espana/alvarez-toledo-traslada-apoyo-presidente-parlamento-ucrania-20261224135127-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-23T16:06:17.000Z",
+          "data": "2026-12-24T12:52:01.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Constitución de las Cortes y formación del nuevo Congreso y Senado, en directo: últimas noticias del inicio de la XVI Legislatura hoy",
-          "link": "https://www.abc.es/espana/constitucion-cortes-formacion-nuevo-congreso-senado-directo-20261223091839-di.html",
-          "fonte": "ABC",
-          "data": "2026-12-23T16:01:15.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
-          "link": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+          "titulo": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+          "link": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
           "fonte": "El País",
-          "data": "2026-12-23T12:34:03.000Z",
+          "data": "2026-12-24T11:46:06.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Finaliza la extracción de las 7.000 toneladas de carburante del buque naufragado en Ibiza",
+          "link": "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html",
+          "fonte": "El País",
+          "data": "2026-12-24T10:28:17.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Álvarez de Toledo promete un giro radical frente a la etapa de Armengol en la Presidencia del Congreso",
+          "link": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-23T22:59:50.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
+          "link": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-23T20:32:11.000Z",
           "fontes": 2
         }
       ]
@@ -125,6 +125,13 @@
     {
       "id": "economia",
       "itens": [
+        {
+          "titulo": "Reino Unido no deja de pasar factura a Telefónica",
+          "link": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html",
+          "fonte": "El País",
+          "data": "2026-12-24T04:15:00.000Z",
+          "fontes": 2
+        },
         {
           "titulo": "CCOO denuncia a Glovo, Uber Eats y sus flotas ante la Inspección por posibles obstrucciones al derecho de huelga",
           "link": "https://www.eldiario.es/economia/ccoo-denuncia-glovo-uber-eats-flotas-inspeccion-posibles-obstrucciones-derecho-huelga_1_13755822.html",
@@ -147,18 +154,11 @@
           "fontes": 2
         },
         {
-          "titulo": "Bruselas descuenta 1.555 millones de euros del último pago del plan de recuperación a España",
-          "link": "https://elpais.com/economia/2026-12-22/bruselas-descuenta-1555-millones-de-euros-del-ultimo-pago-del-plan-de-recuperacion-a-espana.html",
+          "titulo": "El BOE activa los últimos decretos de protección social",
+          "link": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
           "fonte": "El País",
-          "data": "2026-12-22T15:35:47.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "No hay agujero fiscal en España",
-          "link": "https://www.eldiario.es/economia/no-hay-agujero-fiscal-espana_129_13754236.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-22T20:30:25.000Z",
-          "fontes": 2
+          "data": "2026-12-24T11:02:59.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
+          "titulo": "Expojove en Valencia: cómo llegar en transporte público y hasta cuándo abre la feria navideña",
+          "link": "https://www.abc.es/espana/comunidad-valenciana/expojove-valencia-llegar-transporte-publico-abre-feria-20261224143759-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-24T13:38:55.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+          "link": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC Mundo",
+          "data": "2026-12-24T04:43:24.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Filtrado el próximo superventas de Motorola con diseño renovado: así es el Moto G88",
+          "link": "https://hipertextual.com/mobile/filtrado-el-moto-g88-el-proximo-superventas-de-motorola/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-23T17:47:59.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "El monitor MSI Pro MAX 241PHW E14 estrena un precio mucho más atractivo justo antes de acabar el año",
+          "link": "https://muyinteresante.okdiario.com/bazar/el-monitor-msi-pro-max-241phw-e14-estrena-un-precio-mucho-mas-atractivo-justo-antes-de-acabar-el-ano.html",
+          "fonte": "Muy Interesante",
+          "data": "2026-12-23T17:15:00.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
           "titulo": "El milagro que nadie esperaba: cómo Clint Eastwood pasó del cine de serie B a clásicos aclamados por la crítica",
           "link": "https://www.xataka.com/cine-y-tv/milagro-que-nadie-esperaba-como-clint-eastwood-paso-cine-serie-b-a-clasicos-aclamados-critica",
           "fonte": "Xataka",
           "data": "2026-12-23T13:00:31.000Z",
           "fontes": 1,
           "tema": "tecnologia"
-        },
-        {
-          "titulo": "¿A qué hora se estrena ‘Emily en París’ temporada 6?",
-          "link": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-emily-en-paris-temporada-6/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-23T11:00:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Cómo jugar a Amazon Luna en tu tele: qué marcas tienen app y qué hacer si la tuya no",
-          "link": "https://www.xataka.com/videojuegos/como-jugar-a-amazon-luna-tu-tele-que-marcas-tienen-app-que-hacer-tuya-no",
-          "fonte": "Xataka",
-          "data": "2026-12-23T09:01:16.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Ley de atención a la clientela: ¿están las empresas realmente preparadas?",
-          "link": "https://cincodias.elpais.com/legal/2026-12-23/ley-de-atencion-a-la-clientela-estan-las-empresas-realmente-preparadas.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-23T07:30:00.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?",
-          "link": "https://elpais.com/espana/2026-12-23/espana-en-350-escanos-cuanto-se-parece-el-nuevo-congreso-al-pais-que-representa.html",
-          "fonte": "El País",
-          "data": "2026-12-23T04:40:00.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
         }
       ]
     }
