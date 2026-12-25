@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-24T16:09:32.912Z",
+  "atualizadoEm": "2026-12-25T16:15:32.410Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "La psicología tiene claro por qué volvemos siempre a las mismas películas de Navidad y no es solo por la nostalgia",
-          "link": "https://www.xataka.com/investigacion/psicologia-tiene-claro-que-volvemos-siempre-a-mismas-peliculas-navidad-no-solo-nostalgia",
+          "titulo": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
+          "link": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
           "fonte": "Xataka",
-          "data": "2026-12-24T16:00:31.000Z",
+          "data": "2026-12-24T16:44:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "\"Estábamos abocados al cierre\": las mercerías y ferreterías que han sobrevivido gracias a 700.000 seguidores en Instagram",
+          "link": "https://www.xataka.com/magnet/estabamos-abocados-al-cierre-mercerias-ferreterias-que-han-sobrevivido-gracias-a-700-000-seguidores-instagram",
+          "fonte": "Xataka",
+          "data": "2026-12-25T16:00:26.000Z",
           "fontes": 1
         },
         {
-          "titulo": "SpaceX admite que frenó Starlink en Ucrania: supuestamente se estaban saltando las normas, pero Ucrania lo niega",
-          "link": "https://www.xataka.com/espacio/spacex-admite-que-freno-starlink-ucrania-supuestamente-se-estaban-saltando-normas-ucrania-niega",
-          "fonte": "Xataka",
-          "data": "2026-12-24T15:30:32.000Z",
+          "titulo": "‘Harry Potter y la Piedra Filosofal’ (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
+          "link": "https://hipertextual.com/cine-television/serie-harry-potter-y-la-piedra-filosofal-critica/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-25T13:00:39.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
-          "link": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
+          "titulo": "Dwayne Johnson confirma el final de ‘Jumanji’: «Pedí que que cortaran a Kevin Hart de la peli»",
+          "link": "https://hipertextual.com/cine-television/dwayne-johnson-confirma-el-final-de-jumanji-pedi-que-que-cortaran-a-kevin-hart-de-la-peli/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-25T09:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+          "link": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
           "fonte": "El País",
-          "data": "2026-12-24T13:06:22.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "¿A qué hora se estrena la serie de ‘Harry Potter’ en HBO?",
-          "link": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-la-serie-de-harry-potter-en-hbo/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-24T11:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "‘Jumanji: Mundo abierto’ (★★½☆☆), un final de la saga repetitivo pero divertido",
-          "link": "https://hipertextual.com/cine-television/jumanji-mundo-abierto-critica/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-24T09:00:00.000Z",
+          "data": "2026-12-25T04:30:01.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
-          "link": "https://www.expansion.com/empresas/energia/2026/12/24/endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes.html",
-          "fonte": "Expansión",
-          "data": "2026-12-24T13:52:08.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Endesa se suma a la lista de empresas ciberatacadas este diciembre",
-          "link": "https://elpais.com/economia/2026-12-24/endesa-se-suma-a-la-lista-de-empresas-ciberatacadas-este-diciembre.html",
+          "titulo": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
+          "link": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-24T10:37:50.000Z",
+          "data": "2026-12-25T11:05:43.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Mercadona modifica el horario de sus supermercados en Nochebuena en toda España",
-          "link": "https://www.expansion.com/empresas/distribucion/2026/12/24/mercadona-modifica-horario-supermercados-nochebuena-toda-espana.html",
+          "titulo": "Por qué vender mucho en Navidad no garantiza a las empresas un buen arranque de año",
+          "link": "https://www.expansion.com/empresas/distribucion/2026/12/25/vender-navidad-garantiza-empresas-buen-arranque-ano.html",
           "fonte": "Expansión",
-          "data": "2026-12-24T06:26:21.000Z",
+          "data": "2026-12-25T09:54:24.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Sumar exige a la Audiencia que le entregue la información sobre los beneficios de la banca por la facilidad de depósito",
-          "link": "https://cincodias.elpais.com/companias/2026-12-24/sumar-exige-a-la-audiencia-que-le-entregue-la-informacion-sobre-los-beneficios-de-la-banca-por-la-facilidad-de-deposito.html",
+          "titulo": "Grupo El Portal: cestas mañas hacia la tercera generación",
+          "link": "https://www.expansion.com/empresas/distribucion/2026/12/25/grupo-portal-cestas-manas-tercera-generacion.html",
+          "fonte": "Expansión",
+          "data": "2026-12-25T09:16:36.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El mundo no cierra en Navidad (y eso tiene consecuencias en las empresas)",
+          "link": "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-24T04:15:00.000Z",
+          "data": "2026-12-25T04:30:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Pontegadea acelera su actividad con 4.500 millones en operaciones",
-          "link": "https://www.expansion.com/inmobiliario/2026/12/24/pontegadea-acelera-actividad-4-500-millones-operaciones.html",
-          "fonte": "Expansión",
-          "data": "2026-12-24T00:39:34.000Z",
+          "titulo": "La competencia de los coches eléctricos chinos alcanza también a las marcas de alta gama",
+          "link": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-25T04:15:00.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Álvarez de Toledo traslada su apoyo al presidente del Parlamento de Ucrania y asegura que viajará al país cuanto antes",
-          "link": "https://www.abc.es/espana/alvarez-toledo-traslada-apoyo-presidente-parlamento-ucrania-20261224135127-nt.html",
+          "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
+          "link": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
+          "fonte": "El País",
+          "data": "2026-12-25T14:37:56.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+          "link": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-24T11:11:49.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Córdoba registra 316 incidencias durante la Nochebuena y la madrugada de Navidad",
+          "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-registra-316-incidencias-nochebuena-madrugada-navidad-20261225164645-nts.html",
           "fonte": "ABC",
-          "data": "2026-12-24T12:52:01.000Z",
-          "fontes": 2
+          "data": "2026-12-25T15:46:45.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
-          "link": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
-          "fonte": "El País",
-          "data": "2026-12-24T11:46:06.000Z",
-          "fontes": 2
+          "titulo": "Guadalajara acoge este domingo la gran Gala del Voleibol Español",
+          "link": "https://www.abc.es/espana/castilla-la-mancha/guadalajara-acoge-domingo-gran-gala-voleibol-espanol-20261225164437-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-25T15:44:37.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "Finaliza la extracción de las 7.000 toneladas de carburante del buque naufragado en Ibiza",
-          "link": "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html",
-          "fonte": "El País",
-          "data": "2026-12-24T10:28:17.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Álvarez de Toledo promete un giro radical frente a la etapa de Armengol en la Presidencia del Congreso",
-          "link": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html",
+          "titulo": "Dos mujeres intoxicadas por monóxido de carbono en Nochebuena en una vivienda de Ávila",
+          "link": "https://www.elmundo.es/espana/2026/12/25/6b2e5256e85ece4a268b456d.html",
           "fonte": "El Mundo",
-          "data": "2026-12-23T22:59:50.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
-          "link": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-23T20:32:11.000Z",
-          "fontes": 2
+          "data": "2026-12-25T11:24:08.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Reino Unido no deja de pasar factura a Telefónica",
-          "link": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html",
+          "titulo": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
+          "link": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
           "fonte": "El País",
-          "data": "2026-12-24T04:15:00.000Z",
-          "fontes": 2
+          "data": "2026-12-25T10:17:37.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "CCOO denuncia a Glovo, Uber Eats y sus flotas ante la Inspección por posibles obstrucciones al derecho de huelga",
-          "link": "https://www.eldiario.es/economia/ccoo-denuncia-glovo-uber-eats-flotas-inspeccion-posibles-obstrucciones-derecho-huelga_1_13755822.html",
+          "titulo": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
+          "link": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
+          "fonte": "El País",
+          "data": "2026-12-25T04:45:01.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Nissan se dispara un 12,7% en la bolsa de Tokio ante sus posibles alianzas con Toyota y Honda",
+          "link": "https://www.eldiario.es/economia/nissan-dispara-12-7-bolsa-tokio-posibles-alianzas-toyota-honda_1_13757621.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-23T11:28:18.000Z",
-          "fontes": 2
+          "data": "2026-12-24T08:28:30.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "La huelga del 11N por la vivienda alcanzó la mitad de seguimiento que los grandes paros de 2012",
-          "link": "https://www.eldiario.es/economia/huelga-11n-vivienda-alcanzo-mitad-seguimiento-grandes-paros-2012_1_13755206.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-23T10:42:07.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
-          "link": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+          "titulo": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
+          "link": "https://cincodias.elpais.com/companias/2026-12-25/las-telecos-se-convierten-en-bazares-de-dispositivos-para-buscar-ingresos-extra.html",
           "fonte": "El País",
-          "data": "2026-12-23T09:30:18.000Z",
-          "fontes": 2
+          "data": "2026-12-25T04:45:01.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "El BOE activa los últimos decretos de protección social",
-          "link": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
+          "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
+          "link": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
           "fonte": "El País",
-          "data": "2026-12-24T11:02:59.000Z",
+          "data": "2026-12-25T04:45:01.000Z",
           "fontes": 1
         }
       ]
@@ -166,12 +166,20 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Expojove en Valencia: cómo llegar en transporte público y hasta cuándo abre la feria navideña",
-          "link": "https://www.abc.es/espana/comunidad-valenciana/expojove-valencia-llegar-transporte-publico-abre-feria-20261224143759-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-24T13:38:55.000Z",
+          "titulo": "El origen de los árboles de Navidad con luces: una campaña de marketing de 1882 para meter la electricidad en los hogares",
+          "link": "https://www.xataka.com/magnet/origen-arboles-navidad-luces-campana-marketing-1882-para-meter-electricidad-hogares",
+          "fonte": "Xataka",
+          "data": "2026-12-25T09:00:27.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "¿A qué hora se estrena la serie de ‘Harry Potter’ en HBO?",
+          "link": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-la-serie-de-harry-potter-en-hbo/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-24T11:00:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
         },
         {
           "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
@@ -196,14 +204,6 @@
           "data": "2026-12-23T17:15:00.000Z",
           "fontes": 1,
           "tema": "economia"
-        },
-        {
-          "titulo": "El milagro que nadie esperaba: cómo Clint Eastwood pasó del cine de serie B a clásicos aclamados por la crítica",
-          "link": "https://www.xataka.com/cine-y-tv/milagro-que-nadie-esperaba-como-clint-eastwood-paso-cine-serie-b-a-clasicos-aclamados-critica",
-          "fonte": "Xataka",
-          "data": "2026-12-23T13:00:31.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
         }
       ]
     }

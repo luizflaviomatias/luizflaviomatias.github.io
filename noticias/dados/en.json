@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-24T16:09:32.912Z",
+  "atualizadoEm": "2026-12-25T16:15:32.410Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-          "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-          "fonte": "The Guardian",
-          "data": "2026-12-24T14:01:14.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "40 video games you may have missed in 2026",
-          "link": "https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026",
-          "fonte": "The Guardian",
-          "data": "2026-12-24T10:00:04.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-          "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-24T15:00:23.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Sale of Meta smart glasses banned in Netherlands",
+          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-24T12:52:12.000Z",
+          "data": "2026-12-24T16:40:54.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+          "fonte": "The Guardian",
+          "data": "2026-12-25T15:10:36.000Z",
           "fontes": 1
         },
         {
-          "titulo": "We made some big predictions for 2026 in spaceflight. How did we do?",
-          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+          "titulo": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-25T14:01:20.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Floating drones use UV light to clear US lakes of dangerous algae",
+          "link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+          "fonte": "The Guardian",
+          "data": "2026-12-25T12:00:53.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
           "fonte": "Ars Technica",
-          "data": "2026-12-24T12:00:10.000Z",
+          "data": "2026-12-25T11:00:28.000Z",
           "fontes": 1
         }
       ]
@@ -53,10 +53,17 @@
           "fontes": 2
         },
         {
-          "titulo": "Council seeks to reassure people over bank details request",
-          "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+          "titulo": "How AI companies can avoid paying their fair share",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+          "fonte": "NPR",
+          "data": "2026-12-25T12:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+          "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-24T15:44:29.000Z",
+          "data": "2026-12-25T08:19:46.000Z",
           "fontes": 1
         },
         {
@@ -67,17 +74,10 @@
           "fontes": 1
         },
         {
-          "titulo": "Did your holiday flight get delayed or canceled? Here's what to do first",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-          "fonte": "NPR",
-          "data": "2026-12-23T09:40:59.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Christmas shows 'our fears can be met with hope beyond measure'",
+          "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-24T15:28:06.000Z",
+          "data": "2026-12-25T07:52:16.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "UAE official ditches stake in Trump family crypto company: Report",
-          "link": "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/",
-          "fonte": "The Hill",
-          "data": "2026-12-24T15:30:19.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "U.S. and China agree to extend their trade truce for 6 months",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "titulo": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
           "fonte": "NPR",
-          "data": "2026-12-24T06:33:05.000Z",
+          "data": "2026-12-25T10:56:42.000Z",
           "fontes": 2
         },
         {
-          "titulo": "New rule must not be allowed to strip patients' control of their healthcare data",
-          "link": "https://thehill.com/opinion/healthcare/6286635-care-coordination-rule-patient-privacy/",
+          "titulo": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+          "link": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
           "fonte": "The Hill",
-          "data": "2026-12-24T16:00:00.000Z",
+          "data": "2026-12-25T16:10:02.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Poll: Americans are all over the place on who should run in 2028",
-          "link": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
+          "titulo": "Washington eased its arms rules and left out the engine Germany wants to replace",
+          "link": "https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/",
+          "fonte": "The Hill",
+          "data": "2026-12-25T16:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
+          "link": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-25T14:57:39.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Forget the donor calls. The big 2028 conversations are happening at home.",
+          "link": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079",
           "fonte": "Politico",
-          "data": "2026-12-24T11:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-          "fonte": "NPR",
-          "data": "2026-12-24T10:00:00.000Z",
+          "data": "2026-12-25T14:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,18 +166,18 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Did you know about these different 'Capitals' of Texas?",
-          "link": "https://thehill.com/homenews/state-watch/6301004-texas-legislature-approved-city-designations/",
-          "fonte": "The Hill",
-          "data": "2026-12-24T13:35:11.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
           "titulo": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
           "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
           "fonte": "The Guardian",
           "data": "2026-12-24T12:00:22.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "We made some big predictions for 2026 in spaceflight. How did we do?",
+          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-24T12:00:10.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },

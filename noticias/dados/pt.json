@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-24T16:09:32.912Z",
+  "atualizadoEm": "2026-12-25T16:15:32.410Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "7 consoles temáticos de Zelda mais bonitos",
-          "link": "https://canaltech.com.br/games/consoles-tematicos-zelda-mais-bonitos/",
+          "titulo": "8 conquistas mais difíceis dos games",
+          "link": "https://canaltech.com.br/games/conquistas-mais-dificeis-dos-videogames/",
           "fonte": "Canaltech",
-          "data": "2026-12-24T16:00:00.000Z",
+          "data": "2026-12-25T16:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Posso dirigir com o porta-malas aberto? Veja o que diz a lei",
-          "link": "https://canaltech.com.br/carros/posso-dirigir-com-o-porta-malas-aberto-veja-o-que-diz-a-lei/",
-          "fonte": "Canaltech",
-          "data": "2026-12-24T15:04:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Ar-condicionado com IA já é mais buscado que modelo com Alexa",
-          "link": "https://tecnoblog.net/noticias/ar-condicionado-com-ia-ja-e-mais-buscado-que-modelo-com-alexa/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-24T14:50:31.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "WhatsApp começa a adotar criptografia pós-quântica",
-          "link": "https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-24T14:25:54.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Por que um jogo de lançamento custa R$ 450 no Brasil?",
-          "link": "https://olhardigital.com.br/2026/12/24/games-e-consoles/por-que-jogos-lancamento-custam-450-reais-brasil/",
+          "titulo": "Onda de calor põe 16 estados e DF em alerta vermelho até dia 28",
+          "link": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/onda-de-calor-poe-16-estados-e-df-em-alerta-vermelho-ate-dia-28/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-24T14:00:00.000Z",
+          "data": "2026-12-25T15:15:16.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "10 lançamentos de carros que marcaram o ano de 2026",
+          "link": "https://canaltech.com.br/carros/10-lancamentos-de-carros-que-marcaram-o-ano-de-2026/",
+          "fonte": "Canaltech",
+          "data": "2026-12-25T15:03:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Apple supera rivais em ano turbulento mantendo gastos mínimos em IA",
+          "link": "https://olhardigital.com.br/2026/12/25/pro/apple-supera-rivais-em-ano-turbulento-mantendo-gastos-minimos-em-ia/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-25T14:49:05.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
+          "link": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-25T13:26:00.000Z",
           "fontes": 1
         }
       ]
@@ -45,6 +45,27 @@
     {
       "id": "negocios",
       "itens": [
+        {
+          "titulo": "Itaú renova patrocínio do Tiny Desk Brasil, que terá 30 episódios em 2027",
+          "link": "https://exame.com/marketing/itau-renova-patrocinio-do-tiny-desk-brasil-que-tera-30-episodios-em-2027/",
+          "fonte": "Exame",
+          "data": "2026-12-25T10:46:04.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "O que acontece quando saúde, educação e território trabalham juntos",
+          "link": "https://exame.com/esg/o-que-acontece-quando-saude-educacao-e-territorio-trabalham-juntos/",
+          "fonte": "Exame",
+          "data": "2026-12-25T10:00:57.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Superlógica traz novo Diretor de Relacionamento",
+          "link": "https://startups.com.br/danca-das-cadeiras/superlogica-traz-novo-diretor-de-relacionamento/",
+          "fonte": "Startups",
+          "data": "2026-12-24T18:00:00.000Z",
+          "fontes": 1
+        },
         {
           "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
           "link": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/",
@@ -58,27 +79,6 @@
           "fonte": "Agência Sebrae",
           "data": "2026-12-24T13:10:31.000Z",
           "fontes": 1
-        },
-        {
-          "titulo": "Força de vontade faz você começar, não continuar: o que um burnout em Hong Kong ensina sobre metas",
-          "link": "https://exame.com/carreira/forca-de-vontade-faz-voce-comecar-nao-continuar-o-que-um-burnout-em-hong-kong-ensina-sobre-metas/",
-          "fonte": "Exame",
-          "data": "2026-12-24T11:12:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Nem todo erro merece castigo. O CEO do Atlanta Hawks explica quais valem a pena cometer",
-          "link": "https://exame.com/carreira/nem-todo-erro-merece-castigo-o-ceo-do-atlanta-hawks-explica-quais-valem-a-pena-cometer/",
-          "fonte": "Exame",
-          "data": "2026-12-24T11:06:07.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Azul, Gol e Latam ganham fôlego no crédito e no imposto, mas devem enfrentar turbulências em 2027",
-          "link": "https://neofeed.com.br/negocios/azul-gol-e-latam-ganham-folego-no-credito-e-no-imposto-mas-devem-enfrentar-turbulencias-em-2027/",
-          "fonte": "NeoFeed",
-          "data": "2026-12-23T20:04:06.000Z",
-          "fontes": 1
         }
       ]
     },
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Lula assina indulto de Natal que exclui crimes contra a democracia",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-23T20:39:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-23T20:19:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Futuro ministro quer reformular comunicação do Itamaraty e dar declarações periódicas sobre temas relevantes",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/24/futuro-ministro-quer-reformular-comunicacao-do-itamaraty-e-dar-declaracoes-periodicas-sobre-temas-relevantes.ghtml",
+          "titulo": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
           "fonte": "g1",
-          "data": "2026-12-24T03:00:00.000Z",
+          "data": "2026-12-25T15:29:44.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/24/lula-ja-anunciou-18-ministros-do-proximo-governo-veja-nomes-confirmados-pelo-presidente.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-24T03:00:00.000Z",
+          "titulo": "GDF cria estatal para administrar reestruturação do BRB",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-25T15:01:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Comissão aprova criação de sistema nacional para mapear violência contra mulheres com deficiência",
-          "link": "https://www.camara.leg.br/noticias/1332465-comissao-aprova-criacao-de-sistema-nacional-para-mapear-violencia-contra-mulheres-com-deficiencia",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-23T20:22:00.000Z",
+          "titulo": "Criação de bancada cristã na Câmara pode mudar propósito de instrumento criado para ampliar representação de minorias",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/25/criacao-de-bancada-crista-na-camara-pode-mudar-proposito-de-instrumento-criado-para-ampliar-representacao-de-minorias.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-25T05:00:01.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-25T00:25:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-fala-em-enfrentar-faccoes-fila-de-espera-do-sus-e-custo-de-vida-ainda-alto.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-24T23:30:56.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Governo brasileiro repudia declarações dos EUA contra Cuba",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
+          "titulo": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
           "fonte": "Agência Brasil",
-          "data": "2026-12-24T15:17:00.000Z",
+          "data": "2026-12-25T15:26:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Zelenski quer prolongar trégua de Natal, mas Rússia resiste",
-          "link": "https://www.dw.com/pt-br/zelenski-quer-prolongar-trégua-de-natal-mas-rússia-resiste/a-80292540?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Ataque hacker pode ter exposto dados de 860 mil na Coreia do Sul",
+          "link": "https://www.dw.com/pt-br/ataque-hacker-pode-ter-exposto-dados-de-860-mil-na-coreia-do-sul/a-80295665?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-24T13:33:00.000Z",
+          "data": "2026-12-25T11:58:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "ONU marca Dia Internacional contra o Crime Cibernético",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855246",
-          "fonte": "ONU News",
-          "data": "2026-12-24T12:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
-          "fonte": "ONU News",
-          "data": "2026-12-24T12:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Finlândia abate objeto voador proveniente da Rússia",
-          "link": "https://www.dw.com/pt-br/finlândia-abate-objeto-voador-proveniente-da-rússia/a-80289957?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Ultradireita no poder na Alemanha: sociedade civil se mobiliza",
+          "link": "https://www.dw.com/pt-br/ultradireita-no-poder-na-alemanha-sociedade-civil-se-mobiliza/a-80295126?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-23T21:03:00.000Z",
+          "data": "2026-12-25T11:12:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Por que as tensões entre EUA e Cuba estão crescendo agora?",
+          "link": "https://www.bbc.com/portuguese/articles/cwdrrjvp5j4xo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-24T18:21:11.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
+          "link": "https://www.bbc.com/portuguese/articles/c63rrx17jy43o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-24T17:05:54.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-24T00:56:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-23T23:13:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Celina Leão: empresa para socorrer BRB será criada por decreto até fim de dezembro",
-          "link": "https://www.infomoney.com.br/mercados/celina-leao-empresa-para-socorrer-brb-sera-criada-por-decreto-ate-fim-de-dezembro/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-24T16:07:18.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Bolsas norte-americanas sobem após extensão da trégua comercial entre EUA e China",
-          "link": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-24T16:04:06.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
+          "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
           "fonte": "g1",
-          "data": "2026-12-24T15:52:38.000Z",
+          "data": "2026-12-25T03:00:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Day trade: dominar a técnica basta? O que levou 200 traders ao Código Mental",
+          "link": "https://www.infomoney.com.br/mercados/day-trade-mentalidade-traders-nelson-lee-imersao-codigo-mental/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-25T15:50:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição",
+          "link": "https://www.infomoney.com.br/mercados/expert-trader-xp-2027-destaques-edicao-2026/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-25T14:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-25T13:19:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Mutilados, dopados e vendidos por até R$ 50 mil: o que acontece com os galos de rinha depois do resgate",
+          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/25/galos-rinha.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-25T10:35:57.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "O que é plus addressing? Entenda como funcionam e aprenda a usar os apelidos do Gmail",
-          "link": "https://canaltech.com.br/internet-e-redes-sociais/gmail-o-que-e-plus-addressing-como-funciona/",
-          "fonte": "Canaltech",
-          "data": "2026-12-24T13:00:00.000Z",
+          "titulo": "Por que é tão difícil para quem não é coreano ou chinês vencer o Mundial de LoL?",
+          "link": "https://olhardigital.com.br/2026/12/25/games-e-consoles/mundial-lol-hegemonia-coreia-do-sul-china-brasil/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-25T14:00:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Quem é Jorge Messias, advogado-geral da União de Lula em 2027",
-          "link": "https://www.nexojornal.com.br/expresso/2026/12/23/quem-e-jorge-messias-advogado-geral-da-uniao-lula",
-          "fonte": "Nexo",
-          "data": "2026-12-24T00:17:04.000Z",
+          "titulo": "Suspender ou hibernar no Windows 11: entenda a diferença e quando usar cada modo",
+          "link": "https://canaltech.com.br/software/windows-11-suspender-ou-hibernar-entenda-diferenca-quando-usar/",
+          "fonte": "Canaltech",
+          "data": "2026-12-25T13:00:00.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "Quem é Vinícius Carvalho, ministro da CGU em 2027",
-          "link": "https://www.nexojornal.com.br/expresso/2026/12/23/quem-e-vinicius-carvalho-ministro-da-cgu-lula",
-          "fonte": "Nexo",
-          "data": "2026-12-24T00:14:20.000Z",
+          "titulo": "O que é Vision AI Companion?",
+          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/",
+          "fonte": "Canaltech",
+          "data": "2026-12-24T21:00:03.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "Tudo que sabemos sobre o coronavírus MERS detectado na China",
-          "link": "https://super.abril.com.br/saude/tudo-que-sabemos-sobre-o-coronavirus-mers-detectado-na-china/",
-          "fonte": "Superinteressante",
-          "data": "2026-12-23T21:00:41.000Z",
+          "titulo": "Como os EUA aumentam a pressão militar sobre Cuba",
+          "link": "https://www.nexojornal.com.br/expresso/2026/12/24/trump-eua-pressao-militar-invasao-cuba",
+          "fonte": "Nexo",
+          "data": "2026-12-24T20:18:37.000Z",
           "fontes": 1,
           "tema": "politica-internacional"
         },
         {
-          "titulo": "Quais carros a Renault vai lançar no Brasil em 2027?",
-          "link": "https://canaltech.com.br/carros/quais-carros-a-renault-vai-lancar-no-brasil-em-2027/",
-          "fonte": "Canaltech",
-          "data": "2026-12-23T20:02:00.000Z",
+          "titulo": "Reeleição de Lula. Guerra no Irã. Como foi o ano de 2026",
+          "link": "https://www.nexojornal.com.br/podcast/2026/12/24/retrospectiva-2026-lula-guerra-ira-como-foi-2026",
+          "fonte": "Nexo",
+          "data": "2026-12-24T19:30:04.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "politica-nacional"
         }
       ]
     }
