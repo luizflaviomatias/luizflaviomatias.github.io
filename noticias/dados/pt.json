@@ -1,36 +1,29 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-25T16:15:32.410Z",
+  "atualizadoEm": "2026-12-26T15:31:51.268Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "8 conquistas mais difíceis dos games",
-          "link": "https://canaltech.com.br/games/conquistas-mais-dificeis-dos-videogames/",
+          "titulo": "7 carros híbridos lançados em 2026 que conquistaram o Brasil",
+          "link": "https://canaltech.com.br/carros/7-carros-hibridos-lancados-em-2026-que-conquistaram-o-brasil/",
           "fonte": "Canaltech",
-          "data": "2026-12-25T16:00:00.000Z",
+          "data": "2026-12-26T15:01:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Onda de calor põe 16 estados e DF em alerta vermelho até dia 28",
-          "link": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/onda-de-calor-poe-16-estados-e-df-em-alerta-vermelho-ate-dia-28/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-25T15:15:16.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "10 lançamentos de carros que marcaram o ano de 2026",
-          "link": "https://canaltech.com.br/carros/10-lancamentos-de-carros-que-marcaram-o-ano-de-2026/",
+          "titulo": "Quanto tempo dura um SSD?",
+          "link": "https://canaltech.com.br/hardware/quanto-tempo-dura-um-ssd/",
           "fonte": "Canaltech",
-          "data": "2026-12-25T15:03:00.000Z",
+          "data": "2026-12-26T14:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Apple supera rivais em ano turbulento mantendo gastos mínimos em IA",
-          "link": "https://olhardigital.com.br/2026/12/25/pro/apple-supera-rivais-em-ano-turbulento-mantendo-gastos-minimos-em-ia/",
+          "titulo": "Calor extremo bate recordes em 291 cidades brasileiras durante o Natal",
+          "link": "https://olhardigital.com.br/2026/12/26/ciencia-e-espaco/calor-extremo-bate-recordes-em-291-cidades-brasileiras-durante-o-natal/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-25T14:49:05.000Z",
+          "data": "2026-12-26T13:49:41.000Z",
           "fontes": 1
         },
         {
@@ -39,6 +32,13 @@
           "fonte": "Tecnoblog",
           "data": "2026-12-25T13:26:00.000Z",
           "fontes": 1
+        },
+        {
+          "titulo": "Países Baixos proíbem venda de óculos inteligentes da Meta",
+          "link": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-25T13:09:00.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -46,17 +46,17 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Itaú renova patrocínio do Tiny Desk Brasil, que terá 30 episódios em 2027",
-          "link": "https://exame.com/marketing/itau-renova-patrocinio-do-tiny-desk-brasil-que-tera-30-episodios-em-2027/",
+          "titulo": "Marca de salgadinhos paulista produz 700 toneladas por mês, desafia gigantes e cresce 50%",
+          "link": "https://exame.com/negocios/marca-de-salgadinhos-paulista-produz-700-toneladas-por-mes-desafia-gigantes-e-cresce-50/",
           "fonte": "Exame",
-          "data": "2026-12-25T10:46:04.000Z",
+          "data": "2026-12-26T09:17:53.000Z",
           "fontes": 1
         },
         {
-          "titulo": "O que acontece quando saúde, educação e território trabalham juntos",
-          "link": "https://exame.com/esg/o-que-acontece-quando-saude-educacao-e-territorio-trabalham-juntos/",
+          "titulo": "Com R$ 100 milhões, empresa brasileira de tecnologia faz de Miami sua base global",
+          "link": "https://exame.com/negocios/com-r-100-milhoes-empresa-brasileira-de-tecnologia-faz-de-miami-sua-base-global/",
           "fonte": "Exame",
-          "data": "2026-12-25T10:00:57.000Z",
+          "data": "2026-12-26T09:00:38.000Z",
           "fontes": 1
         },
         {
@@ -86,10 +86,17 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
+          "titulo": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml",
           "fonte": "g1",
-          "data": "2026-12-25T15:29:44.000Z",
+          "data": "2026-12-26T14:27:49.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Datafolha: 40% consideram ruim ou péssimo o trabalho dos ministros do STF",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/26/datafolha-avaliacao-ministros-stf.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-26T11:21:14.000Z",
           "fontes": 1
         },
         {
@@ -100,24 +107,17 @@
           "fontes": 1
         },
         {
-          "titulo": "Criação de bancada cristã na Câmara pode mudar propósito de instrumento criado para ampliar representação de minorias",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/25/criacao-de-bancada-crista-na-camara-pode-mudar-proposito-de-instrumento-criado-para-ampliar-representacao-de-minorias.ghtml",
+          "titulo": "Novas escolhas de Lula podem ampliar espaço do PT no primeiro escalão após queda de participação no último governo",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/26/novas-escolhas-de-lula-podem-ampliar-espaco-do-pt-no-primeiro-escalao-apos-queda-de-participacao-no-ultimo-governo.ghtml",
           "fonte": "g1",
-          "data": "2026-12-25T05:00:01.000Z",
+          "data": "2026-12-26T03:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-25T00:25:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-fala-em-enfrentar-faccoes-fila-de-espera-do-sus-e-custo-de-vida-ainda-alto.ghtml",
+          "titulo": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
           "fonte": "g1",
-          "data": "2026-12-24T23:30:56.000Z",
+          "data": "2026-12-25T15:29:44.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
+          "titulo": "Navio de guerra dos EUA surge perto de Cuba em meio a tensões",
+          "link": "https://www.dw.com/pt-br/navio-de-guerra-dos-eua-surge-perto-de-cuba-em-meio-a-tensões/a-80297925?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-26T12:54:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Rússia volta a atacar Kiev após fim de trégua de Natal",
+          "link": "https://www.dw.com/pt-br/rússia-volta-a-atacar-kiev-após-fim-de-trégua-de-natal/a-80297659?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-26T10:29:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "A menina que conseguiu que um jornal dos EUA afirmasse que o Papai Noel existe",
+          "link": "https://www.bbc.com/portuguese/articles/c6vggpn481gpo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-25T22:09:48.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
+          "link": "https://www.bbc.com/portuguese/articles/c6n0081ekplpo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-25T18:57:22.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
           "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
           "fonte": "Agência Brasil",
           "data": "2026-12-25T15:26:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Ataque hacker pode ter exposto dados de 860 mil na Coreia do Sul",
-          "link": "https://www.dw.com/pt-br/ataque-hacker-pode-ter-exposto-dados-de-860-mil-na-coreia-do-sul/a-80295665?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-25T11:58:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Ultradireita no poder na Alemanha: sociedade civil se mobiliza",
-          "link": "https://www.dw.com/pt-br/ultradireita-no-poder-na-alemanha-sociedade-civil-se-mobiliza/a-80295126?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-25T11:12:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Por que as tensões entre EUA e Cuba estão crescendo agora?",
-          "link": "https://www.bbc.com/portuguese/articles/cwdrrjvp5j4xo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-24T18:21:11.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-          "link": "https://www.bbc.com/portuguese/articles/c63rrx17jy43o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-24T17:05:54.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
+          "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
+          "link": "https://www.infomoney.com.br/mercados/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-26T15:19:42.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
+          "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
           "fonte": "g1",
-          "data": "2026-12-25T03:00:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Day trade: dominar a técnica basta? O que levou 200 traders ao Código Mental",
-          "link": "https://www.infomoney.com.br/mercados/day-trade-mentalidade-traders-nelson-lee-imersao-codigo-mental/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-25T15:50:00.000Z",
+          "data": "2026-12-26T14:06:27.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição",
-          "link": "https://www.infomoney.com.br/mercados/expert-trader-xp-2027-destaques-edicao-2026/",
+          "titulo": "Saque-aniversário ou saque-rescisão: qual deles está ativo no seu FGTS?",
+          "link": "https://www.infomoney.com.br/minhas-financas/saque-aniversario-rescisao-qual-esta-ativo-fgts/",
           "fonte": "InfoMoney",
-          "data": "2026-12-25T14:00:00.000Z",
+          "data": "2026-12-26T14:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+          "titulo": "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-26T08:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
           "fonte": "Agência Brasil",
-          "data": "2026-12-25T13:19:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Mutilados, dopados e vendidos por até R$ 50 mil: o que acontece com os galos de rinha depois do resgate",
-          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/25/galos-rinha.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-25T10:35:57.000Z",
+          "data": "2026-12-25T20:05:00.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Por que é tão difícil para quem não é coreano ou chinês vencer o Mundial de LoL?",
-          "link": "https://olhardigital.com.br/2026/12/25/games-e-consoles/mundial-lol-hegemonia-coreia-do-sul-china-brasil/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-25T14:00:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Suspender ou hibernar no Windows 11: entenda a diferença e quando usar cada modo",
-          "link": "https://canaltech.com.br/software/windows-11-suspender-ou-hibernar-entenda-diferenca-quando-usar/",
+          "titulo": "Como tirar o Muse do Instagram e do WhatsApp?",
+          "link": "https://canaltech.com.br/inteligencia-artificial/como-tirar-muse-do-instagram-whatsapp/",
           "fonte": "Canaltech",
-          "data": "2026-12-25T13:00:00.000Z",
+          "data": "2026-12-26T13:00:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "O que é Vision AI Companion?",
-          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/",
+          "titulo": "Como Asha Sharma se saiu como chefona do XBOX em 2026?",
+          "link": "https://canaltech.com.br/games/como-asha-sharma-se-saiu-como-chefona-do-xbox-em-2026/",
           "fonte": "Canaltech",
-          "data": "2026-12-24T21:00:03.000Z",
+          "data": "2026-12-26T12:00:06.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Como os EUA aumentam a pressão militar sobre Cuba",
-          "link": "https://www.nexojornal.com.br/expresso/2026/12/24/trump-eua-pressao-militar-invasao-cuba",
-          "fonte": "Nexo",
-          "data": "2026-12-24T20:18:37.000Z",
+          "titulo": "EUA e China conseguirão manter sua frágil trégua em 2027?",
+          "link": "https://www.dw.com/pt-br/eua-e-china-conseguirão-manter-sua-frágil-trégua-em-2027/a-80289696?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-25T22:18:00.000Z",
           "fontes": 1,
           "tema": "politica-internacional"
         },
         {
-          "titulo": "Reeleição de Lula. Guerra no Irã. Como foi o ano de 2026",
-          "link": "https://www.nexojornal.com.br/podcast/2026/12/24/retrospectiva-2026-lula-guerra-ira-como-foi-2026",
+          "titulo": "Como evitar um apocalipse da inteligência artificial",
+          "link": "https://www.nexojornal.com.br/ensaio/2026/12/25/apocalipse-inteligencia-artificial-solucao-coletiva",
           "fonte": "Nexo",
-          "data": "2026-12-24T19:30:04.000Z",
+          "data": "2026-12-25T21:22:35.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "O que é friendslop, o \"gênero\" que atraiu milhões de jogadores em 2026?",
+          "link": "https://canaltech.com.br/games/o-que-e-friendslop-genero-jogo/",
+          "fonte": "Canaltech",
+          "data": "2026-12-25T21:00:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
         }
       ]
     }

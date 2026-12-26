@@ -1,22 +1,36 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-25T16:15:32.410Z",
+  "atualizadoEm": "2026-12-26T15:31:51.268Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-24T16:40:54.000Z",
-          "fontes": 2
+          "titulo": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+          "link": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
+          "fonte": "The Guardian",
+          "data": "2026-12-26T15:00:25.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+          "titulo": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+          "link": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
           "fonte": "The Guardian",
-          "data": "2026-12-25T15:10:36.000Z",
+          "data": "2026-12-26T15:00:24.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "German voice actors who fear being dubbed out of existence by AI",
+          "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-26T00:15:05.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Faith leaders warn AI personhood would harm society",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+          "fonte": "NPR",
+          "data": "2026-12-25T22:23:20.000Z",
           "fontes": 1
         },
         {
@@ -25,20 +39,6 @@
           "fonte": "BBC",
           "data": "2026-12-25T14:01:20.000Z",
           "fontes": 1
-        },
-        {
-          "titulo": "Floating drones use UV light to clear US lakes of dangerous algae",
-          "link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
-          "fonte": "The Guardian",
-          "data": "2026-12-25T12:00:53.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-          "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-25T11:00:28.000Z",
-          "fontes": 1
         }
       ]
     },
@@ -46,11 +46,25 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "US and China agree to extend trade truce by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Boxing Day sales off to steady start, early data suggests",
+          "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-24T14:25:11.000Z",
-          "fontes": 2
+          "data": "2026-12-26T13:45:48.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+          "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-26T09:50:53.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+          "fonte": "NPR",
+          "data": "2026-12-26T00:01:13.000Z",
+          "fontes": 1
         },
         {
           "titulo": "How AI companies can avoid paying their fair share",
@@ -60,24 +74,10 @@
           "fontes": 1
         },
         {
-          "titulo": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-          "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Are influencers changing the way we see car boot sales?",
+          "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-25T08:19:46.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Diesel falls below $5 a gallon for the first time in months",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-          "fonte": "NPR",
-          "data": "2026-12-24T08:43:50.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Christmas shows 'our fears can be met with hope beyond measure'",
-          "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-25T07:52:16.000Z",
+          "data": "2026-12-26T07:11:56.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "titulo": "The taxman cometh: Democrats move to ensure free speech is not free",
+          "link": "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/",
+          "fonte": "The Hill",
+          "data": "2026-12-26T15:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+          "link": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+          "fonte": "The Hill",
+          "data": "2026-12-26T14:58:04.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
           "fonte": "NPR",
-          "data": "2026-12-25T10:56:42.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
-          "link": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
-          "fonte": "The Hill",
-          "data": "2026-12-25T16:10:02.000Z",
+          "data": "2026-12-26T12:38:21.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Washington eased its arms rules and left out the engine Germany wants to replace",
-          "link": "https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/",
-          "fonte": "The Hill",
-          "data": "2026-12-25T16:00:00.000Z",
+          "titulo": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+          "fonte": "NPR",
+          "data": "2026-12-26T12:38:18.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
-          "link": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
+          "titulo": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+          "link": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
           "fonte": "PBS NewsHour",
-          "data": "2026-12-25T14:57:39.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Forget the donor calls. The big 2028 conversations are happening at home.",
-          "link": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079",
-          "fonte": "Politico",
-          "data": "2026-12-25T14:00:00.000Z",
+          "data": "2026-12-25T23:57:42.000Z",
           "fontes": 1
         }
       ]
@@ -126,10 +126,17 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
-          "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+          "titulo": "If AI is so good, why is no one using it? | Eduardo Porter",
+          "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
           "fonte": "The Guardian",
-          "data": "2026-12-24T15:44:59.000Z",
+          "data": "2026-12-26T13:00:23.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "From AI crash to El Niño: five threats to the global economy in 2027",
+          "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+          "fonte": "The Guardian",
+          "data": "2026-12-26T08:00:16.000Z",
           "fontes": 1
         },
         {
@@ -151,13 +158,6 @@
           "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
           "fonte": "CNBC",
           "data": "2026-12-24T06:41:17.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-          "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-          "fonte": "The Guardian",
-          "data": "2026-12-24T06:00:54.000Z",
           "fontes": 1
         }
       ]

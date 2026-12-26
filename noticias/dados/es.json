@@ -1,22 +1,22 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-25T16:15:32.410Z",
+  "atualizadoEm": "2026-12-26T15:31:51.268Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
-          "link": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
+          "titulo": "Motorola Edge 70 Plus, análisis: la batería y la pantalla lo son casi todo, para bien y para mal",
+          "link": "https://www.xataka.com/analisis/motorola-edge-70-plus-analisis-caracteristicas-precio-especificaciones",
           "fonte": "Xataka",
-          "data": "2026-12-24T16:44:00.000Z",
-          "fontes": 2
+          "data": "2026-12-26T15:00:30.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "\"Estábamos abocados al cierre\": las mercerías y ferreterías que han sobrevivido gracias a 700.000 seguidores en Instagram",
-          "link": "https://www.xataka.com/magnet/estabamos-abocados-al-cierre-mercerias-ferreterias-que-han-sobrevivido-gracias-a-700-000-seguidores-instagram",
+          "titulo": "China repite la hazaña de 2018: más de 4.000 obreros para renovar la estación de Nanjing en menos de siete horas",
+          "link": "https://www.xataka.com/movilidad/china-va-a-grande-transforma-estacion-tren-nanjing-siete-horas-4-000-obreros",
           "fonte": "Xataka",
-          "data": "2026-12-25T16:00:26.000Z",
+          "data": "2026-12-26T14:30:00.000Z",
           "fontes": 1
         },
         {
@@ -46,6 +46,27 @@
       "id": "negocios",
       "itens": [
         {
+          "titulo": "¿Caridad o negocio? Los ricos cuadruplican sus donaciones mediante fondos de filantropía",
+          "link": "https://cincodias.elpais.com/fortunas/2026-12-26/caridad-o-negocio-los-ricos-cuadruplican-sus-donaciones-mediante-fondos-de-filantropia.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-26T04:30:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El muro a Marruecos y Turquía aúpa a las plantas españolas de coches",
+          "link": "https://www.expansion.com/empresas/motor/2026/12/26/muro-marruecos-turquia-aupa-plantas-espanolas-coches.html",
+          "fonte": "Expansión",
+          "data": "2026-12-25T23:40:57.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Silbon busca duplicar tamaño y ganar rentabilidad junto a Tendam",
+          "link": "https://www.expansion.com/empresas/distribucion/2026/12/26/silbon-busca-duplicar-tamano-ganar-rentabilidad-tendam.html",
+          "fonte": "Expansión",
+          "data": "2026-12-25T23:26:10.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
           "link": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
           "fonte": "Cinco Días",
@@ -53,31 +74,10 @@
           "fontes": 1
         },
         {
-          "titulo": "Por qué vender mucho en Navidad no garantiza a las empresas un buen arranque de año",
-          "link": "https://www.expansion.com/empresas/distribucion/2026/12/25/vender-navidad-garantiza-empresas-buen-arranque-ano.html",
+          "titulo": "Defensa rastrea el mercado para fabricar los drones del futuro",
+          "link": "https://www.expansion.com/empresas/industria/2026/12/26/defensa-rastrea-mercado-fabricar-drones-futuro.html",
           "fonte": "Expansión",
-          "data": "2026-12-25T09:54:24.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Grupo El Portal: cestas mañas hacia la tercera generación",
-          "link": "https://www.expansion.com/empresas/distribucion/2026/12/25/grupo-portal-cestas-manas-tercera-generacion.html",
-          "fonte": "Expansión",
-          "data": "2026-12-25T09:16:36.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El mundo no cierra en Navidad (y eso tiene consecuencias en las empresas)",
-          "link": "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-25T04:30:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "La competencia de los coches eléctricos chinos alcanza también a las marcas de alta gama",
-          "link": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-25T04:15:00.000Z",
+          "data": "2026-12-25T23:17:04.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
-          "link": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
-          "fonte": "El País",
-          "data": "2026-12-25T14:37:56.000Z",
-          "fontes": 2
+          "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
+          "link": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-25T17:32:38.000Z",
+          "fontes": 3
         },
         {
-          "titulo": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
-          "link": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-24T11:11:49.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Córdoba registra 316 incidencias durante la Nochebuena y la madrugada de Navidad",
-          "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-registra-316-incidencias-nochebuena-madrugada-navidad-20261225164645-nts.html",
+          "titulo": "Tres ancianos, apuñalados en el Parque Etxebarria de Bilbao",
+          "link": "https://www.abc.es/espana/pais-vasco/tres-ancianos-apunalados-parque-etxebarria-bilbao-20261226154043-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-25T15:46:45.000Z",
+          "data": "2026-12-26T14:41:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Guadalajara acoge este domingo la gran Gala del Voleibol Español",
-          "link": "https://www.abc.es/espana/castilla-la-mancha/guadalajara-acoge-domingo-gran-gala-voleibol-espanol-20261225164437-nt.html",
+          "titulo": "Estas son las cinco recomendaciones oficiales para proteger los datos bancarios en las compras de Navidad",
+          "link": "https://www.abc.es/espana/andalucia/cinco-recomendaciones-oficiales-proteger-datos-bancarios-compras-20261226153136-nts.html",
           "fonte": "ABC",
-          "data": "2026-12-25T15:44:37.000Z",
+          "data": "2026-12-26T14:33:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Dos mujeres intoxicadas por monóxido de carbono en Nochebuena en una vivienda de Ávila",
-          "link": "https://www.elmundo.es/espana/2026/12/25/6b2e5256e85ece4a268b456d.html",
+          "titulo": "Detenidas 19 personas por pertenecer a una organización criminal que cultivaba marihuana en Toledo",
+          "link": "https://www.elmundo.es/espana/2026/12/26/6b2f8d2ae85ece102a8b4597.html",
           "fonte": "El Mundo",
-          "data": "2026-12-25T11:24:08.000Z",
+          "data": "2026-12-26T09:47:23.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Tiempo estable este sábado con avisos en Canarias, Castilla y León y Cataluña por calima, frío y oleaje",
+          "link": "https://www.elmundo.es/espana/2026/12/26/6b2f7567e4d4d8311f8b456d.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-26T09:04:42.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
-          "link": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
+          "titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+          "link": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
           "fonte": "El País",
-          "data": "2026-12-25T10:17:37.000Z",
+          "data": "2026-12-26T15:19:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
-          "link": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
+          "titulo": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+          "link": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
           "fonte": "El País",
-          "data": "2026-12-25T04:45:01.000Z",
+          "data": "2026-12-26T11:26:25.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Nissan se dispara un 12,7% en la bolsa de Tokio ante sus posibles alianzas con Toyota y Honda",
-          "link": "https://www.eldiario.es/economia/nissan-dispara-12-7-bolsa-tokio-posibles-alianzas-toyota-honda_1_13757621.html",
+          "titulo": "La reforma de las pensiones que prolonga a 63 años la edad de la jubilación en China dispara la ansiedad de su clase media",
+          "link": "https://www.eldiario.es/economia/reforma-pensiones-prolonga-63-anos-edad-jubilacion-china-dispara-ansiedad-clase-media_1_13756307.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-24T08:28:30.000Z",
+          "data": "2026-12-25T20:55:20.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
-          "link": "https://cincodias.elpais.com/companias/2026-12-25/las-telecos-se-convierten-en-bazares-de-dispositivos-para-buscar-ingresos-extra.html",
-          "fonte": "El País",
-          "data": "2026-12-25T04:45:01.000Z",
+          "titulo": "Ignacio Ezquiaga: \"En España hay suelos urbanos congelados donde se podrían construir dos millones de viviendas\"",
+          "link": "https://www.eldiario.es/economia/ignacio-ezquiaga-espana-hay-suelos-urbanos-congelados-construir-millones-viviendas_128_13739022.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-25T20:55:20.000Z",
           "fontes": 1
         },
         {
-          "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
-          "link": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
+          "titulo": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
           "fonte": "El País",
-          "data": "2026-12-25T04:45:01.000Z",
+          "data": "2026-12-26T04:40:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,12 +166,28 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "El origen de los árboles de Navidad con luces: una campaña de marketing de 1882 para meter la electricidad en los hogares",
-          "link": "https://www.xataka.com/magnet/origen-arboles-navidad-luces-campana-marketing-1882-para-meter-electricidad-hogares",
-          "fonte": "Xataka",
-          "data": "2026-12-25T09:00:27.000Z",
+          "titulo": "¿Comisión de Honores y Distinciones?",
+          "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/comision-honores-distinciones-20261226144302-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-26T14:14:07.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "La Ninja CRISPi Pro baja de precio y se convierte en uno de los regalos estrella de esta Navidad",
+          "link": "https://muyinteresante.okdiario.com/bazar/la-ninja-crispi-pro-baja-de-precio-y-se-convierte-en-uno-de-los-regalos-estrella-de-esta-navidad.html",
+          "fonte": "Muy Interesante",
+          "data": "2026-12-25T17:06:49.000Z",
+          "fontes": 1,
+          "tema": "economia"
+        },
+        {
+          "titulo": "Por qué vender mucho en Navidad no garantiza a las empresas un buen arranque de año",
+          "link": "https://www.expansion.com/empresas/distribucion/2026/12/25/vender-navidad-garantiza-empresas-buen-arranque-ano.html",
+          "fonte": "Expansión",
+          "data": "2026-12-25T09:54:24.000Z",
+          "fontes": 1,
+          "tema": "negocios"
         },
         {
           "titulo": "¿A qué hora se estrena la serie de ‘Harry Potter’ en HBO?",
@@ -188,22 +204,6 @@
           "data": "2026-12-24T04:43:24.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Filtrado el próximo superventas de Motorola con diseño renovado: así es el Moto G88",
-          "link": "https://hipertextual.com/mobile/filtrado-el-moto-g88-el-proximo-superventas-de-motorola/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-23T17:47:59.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "El monitor MSI Pro MAX 241PHW E14 estrena un precio mucho más atractivo justo antes de acabar el año",
-          "link": "https://muyinteresante.okdiario.com/bazar/el-monitor-msi-pro-max-241phw-e14-estrena-un-precio-mucho-mas-atractivo-justo-antes-de-acabar-el-ano.html",
-          "fonte": "Muy Interesante",
-          "data": "2026-12-23T17:15:00.000Z",
-          "fontes": 1,
-          "tema": "economia"
         }
       ]
     }
