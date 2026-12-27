@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-26T15:31:51.268Z",
+  "atualizadoEm": "2026-12-27T15:52:50.491Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
+          "titulo": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+          "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+          "fonte": "The Guardian",
+          "data": "2026-12-27T14:00:53.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
+          "link": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
+          "fonte": "The Guardian",
+          "data": "2026-12-27T10:00:49.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "The president is now in charge of picking the head of the Copyright Office",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+          "fonte": "NPR",
+          "data": "2026-12-27T10:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "The year the big tech backlash got real",
+          "link": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+          "fonte": "The Guardian",
+          "data": "2026-12-26T16:00:26.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Massive missions and family play-alongs: 15 great games to binge on into next year",
           "link": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
           "fonte": "The Guardian",
           "data": "2026-12-26T15:00:25.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
-          "link": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
-          "fonte": "The Guardian",
-          "data": "2026-12-26T15:00:24.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "German voice actors who fear being dubbed out of existence by AI",
-          "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-26T00:15:05.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Faith leaders warn AI personhood would harm society",
-          "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-          "fonte": "NPR",
-          "data": "2026-12-25T22:23:20.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "China warns of global economic chaos over US chip law",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-25T14:01:20.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Boxing Day sales off to steady start, early data suggests",
+          "titulo": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-27T14:00:47.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "The woman who went from bankruptcy to helping others with money woes",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-27T07:22:19.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "The parkour coach helping children find their courage",
+          "link": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-27T07:20:53.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Boxing Day sales footfall down 11% year on year",
           "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-26T13:45:48.000Z",
+          "data": "2026-12-26T18:08:04.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-          "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Are Boxing Day sales as popular as they used to be?",
+          "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-26T09:50:53.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
-          "link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
-          "fonte": "NPR",
-          "data": "2026-12-26T00:01:13.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "How AI companies can avoid paying their fair share",
-          "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-          "fonte": "NPR",
-          "data": "2026-12-25T12:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Are influencers changing the way we see car boot sales?",
-          "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-26T07:11:56.000Z",
+          "data": "2026-12-26T16:45:35.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "The taxman cometh: Democrats move to ensure free speech is not free",
-          "link": "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/",
+          "titulo": "Ernst voices concerns about Hegseth’s tenure, treatment of women in military",
+          "link": "https://thehill.com/homenews/senate/6302973-ernst-criticizes-hegseth-military-women/",
           "fonte": "The Hill",
-          "data": "2026-12-26T15:00:00.000Z",
+          "data": "2026-12-27T15:47:47.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
-          "link": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+          "titulo": "Republicans can still deliver on MAHA if they focus on healthy food, not anti-vax",
+          "link": "https://thehill.com/opinion/healthcare/6277773-republicans-can-still-deliver-on-maha-if-they-focus-on-healthy-food-not-anti-vax/",
           "fonte": "The Hill",
-          "data": "2026-12-26T14:58:04.000Z",
+          "data": "2026-12-27T15:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+          "titulo": "Post-Trump, we could see the most wide open presidential race in more than a generation",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
           "fonte": "NPR",
-          "data": "2026-12-26T12:38:21.000Z",
+          "data": "2026-12-27T13:09:53.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+          "titulo": "Rep. Jim Hines discusses the possibility of a U.S. invasion of Cuba",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-hines-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
           "fonte": "NPR",
-          "data": "2026-12-26T12:38:18.000Z",
+          "data": "2026-12-27T13:01:26.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
-          "link": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
+          "titulo": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
+          "link": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
           "fonte": "PBS NewsHour",
-          "data": "2026-12-25T23:57:42.000Z",
+          "data": "2026-12-26T17:22:41.000Z",
           "fontes": 1
         }
       ]
@@ -126,6 +126,20 @@
       "id": "economia",
       "itens": [
         {
+          "titulo": "The price of oil and gas saw wild fluctuations in 2026",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+          "fonte": "NPR",
+          "data": "2026-12-27T13:09:44.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+          "link": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+          "fonte": "The Guardian",
+          "data": "2026-12-27T12:00:52.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "If AI is so good, why is no one using it? | Eduardo Porter",
           "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
           "fonte": "The Guardian",
@@ -133,24 +147,10 @@
           "fontes": 1
         },
         {
-          "titulo": "From AI crash to El Niño: five threats to the global economy in 2027",
-          "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-          "fonte": "The Guardian",
-          "data": "2026-12-26T08:00:16.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "How this year's spending compares to previous years and predictions for the future",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+          "titulo": "How AI companies can avoid paying their fair share",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
           "fonte": "NPR",
-          "data": "2026-12-24T09:46:52.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Economist discusses the record spending expected this holiday season",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
-          "fonte": "NPR",
-          "data": "2026-12-24T09:46:41.000Z",
+          "data": "2026-12-25T12:00:00.000Z",
           "fontes": 1
         },
         {
@@ -166,12 +166,12 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-          "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-          "fonte": "The Guardian",
-          "data": "2026-12-24T12:00:22.000Z",
+          "titulo": "Are influencers changing the way we see car boot sales?",
+          "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-26T07:11:56.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "negocios"
         },
         {
           "titulo": "We made some big predictions for 2026 in spaceflight. How did we do?",
@@ -182,12 +182,12 @@
           "tema": "tecnologia"
         },
         {
-          "titulo": "Chris Mason: How a chart about disposable income helps explain politics now",
-          "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-24T10:01:04.000Z",
+          "titulo": "How this year's spending compares to previous years and predictions for the future",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+          "fonte": "NPR",
+          "data": "2026-12-24T09:46:52.000Z",
           "fontes": 1,
-          "tema": "negocios"
+          "tema": "economia"
         },
         {
           "titulo": "How AI ‘bad bots’ are threatening public access to UK cultural archives",

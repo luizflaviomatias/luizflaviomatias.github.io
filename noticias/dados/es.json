@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-26T15:31:51.268Z",
+  "atualizadoEm": "2026-12-27T15:52:50.491Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Motorola Edge 70 Plus, análisis: la batería y la pantalla lo son casi todo, para bien y para mal",
-          "link": "https://www.xataka.com/analisis/motorola-edge-70-plus-analisis-caracteristicas-precio-especificaciones",
+          "titulo": "El diamante era escaso hasta que China aprendió a fabricarlo en masa",
+          "link": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
           "fonte": "Xataka",
-          "data": "2026-12-26T15:00:30.000Z",
+          "data": "2026-12-27T15:30:29.000Z",
           "fontes": 1
         },
         {
-          "titulo": "China repite la hazaña de 2018: más de 4.000 obreros para renovar la estación de Nanjing en menos de siete horas",
-          "link": "https://www.xataka.com/movilidad/china-va-a-grande-transforma-estacion-tren-nanjing-siete-horas-4-000-obreros",
+          "titulo": "510.000 personas se inscribieron para la preventa de una gira. 300.000 no eran humanos",
+          "link": "https://www.xataka.com/musica/510-000-personas-se-inscribieron-para-preventa-gira-300-000-no-eran-humanos",
           "fonte": "Xataka",
-          "data": "2026-12-26T14:30:00.000Z",
+          "data": "2026-12-27T15:00:29.000Z",
           "fontes": 1
         },
         {
-          "titulo": "‘Harry Potter y la Piedra Filosofal’ (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
-          "link": "https://hipertextual.com/cine-television/serie-harry-potter-y-la-piedra-filosofal-critica/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-25T13:00:39.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Dwayne Johnson confirma el final de ‘Jumanji’: «Pedí que que cortaran a Kevin Hart de la peli»",
-          "link": "https://hipertextual.com/cine-television/dwayne-johnson-confirma-el-final-de-jumanji-pedi-que-que-cortaran-a-kevin-hart-de-la-peli/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-25T09:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
-          "link": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
+          "titulo": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
+          "link": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
           "fonte": "El País",
-          "data": "2026-12-25T04:30:01.000Z",
+          "data": "2026-12-27T04:30:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El problema de la basura espacial tiene un aliado inesperado: el cambio climático",
+          "link": "https://www.xataka.com/espacio/problema-basura-espacial-tiene-aliado-inesperado-cambio-climatico",
+          "fonte": "Xataka",
+          "data": "2026-12-27T14:00:28.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "La oleada de ciberataques deja como ganadora inesperada a una empresa con 120 años de historia: Xerox y sus impresoras",
+          "link": "https://www.xataka.com/empresas-y-economia/oleada-ciberataques-deja-como-ganadora-inesperada-a-empresa-120-anos-historia-xerox-sus-impresoras",
+          "fonte": "Xataka",
+          "data": "2026-12-27T13:30:29.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
+          "titulo": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
+          "link": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-27T14:10:20.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "BSG crece en software de salud con la compra de Alma Medical Imaging",
+          "link": "https://www.expansion.com/catalunya/2026/12/27/bsg-crece-software-salud-compra-alma-medical-imaging.html",
+          "fonte": "Expansión",
+          "data": "2026-12-27T13:48:15.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Puig: el nuevo plan estratégico despierta el atractivo del negocio de la belleza",
+          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-27/puig-el-nuevo-plan-estrategico-despierta-el-atractivo-del-negocio-de-la-belleza.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-27T04:30:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Los tres valores del Ibex que caen en Bolsa pese a la mejora de sus perspectivas de beneficios",
+          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-27/los-tres-valores-del-ibex-que-caen-en-bolsa-pese-a-la-mejora-de-sus-perspectivas-de-beneficios.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-27T04:25:00.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "¿Caridad o negocio? Los ricos cuadruplican sus donaciones mediante fondos de filantropía",
           "link": "https://cincodias.elpais.com/fortunas/2026-12-26/caridad-o-negocio-los-ricos-cuadruplican-sus-donaciones-mediante-fondos-de-filantropia.html",
           "fonte": "Cinco Días",
           "data": "2026-12-26T04:30:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El muro a Marruecos y Turquía aúpa a las plantas españolas de coches",
-          "link": "https://www.expansion.com/empresas/motor/2026/12/26/muro-marruecos-turquia-aupa-plantas-espanolas-coches.html",
-          "fonte": "Expansión",
-          "data": "2026-12-25T23:40:57.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Silbon busca duplicar tamaño y ganar rentabilidad junto a Tendam",
-          "link": "https://www.expansion.com/empresas/distribucion/2026/12/26/silbon-busca-duplicar-tamano-ganar-rentabilidad-tendam.html",
-          "fonte": "Expansión",
-          "data": "2026-12-25T23:26:10.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
-          "link": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-25T11:05:43.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Defensa rastrea el mercado para fabricar los drones del futuro",
-          "link": "https://www.expansion.com/empresas/industria/2026/12/26/defensa-rastrea-mercado-fabricar-drones-futuro.html",
-          "fonte": "Expansión",
-          "data": "2026-12-25T23:17:04.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
-          "link": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html",
+          "titulo": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
+          "link": "https://www.elmundo.es/espana/2026/12/27/6b30fa3ae85eceba308b4577.html",
+          "fonte": "El Mundo",
+          "data": "2026-12-27T11:47:13.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Córdoba registra 73 robos en viviendas cada mes, más de dos al día",
+          "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-registra-robos-viviendas-mes-dos-dia-20261227164537-nts.html",
+          "fonte": "ABC",
+          "data": "2026-12-27T15:45:37.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Los socios de Adelante Andalucía allanan la entrada de Bildu en el Senado",
+          "link": "https://www.abc.es/espana/andalucia/socios-adelante-andalucia-allanan-entrada-bildu-senado-20261227121909-nts.html",
+          "fonte": "ABC",
+          "data": "2026-12-27T15:42:31.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
+          "link": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-25T17:32:38.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "Tres ancianos, apuñalados en el Parque Etxebarria de Bilbao",
-          "link": "https://www.abc.es/espana/pais-vasco/tres-ancianos-apunalados-parque-etxebarria-bilbao-20261226154043-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-26T14:41:50.000Z",
+          "data": "2026-12-27T12:21:56.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Estas son las cinco recomendaciones oficiales para proteger los datos bancarios en las compras de Navidad",
-          "link": "https://www.abc.es/espana/andalucia/cinco-recomendaciones-oficiales-proteger-datos-bancarios-compras-20261226153136-nts.html",
-          "fonte": "ABC",
-          "data": "2026-12-26T14:33:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Detenidas 19 personas por pertenecer a una organización criminal que cultivaba marihuana en Toledo",
-          "link": "https://www.elmundo.es/espana/2026/12/26/6b2f8d2ae85ece102a8b4597.html",
+          "titulo": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+          "link": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
           "fonte": "El Mundo",
-          "data": "2026-12-26T09:47:23.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Tiempo estable este sábado con avisos en Canarias, Castilla y León y Cataluña por calima, frío y oleaje",
-          "link": "https://www.elmundo.es/espana/2026/12/26/6b2f7567e4d4d8311f8b456d.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-26T09:04:42.000Z",
+          "data": "2026-12-27T11:06:39.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
-          "link": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+          "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
+          "link": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
           "fonte": "El País",
-          "data": "2026-12-26T15:19:50.000Z",
+          "data": "2026-12-27T04:45:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
-          "link": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+          "titulo": "España ya no vende casas solo a jubilados británicos o alemanes",
+          "link": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
           "fonte": "El País",
-          "data": "2026-12-26T11:26:25.000Z",
+          "data": "2026-12-27T04:45:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "La reforma de las pensiones que prolonga a 63 años la edad de la jubilación en China dispara la ansiedad de su clase media",
-          "link": "https://www.eldiario.es/economia/reforma-pensiones-prolonga-63-anos-edad-jubilacion-china-dispara-ansiedad-clase-media_1_13756307.html",
+          "titulo": "Fin a las llamadas spam y respuestas en tres minutos: vence el plazo para cumplir con la ley de atención al cliente",
+          "link": "https://www.eldiario.es/economia/llamadas-spam-respuestas-tres-minutos-vence-plazo-cumplir-ley-atencion-cliente_1_13758181.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-25T20:55:20.000Z",
+          "data": "2026-12-26T20:29:36.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Ignacio Ezquiaga: \"En España hay suelos urbanos congelados donde se podrían construir dos millones de viviendas\"",
-          "link": "https://www.eldiario.es/economia/ignacio-ezquiaga-espana-hay-suelos-urbanos-congelados-construir-millones-viviendas_128_13739022.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-25T20:55:20.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
+          "titulo": "EE UU castiga a China y Europa paga los platos rotos",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-27/ee-uu-castiga-a-china-y-europa-paga-los-platos-rotos.html",
           "fonte": "El País",
-          "data": "2026-12-26T04:40:00.000Z",
+          "data": "2026-12-27T04:40:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Las claves: Naturgy quiere ser protagonista del nuevo mapa energético",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-27/las-claves-naturgy-quiere-ser-protagonista-del-nuevo-mapa-energetico.html",
+          "fonte": "El País",
+          "data": "2026-12-27T04:40:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,12 +166,20 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "¿Comisión de Honores y Distinciones?",
-          "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/comision-honores-distinciones-20261226144302-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-26T14:14:07.000Z",
+          "titulo": "¿Cuánto vale el sufrimiento?",
+          "link": "https://elpais.com/economia/negocios/2026-12-27/cuanto-vale-el-sufrimiento.html",
+          "fonte": "El País",
+          "data": "2026-12-27T04:30:00.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "economia"
+        },
+        {
+          "titulo": "OPPO apura sus opciones antes de fin de año y hunde al mínimo el precio de su Reno16 5G",
+          "link": "https://muyinteresante.okdiario.com/bazar/oppo-apura-sus-opciones-antes-de-fin-de-ano-y-hunde-al-minimo-el-precio-de-su-reno16-5g.html",
+          "fonte": "Muy Interesante",
+          "data": "2026-12-26T17:30:00.000Z",
+          "fontes": 1,
+          "tema": "economia"
         },
         {
           "titulo": "La Ninja CRISPi Pro baja de precio y se convierte en uno de los regalos estrella de esta Navidad",
@@ -196,14 +204,6 @@
           "data": "2026-12-24T11:00:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
-        },
-        {
-          "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
-          "link": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC Mundo",
-          "data": "2026-12-24T04:43:24.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
         }
       ]
     }
