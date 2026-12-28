@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-27T15:52:50.491Z",
+  "atualizadoEm": "2026-12-28T19:47:10.617Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Fiat Toro Híbrida fica com preços no chão, mas é melhor correr",
-          "link": "https://canaltech.com.br/carros/fiat-toro-hibrida-fica-com-precos-no-chao-mas-e-melhor-correr/",
+          "titulo": "Novo fone de ouvido over-ear da Samsung já pode vir ao Brasil",
+          "link": "https://tecnoblog.net/noticias/galaxy-studio-fone-de-ouvido-over-ear-da-samsung-ja-pode-vir-ao-brasil/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-28T19:20:26.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic",
+          "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-28T19:14:49.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Galaxy Buds Active: novo fone esportivo da Samsung aparece em imagens",
+          "link": "https://canaltech.com.br/fone-de-ouvido/galaxy-buds-active-novo-fone-esportivo-da-samsung-aparece-em-imagens/",
           "fonte": "Canaltech",
-          "data": "2026-12-27T15:04:00.000Z",
+          "data": "2026-12-28T19:00:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Seis países registram ataques cibernéticos em sequência no Natal",
-          "link": "https://olhardigital.com.br/2026/12/27/seguranca/seis-paises-registram-ataques-ciberneticos-em-sequencia-no-natal/",
+          "titulo": "Character.AI muda de dono: o que acontece com quem criou laços com chatbots?",
+          "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/character-ai-muda-de-dono-o-que-acontece-com-quem-criou-lacos-com-chatbots/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-27T14:49:18.000Z",
+          "data": "2026-12-28T18:40:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "7 coisas que você fazia todo dia antes do smartphone e hoje nem lembra",
-          "link": "https://canaltech.com.br/smartphone/7-coisas-que-voce-fazia-todo-dia-antes-do-smartphone-e-hoje-nem-lembra/",
+          "titulo": "Seus dados no PlayStation agora podem ajudar a Sony a treinar modelos de IA",
+          "link": "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/",
           "fonte": "Canaltech",
-          "data": "2026-12-27T14:00:04.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Resultado da Quina: veja números e ganhadores do concurso 7196 (domingo, 27/12)",
-          "link": "https://olhardigital.com.br/2026/12/27/internet-e-redes-sociais/resultado-da-quina-veja-numeros-e-ganhadores-do-concurso-7196-domingo-27-12/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-27T14:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Disputa por chips entre EUA e China pode ganhar força em 2027",
-          "link": "https://olhardigital.com.br/2026/12/27/pro/disputa-por-chips-entre-eua-e-china-pode-ganhar-forca-em-2027/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-27T13:47:56.000Z",
+          "data": "2026-12-28T18:30:00.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Além do aluguel de lojas: a aposta em publicidade que rendeu R$ 82 milhões à Allos em três meses",
-          "link": "https://exame.com/negocios/alem-do-aluguel-de-lojas-a-aposta-em-publicidade-que-rendeu-r-82-milhoes-a-allos-em-tres-meses/",
-          "fonte": "Exame",
-          "data": "2026-12-27T09:00:35.000Z",
+          "titulo": "Bancos estatais da China elevam “muralha” contra ataques cibernéticos",
+          "link": "https://neofeed.com.br/negocios/bancos-estatais-da-china-elevam-muralha-contra-ataques-ciberneticos/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-28T18:17:25.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Gigante de R$ 17 bilhões abre primeiro Fort Atacadista em São Paulo",
-          "link": "https://exame.com/negocios/gigante-de-r-17-bilhoes-abre-primeiro-fort-atacadista-em-sao-paulo/",
-          "fonte": "Exame",
-          "data": "2026-12-27T08:44:46.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Superlógica traz novo Diretor de Relacionamento",
-          "link": "https://startups.com.br/danca-das-cadeiras/superlogica-traz-novo-diretor-de-relacionamento/",
+          "titulo": "Chatbots abandonam conselho médico seguro quando pacientes insistem",
+          "link": "https://startups.com.br/negocios/inteligencia-artificial/chatbots-abandonam-conselho-medico-seguro-quando-pacientes-insistem/",
           "fonte": "Startups",
-          "data": "2026-12-24T18:00:00.000Z",
+          "data": "2026-12-28T17:50:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
-          "link": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/",
-          "fonte": "Agência Sebrae",
-          "data": "2026-12-24T16:01:10.000Z",
+          "titulo": "Sam Altman, Mark Zuckerberg e o negócio (escondido) de sobreviver ao fim do mundo",
+          "link": "https://neofeed.com.br/negocios/sam-altman-mark-zuckerberg-e-o-negocio-escondido-de-sobreviver-ao-fim-do-mundo/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-28T17:25:13.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Reforma Tributária fica para março de 2027; saiba o que muda para sua empresa",
-          "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/",
+          "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
+          "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
           "fonte": "Agência Sebrae",
-          "data": "2026-12-24T13:10:31.000Z",
+          "data": "2026-12-28T17:19:16.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Últimos dias de 2026: 4 decisões de carreira que ainda dá para tomar antes da virada do ano",
+          "link": "https://exame.com/carreira/ultimos-dias-de-2026-4-decisoes-de-carreira-que-ainda-da-para-tomar-antes-da-virada-do-ano/",
+          "fonte": "Exame",
+          "data": "2026-12-28T14:49:52.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-26T17:51:00.000Z",
+          "titulo": "Medida provisória abre crédito de R$ 3 bilhões para pagar precatórios do Fundef",
+          "link": "https://www.camara.leg.br/noticias/1332771-medida-provisoria-abre-credito-de-r-3-bilhoes-para-pagar-precatorios-do-fundef",
+          "fonte": "Agência Câmara",
+          "data": "2026-12-28T18:07:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula",
+          "titulo": "Lei fixa idade máxima para ingresso nas polícias e nos bombeiros militares",
+          "link": "https://www.camara.leg.br/noticias/1332844-lei-fixa-idade-maxima-para-ingresso-nas-policias-e-nos-bombeiros-militares",
+          "fonte": "Agência Câmara",
+          "data": "2026-12-28T18:02:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Senadores pregam diálogo após ataque dos EUA a Cuba",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
           "fonte": "Agência Senado",
-          "data": "2026-12-27T15:30:00.000Z",
+          "data": "2026-12-28T17:41:08.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Direito a acompanhante para pessoas com deficiência em exames vai ao Plenário",
-          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/direito-a-acompanhante-para-pessoas-com-deficiencia-em-exames-vai-ao-plenario",
+          "titulo": "CCT analisa projeto de combate à violência digital contra mulheres",
+          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cct-analisa-projeto-de-combate-a-violencia-digital-contra-mulheres",
           "fonte": "Agência Senado",
-          "data": "2026-12-27T10:44:47.000Z",
+          "data": "2026-12-28T17:38:05.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Justiça manda EBC informar como será a transmissão do show de Roger Waters na posse de Lula",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/26/justica-manda-ebc-esclarecer-como-sera-a-transmissao-do-show-de-roger-waters-na-posse-de-lula.ghtml",
+          "titulo": "Lula planeja carta a membros do Conselho de Segurança da ONU após ataque dos EUA a Cuba, diz Celso Amorim",
+          "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/lula-carta-conselho-seguranca-onu-ataque-eua-cuba-celso-amorim.ghtml",
           "fonte": "g1",
-          "data": "2026-12-27T00:13:13.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Advogado que divulgou ameaças contra Lula e apoiadores é preso em Minas Gerais",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/26/advogado-que-divulgou-ameacas-contra-lula-e-apoiadores-e-preso-em-minas-gerais.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-26T22:47:11.000Z",
+          "data": "2026-12-28T17:24:55.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
-          "link": "https://www.bbc.com/portuguese/articles/cqvg2rgp8g04o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Por que EUA bombardearam Cuba agora e o que se sabe sobre seus objetivos",
+          "link": "https://www.bbc.com/portuguese/articles/cqvggmlk7mm4o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-27T13:01:38.000Z",
+          "data": "2026-12-28T16:56:06.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Lideranças do governo Lula repudiam ataques dos EUA contra Cuba",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/liderancas-do-governo-lula-repudiam-ataques-dos-eua-contra-cuba",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-28T14:04:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Cubanos tentam manter rotina após ataque do Estados Unidos",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-tentam-manter-rotina-apos-ataque-do-estados-unidos",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-28T17:47:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Israel intensifica ataques no Líbano em meio a protestos internos",
-          "link": "https://www.dw.com/pt-br/israel-intensifica-ataques-no-líbano-em-meio-a-protestos-internos/a-80300736?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Trump dá ultimato a Havana para negociar após ataques: 'Depois vamos agir'",
+          "link": "https://www.bbc.com/portuguese/watch/cmlyyel51qrwo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-28T17:46:44.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Após ataque a Cuba, Trump ameaça regime com mesmo destino da Venezuela",
+          "link": "https://www.dw.com/pt-br/após-ataque-a-cuba-trump-ameaça-regime-com-mesmo-destino-da-venezuela/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-27T12:12:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "EUA mobilizam aviões militares perto de Cuba e elevam tensão",
-          "link": "https://www.dw.com/pt-br/eua-mobilizam-aviões-militares-perto-de-cuba-e-elevam-tensão/a-80300672?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-27T11:03:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história",
-          "link": "https://www.bbc.com/portuguese/articles/cmdxxyg0dvdwo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-27T10:29:09.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Como Cuba se preparou por décadas para uma invasão dos EUA",
-          "link": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-26T18:04:10.000Z",
+          "data": "2026-12-28T16:54:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Dia de Sorte: confira o resultado do concurso 1382 sorteado neste domingo (27)",
-          "link": "https://www.infomoney.com.br/mercados/dia-de-sorte-confira-o-resultado-do-concurso-1382-sorteado-neste-domingo-27/",
+          "titulo": "Autônomos de alta renda têm mais tempo para inscrição no CNPJ técnico; entenda",
+          "link": "https://www.infomoney.com.br/minhas-financas/autonomos-de-alta-renda-tem-mais-tempo-para-inscricao-no-cnpj-tecnico-entenda/",
           "fonte": "InfoMoney",
-          "data": "2026-12-27T14:56:30.000Z",
+          "data": "2026-12-28T18:29:55.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Novas regras do Pix: BC exige consentimento e espera de 24 horas para crédito",
+          "link": "https://www.infomoney.com.br/minhas-financas/novas-regras-do-pix-bc-exige-consentimento-e-espera-de-24-horas-para-credito/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-28T18:49:13.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+          "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
           "fonte": "Agência Brasil",
-          "data": "2026-12-27T14:00:00.000Z",
+          "data": "2026-12-28T18:13:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Do brinde ao churrasco do dia 1º: qual espumante servir no Ano-Novo",
-          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/27/do-brinde-ao-churrasco-do-dia-1o-qual-espumante-servir-no-ano-novo.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-27T09:00:00.000Z",
+          "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-28T15:27:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
-          "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
+          "titulo": "Dólar oscila e Ibovespa recua em meio às tensões após o ataque dos EUA a Cuba",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
           "fonte": "g1",
-          "data": "2026-12-26T14:06:27.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-26T08:00:00.000Z",
+          "data": "2026-12-28T12:00:24.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Qual foi o \"melhor console\" de 2026?",
-          "link": "https://canaltech.com.br/games/qual-foi-o-melhor-console-de-2026/",
-          "fonte": "Canaltech",
-          "data": "2026-12-27T12:00:00.000Z",
+          "titulo": "O que se sabe sobre o ataque dos EUA a Cuba",
+          "link": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-o-ataque-dos-eua-a-cuba/a-80305861?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-28T16:24:00.000Z",
+          "fontes": 2,
+          "tema": "politica-internacional"
+        },
+        {
+          "titulo": "Centro de treinamento de robôs tem aspecto sinistro – e 400 humanoides aprendendo a lavar louça",
+          "link": "https://super.abril.com.br/coluna/bruno-garattoni/centro-de-treinamento-de-robos-tem-aspecto-sinistro-e-400-humanoides-aprendendo-a-lavar-louca/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-28T19:00:43.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Quanto custaria um Kia Soul hoje, com a inflação?",
-          "link": "https://canaltech.com.br/carros/quanto-custaria-um-kia-soul-hoje-com-a-inflacao/",
+          "titulo": "O que torna a ultrapassagem na estrada uma das manobras mais arriscadas?",
+          "link": "https://canaltech.com.br/carros/o-que-torna-a-ultrapassagem-na-estrada-uma-das-manobras-mais-arriscadas/",
           "fonte": "Canaltech",
-          "data": "2026-12-27T10:02:00.000Z",
+          "data": "2026-12-28T16:05:05.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Por que 2027 pode marcar uma virada para a indústria de energia eólica no Brasil",
-          "link": "https://exame.com/esg/por-que-2027-pode-marcar-uma-virada-para-a-industria-de-energia-eolica-no-brasil/",
-          "fonte": "Exame",
-          "data": "2026-12-27T08:00:44.000Z",
+          "titulo": "Quais carros a Chevrolet vai lançar no Brasil em 2027?",
+          "link": "https://canaltech.com.br/carros/quais-carros-a-chevrolet-vai-lancar-no-brasil-em-2027/",
+          "fonte": "Canaltech",
+          "data": "2026-12-27T20:04:00.000Z",
           "fontes": 1,
-          "tema": "negocios"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "Empresas e direitos humanos: expectativas para o 4º governo Lula",
-          "link": "https://www.nexojornal.com.br/ensaio/2026/12/26/empresas-direitos-humanos-governo-lula",
-          "fonte": "Nexo",
-          "data": "2026-12-26T20:24:49.000Z",
+          "titulo": "Celular x tablet gamer da RedMagic: em qual vale mais a pena para jogar?",
+          "link": "https://canaltech.com.br/smartphone/celular-x-tablet-gamer-da-redmagic-qual-vale-mais-a-pena-para-jogar/",
+          "fonte": "Canaltech",
+          "data": "2026-12-27T19:00:00.000Z",
           "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "Em quais eleições pelo mundo prestar atenção em 2027",
-          "link": "https://www.nexojornal.com.br/expresso/2026/12/26/eleicao-2027-politica-internacional",
-          "fonte": "Nexo",
-          "data": "2026-12-26T19:28:21.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
         }
       ]
     }
