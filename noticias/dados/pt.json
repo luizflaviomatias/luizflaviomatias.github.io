@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-28T19:47:10.617Z",
+  "atualizadoEm": "2026-12-29T16:57:40.922Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Novo fone de ouvido over-ear da Samsung já pode vir ao Brasil",
-          "link": "https://tecnoblog.net/noticias/galaxy-studio-fone-de-ouvido-over-ear-da-samsung-ja-pode-vir-ao-brasil/",
+          "titulo": "Motorola provoca Apple em teaser de novo celular dobrável",
+          "link": "https://tecnoblog.net/noticias/motorola-provoca-apple-em-teaser-de-novo-celular-dobravel/",
           "fonte": "Tecnoblog",
-          "data": "2026-12-28T19:20:26.000Z",
-          "fontes": 1
+          "data": "2026-12-29T14:53:44.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic",
-          "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-28T19:14:49.000Z",
-          "fontes": 1
+          "titulo": "Código-fonte do Windows 3.1 vaza na web com piadas sobre Trump e Bill Gates",
+          "link": "https://tecnoblog.net/noticias/codigo-fonte-do-windows-3-1-vaza-na-web-com-piadas-sobre-trump-e-bill-gates/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-29T09:48:27.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Galaxy Buds Active: novo fone esportivo da Samsung aparece em imagens",
-          "link": "https://canaltech.com.br/fone-de-ouvido/galaxy-buds-active-novo-fone-esportivo-da-samsung-aparece-em-imagens/",
+          "titulo": "Microsoft prepara driver nativo para deixar SSDs até 34% mais rápidos no Windows 11",
+          "link": "https://canaltech.com.br/hardware/microsoft-prepara-driver-nativo-para-deixar-ssds-ate-34-mais-rapidos-no-windows-11/",
           "fonte": "Canaltech",
-          "data": "2026-12-28T19:00:50.000Z",
-          "fontes": 1
+          "data": "2026-12-28T23:07:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Character.AI muda de dono: o que acontece com quem criou laços com chatbots?",
-          "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/character-ai-muda-de-dono-o-que-acontece-com-quem-criou-lacos-com-chatbots/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-28T18:40:50.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Seus dados no PlayStation agora podem ajudar a Sony a treinar modelos de IA",
-          "link": "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/",
+          "titulo": "iPhone 20 Pro pode ter tela OLED com tecnologia inédita da Samsung",
+          "link": "https://canaltech.com.br/smartphone/iphone-20-pro-pode-ter-tela-oled-com-tecnologia-inedita-da-samsung/",
           "fonte": "Canaltech",
-          "data": "2026-12-28T18:30:00.000Z",
+          "data": "2026-12-29T16:49:27.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Como a IA virou caçadora de mundos escondidos no Sistema Solar",
+          "link": "https://olhardigital.com.br/2026/12/29/ciencia-e-espaco/como-a-ia-virou-cacadora-de-mundos-escondidos-no-sistema-solar/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-29T14:27:41.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
+          "titulo": "Contratação pelos pequenos negócios contribui para desemprego cair a 5%, menor taxa da série histórica",
+          "link": "https://agenciasebrae.com.br/economia-e-politica/contratacao-pelos-pequenos-negocios-contribui-para-desemprego-cair-a-5-menor-taxa-da-serie-historica/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-12-29T16:18:55.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "SoftBank fecha 2026 com ações pela metade e sua aposta em IA em xeque",
+          "link": "https://startups.com.br/negocios/venture-capital/softbank-fecha-2026-com-acoes-pela-metade-e-sua-aposta-em-ia-em-xeque/",
+          "fonte": "Startups",
+          "data": "2026-12-29T14:20:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Renato Tocaxelli assume como Diretor de Cibersegurança na TIVIT",
+          "link": "https://startups.com.br/danca-das-cadeiras/renato-tocaxelli-assume-como-diretor-de-ciberseguranca-na-tivit/",
+          "fonte": "Startups",
+          "data": "2026-12-29T13:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos",
+          "link": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-12-29T11:44:25.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Bancos estatais da China elevam “muralha” contra ataques cibernéticos",
           "link": "https://neofeed.com.br/negocios/bancos-estatais-da-china-elevam-muralha-contra-ataques-ciberneticos/",
           "fonte": "NeoFeed",
           "data": "2026-12-28T18:17:25.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Chatbots abandonam conselho médico seguro quando pacientes insistem",
-          "link": "https://startups.com.br/negocios/inteligencia-artificial/chatbots-abandonam-conselho-medico-seguro-quando-pacientes-insistem/",
-          "fonte": "Startups",
-          "data": "2026-12-28T17:50:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Sam Altman, Mark Zuckerberg e o negócio (escondido) de sobreviver ao fim do mundo",
-          "link": "https://neofeed.com.br/negocios/sam-altman-mark-zuckerberg-e-o-negocio-escondido-de-sobreviver-ao-fim-do-mundo/",
-          "fonte": "NeoFeed",
-          "data": "2026-12-28T17:25:13.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
-          "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
-          "fonte": "Agência Sebrae",
-          "data": "2026-12-28T17:19:16.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Últimos dias de 2026: 4 decisões de carreira que ainda dá para tomar antes da virada do ano",
-          "link": "https://exame.com/carreira/ultimos-dias-de-2026-4-decisoes-de-carreira-que-ainda-da-para-tomar-antes-da-virada-do-ano/",
-          "fonte": "Exame",
-          "data": "2026-12-28T14:49:52.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Medida provisória abre crédito de R$ 3 bilhões para pagar precatórios do Fundef",
-          "link": "https://www.camara.leg.br/noticias/1332771-medida-provisoria-abre-credito-de-r-3-bilhoes-para-pagar-precatorios-do-fundef",
+          "titulo": "Comissão de Constituição e Justiça aprova programa de certificação do artesanato brasileiro",
+          "link": "https://www.camara.leg.br/noticias/1332975-comissao-de-constituicao-e-justica-aprova-programa-de-certificacao-do-artesanato-brasileiro",
           "fonte": "Agência Câmara",
-          "data": "2026-12-28T18:07:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Lei fixa idade máxima para ingresso nas polícias e nos bombeiros militares",
-          "link": "https://www.camara.leg.br/noticias/1332844-lei-fixa-idade-maxima-para-ingresso-nas-policias-e-nos-bombeiros-militares",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-28T18:02:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Senadores pregam diálogo após ataque dos EUA a Cuba",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
-          "fonte": "Agência Senado",
-          "data": "2026-12-28T17:41:08.000Z",
+          "data": "2026-12-29T16:41:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "CCT analisa projeto de combate à violência digital contra mulheres",
-          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cct-analisa-projeto-de-combate-a-violencia-digital-contra-mulheres",
+          "titulo": "Lei institui a Semana Nacional de Enfrentamento das Parasitoses Intestinais",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-institui-a-semana-nacional-de-enfrentamento-das-parasitoses-intestinais",
           "fonte": "Agência Senado",
-          "data": "2026-12-28T17:38:05.000Z",
+          "data": "2026-12-29T16:32:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Lula planeja carta a membros do Conselho de Segurança da ONU após ataque dos EUA a Cuba, diz Celso Amorim",
-          "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/lula-carta-conselho-seguranca-onu-ataque-eua-cuba-celso-amorim.ghtml",
+          "titulo": "Romaria de Veranópolis (RS) ganha reconhecimento nacional",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/romaria-de-veranopolis-rs-ganha-reconhecimento-nacional",
+          "fonte": "Agência Senado",
+          "data": "2026-12-29T16:29:48.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Cotado para o Ministério da Justiça, Marco Aurélio Carvalho terá desafio de articular reforma do Judiciário se assumir pasta",
+          "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/cotado-para-o-ministerio-da-justica-marco-aurelio-carvalho-tera-desafio-de-articular-reforma-do-judiciario-se-assumir-pasta.ghtml",
           "fonte": "g1",
-          "data": "2026-12-28T17:24:55.000Z",
+          "data": "2026-12-29T16:18:49.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Lula acerta troca no comando do Banco do Brasil e convida Rossano Maranhão para presidência",
+          "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-acerta-troca-no-comando-do-banco-do-brasil-e-convida-rossano-maranhao-para-presidencia.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-29T16:06:01.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Por que EUA bombardearam Cuba agora e o que se sabe sobre seus objetivos",
-          "link": "https://www.bbc.com/portuguese/articles/cqvggmlk7mm4o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Qual é a capacidade militar de Cuba e o que especialistas dizem sobre a ameaça de drones citada por Trump",
+          "link": "https://www.bbc.com/portuguese/articles/cm700e4z1l14o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-28T16:56:06.000Z",
+          "data": "2026-12-29T14:28:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Lideranças do governo Lula repudiam ataques dos EUA contra Cuba",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/liderancas-do-governo-lula-repudiam-ataques-dos-eua-contra-cuba",
+          "titulo": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
           "fonte": "Agência Brasil",
-          "data": "2026-12-28T14:04:00.000Z",
+          "data": "2026-12-29T13:44:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Cubanos tentam manter rotina após ataque do Estados Unidos",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-tentam-manter-rotina-apos-ataque-do-estados-unidos",
+          "titulo": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
           "fonte": "Agência Brasil",
-          "data": "2026-12-28T17:47:00.000Z",
-          "fontes": 1
+          "data": "2026-12-29T12:19:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Trump dá ultimato a Havana para negociar após ataques: 'Depois vamos agir'",
-          "link": "https://www.bbc.com/portuguese/watch/cmlyyel51qrwo?at_medium=RSS&at_campaign=rss",
+          "titulo": "EUA violaram direito internacional em Cuba? Quais as consequências para Trump?",
+          "link": "https://www.bbc.com/portuguese/articles/cmvgge379gp8o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-28T17:46:44.000Z",
+          "data": "2026-12-29T16:31:16.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Após ataque a Cuba, Trump ameaça regime com mesmo destino da Venezuela",
-          "link": "https://www.dw.com/pt-br/após-ataque-a-cuba-trump-ameaça-regime-com-mesmo-destino-da-venezuela/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "Por que a Presidência da França já não tem o poder de outros tempos",
+          "link": "https://www.dw.com/pt-br/por-que-a-presidência-da-frança-já-não-tem-o-poder-de-outros-tempos/a-80314970?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-28T16:54:00.000Z",
+          "data": "2026-12-29T15:33:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,38 +166,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Autônomos de alta renda têm mais tempo para inscrição no CNPJ técnico; entenda",
-          "link": "https://www.infomoney.com.br/minhas-financas/autonomos-de-alta-renda-tem-mais-tempo-para-inscricao-no-cnpj-tecnico-entenda/",
-          "fonte": "InfoMoney",
-          "data": "2026-12-28T18:29:55.000Z",
+          "titulo": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-29T16:27:34.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Novas regras do Pix: BC exige consentimento e espera de 24 horas para crédito",
-          "link": "https://www.infomoney.com.br/minhas-financas/novas-regras-do-pix-bc-exige-consentimento-e-espera-de-24-horas-para-credito/",
+          "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-29T13:17:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-29T16:25:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Dólar hoje cai ainda refletindo tensões entre Estados Unidos e Cuba",
+          "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/",
           "fonte": "InfoMoney",
-          "data": "2026-12-28T18:49:13.000Z",
+          "data": "2026-12-29T16:01:21.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-28T18:13:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-28T15:27:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Dólar oscila e Ibovespa recua em meio às tensões após o ataque dos EUA a Cuba",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
-          "fonte": "g1",
-          "data": "2026-12-28T12:00:24.000Z",
+          "titulo": "Google diz que hacker roubou código de dois modelos de IA Gemini em violação de dados",
+          "link": "https://www.infomoney.com.br/mercados/google-diz-que-hacker-roubou-codigo-de-dois-modelos-de-ia-gemini-em-violacao-de-dados/",
+          "fonte": "InfoMoney",
+          "data": "2026-12-29T15:34:54.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "O que se sabe sobre o ataque dos EUA a Cuba",
-          "link": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-o-ataque-dos-eua-a-cuba/a-80305861?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-28T16:24:00.000Z",
+          "titulo": "3 eixos para entender os efeitos do ataque dos EUA contra Cuba",
+          "link": "https://www.nexojornal.com.br/expresso/2026/12/28/ataque-eua-cuba-entenda",
+          "fonte": "Nexo",
+          "data": "2026-12-28T22:25:48.000Z",
           "fontes": 2,
           "tema": "politica-internacional"
         },
         {
-          "titulo": "Centro de treinamento de robôs tem aspecto sinistro – e 400 humanoides aprendendo a lavar louça",
-          "link": "https://super.abril.com.br/coluna/bruno-garattoni/centro-de-treinamento-de-robos-tem-aspecto-sinistro-e-400-humanoides-aprendendo-a-lavar-louca/",
+          "titulo": "Entenda as mudanças que devem deixar a gasolina mais cara em 2027",
+          "link": "https://canaltech.com.br/carros/entenda-as-mudancas-que-devem-deixar-a-gasolina-mais-cara-em-2027/",
+          "fonte": "Canaltech",
+          "data": "2026-12-29T16:30:08.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Por que especialistas questionam a \"ameaça de Cuba\" alegada por Trump",
+          "link": "https://www.dw.com/pt-br/por-que-especialistas-questionam-a-ameaça-de-cuba-alegada-por-trump/a-80313333?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-29T14:19:00.000Z",
+          "fontes": 1,
+          "tema": "politica-internacional"
+        },
+        {
+          "titulo": "Por que as casas dos EUA têm porão, mas isso não é comum no Brasil?",
+          "link": "https://super.abril.com.br/coluna/oraculo/por-que-as-casas-dos-eua-tem-porao-mas-isso-nao-e-comum-no-brasil/",
           "fonte": "Superinteressante",
-          "data": "2026-12-28T19:00:43.000Z",
+          "data": "2026-12-29T14:00:38.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "politica-internacional"
         },
         {
-          "titulo": "O que torna a ultrapassagem na estrada uma das manobras mais arriscadas?",
-          "link": "https://canaltech.com.br/carros/o-que-torna-a-ultrapassagem-na-estrada-uma-das-manobras-mais-arriscadas/",
-          "fonte": "Canaltech",
-          "data": "2026-12-28T16:05:05.000Z",
+          "titulo": "Como a CBS vai impactar o cidadão em 2027?",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/como-a-cbs-vai-impactar-o-cidadao-em-2027",
+          "fonte": "Agência Senado",
+          "data": "2026-12-29T12:49:03.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Quais carros a Chevrolet vai lançar no Brasil em 2027?",
-          "link": "https://canaltech.com.br/carros/quais-carros-a-chevrolet-vai-lancar-no-brasil-em-2027/",
-          "fonte": "Canaltech",
-          "data": "2026-12-27T20:04:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Celular x tablet gamer da RedMagic: em qual vale mais a pena para jogar?",
-          "link": "https://canaltech.com.br/smartphone/celular-x-tablet-gamer-da-redmagic-qual-vale-mais-a-pena-para-jogar/",
-          "fonte": "Canaltech",
-          "data": "2026-12-27T19:00:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "politica-nacional"
         }
       ]
     }

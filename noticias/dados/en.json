@@ -1,6 +1,6 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-28T19:47:10.617Z",
+  "atualizadoEm": "2026-12-29T16:57:40.922Z",
   "categorias": [
     {
       "id": "tecnologia",
@@ -10,34 +10,34 @@
           "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
           "fonte": "The Guardian",
           "data": "2026-12-28T14:35:19.000Z",
-          "fontes": 3
+          "fontes": 2
         },
         {
-          "titulo": "Scientists turned fish cells into lasers",
-          "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-28T19:35:02.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Why zombie-ant corpses linger longer",
-          "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-28T17:05:07.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-          "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+          "titulo": "Google says hackers stole code linked to Gemini AI models over Christmas",
+          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
           "fonte": "The Guardian",
-          "data": "2026-12-28T14:15:21.000Z",
+          "data": "2026-12-29T16:12:23.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Indian courts have more than 50 million pending cases - can AI help?",
-          "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+          "titulo": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+          "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-29T13:00:18.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+          "fonte": "NPR",
+          "data": "2026-12-29T10:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+          "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-28T00:20:31.000Z",
+          "data": "2026-12-29T01:44:59.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "'I'm not a size 10!' - Your rights to return Christmas presents",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-28T09:25:52.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-28T08:29:23.000Z",
-          "fontes": 1
-        },
-        {
           "titulo": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
           "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
           "data": "2026-12-28T03:37:58.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "US and China agree to extend trade truce by six months",
+          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-24T14:25:11.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+          "fonte": "NPR",
+          "data": "2026-12-26T00:01:13.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-          "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-27T19:16:26.000Z",
+          "titulo": "How AI companies can avoid paying their fair share",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+          "fonte": "NPR",
+          "data": "2026-12-25T12:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Historic Paris BHV department store closes after 170 years",
-          "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+          "titulo": "Man who sofa surfed for two years calls for housing action",
+          "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-27T16:09:39.000Z",
+          "data": "2026-12-29T07:10:17.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Live updates: Trump defends Cuba attack as Democrats vow action",
-          "link": "https://thehill.com/homenews/administration/6303569-live-updates-trump-us-military-strikes-cuba/",
+          "titulo": "Live updates: Waltz defends Cuba strikes amid criticism at UN Security Council emergency meeting",
+          "link": "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/",
           "fonte": "The Hill",
-          "data": "2026-12-28T18:48:00.000Z",
-          "fontes": 2
+          "data": "2026-12-29T16:38:21.000Z",
+          "fontes": 3
         },
         {
-          "titulo": "5 takeaways on Cuba strikes as Trump says 'we're not finished'",
-          "link": "https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/",
-          "fonte": "The Hill",
-          "data": "2026-12-28T17:32:05.000Z",
-          "fontes": 2
+          "titulo": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+          "link": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
+          "fonte": "Politico",
+          "data": "2026-12-29T01:30:00.000Z",
+          "fontes": 3
         },
         {
-          "titulo": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "fonte": "NPR",
-          "data": "2026-12-28T19:30:58.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "What we know about the U.S. military strike on Cuba",
-          "link": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+          "titulo": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
+          "link": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes",
           "fonte": "PBS NewsHour",
-          "data": "2026-12-28T18:36:25.000Z",
+          "data": "2026-12-29T16:27:04.000Z",
           "fontes": 1
         },
         {
-          "titulo": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+          "titulo": "Trump announces 'final' prisoner exchange between Ukraine, Russia",
+          "link": "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/",
+          "fonte": "The Hill",
+          "data": "2026-12-29T16:14:35.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
           "fonte": "NPR",
-          "data": "2026-12-28T15:00:24.000Z",
+          "data": "2026-12-29T15:52:49.000Z",
           "fontes": 1
         }
       ]
@@ -126,10 +126,17 @@
       "id": "economia",
       "itens": [
         {
+          "titulo": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+          "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+          "fonte": "The Guardian",
+          "data": "2026-12-29T11:00:50.000Z",
+          "fontes": 2
+        },
+        {
           "titulo": "London has had biggest exodus of residents among global capitals, says OECD",
           "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
           "fonte": "The Guardian",
-          "data": "2026-12-28T19:39:02.000Z",
+          "data": "2026-12-29T15:24:45.000Z",
           "fontes": 1
         },
         {
@@ -140,24 +147,17 @@
           "fontes": 1
         },
         {
-          "titulo": "A look at the U.S. economy in 2026",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
-          "fonte": "NPR",
-          "data": "2026-12-28T09:49:46.000Z",
+          "titulo": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+          "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+          "fonte": "The Guardian",
+          "data": "2026-12-29T15:00:02.000Z",
           "fontes": 1
         },
         {
-          "titulo": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-          "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-          "fonte": "CNBC",
-          "data": "2026-12-28T03:51:54.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Japan’s megabanks are betting billions on India’s credit boom",
-          "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-          "fonte": "CNBC",
-          "data": "2026-12-28T02:01:54.000Z",
+          "titulo": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+          "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+          "fonte": "The Guardian",
+          "data": "2026-12-29T10:09:46.000Z",
           "fontes": 1
         }
       ]
@@ -166,42 +166,42 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak",
-          "link": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
+          "titulo": "What’s next after the Cuba strikes",
+          "link": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
+          "fonte": "Politico",
+          "data": "2026-12-29T10:45:00.000Z",
+          "fontes": 2,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
+          "link": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
           "fonte": "Smithsonian",
-          "data": "2026-12-28T13:00:00.000Z",
+          "data": "2026-12-29T14:34:45.000Z",
           "fontes": 1,
           "tema": "economia"
         },
         {
-          "titulo": "Christa Pike, more botched executions and a firing squad: How death row took center stage in 2026",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-          "fonte": "NPR",
-          "data": "2026-12-28T10:00:00.000Z",
+          "titulo": "What we know about the U.S. military strike on Cuba",
+          "link": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-28T18:36:25.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "SNAP and Medicaid changes could affect millions. What can the new Congress do?",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6045925/snap-and-medicaid-changes-could-affect-millions-what-can-the-new-congress-do",
-          "fonte": "NPR",
-          "data": "2026-12-28T09:45:13.000Z",
+          "titulo": "Why zombie-ant corpses linger longer",
+          "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-28T17:05:07.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "Are Boxing Day sales as popular as they used to be?",
-          "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-26T16:45:35.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
-          "link": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+          "titulo": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+          "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
           "fonte": "The Guardian",
-          "data": "2026-12-26T15:00:24.000Z",
+          "data": "2026-12-28T14:15:21.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         }
