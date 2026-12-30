@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-29T16:57:40.922Z",
+  "atualizadoEm": "2026-12-30T16:49:37.573Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-          "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+          "titulo": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+          "link": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
           "fonte": "The Guardian",
-          "data": "2026-12-28T14:35:19.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Google says hackers stole code linked to Gemini AI models over Christmas",
-          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-          "fonte": "The Guardian",
-          "data": "2026-12-29T16:12:23.000Z",
+          "data": "2026-12-30T16:00:26.000Z",
           "fontes": 1
         },
         {
-          "titulo": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-          "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-29T13:00:18.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-          "fonte": "NPR",
-          "data": "2026-12-29T10:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-          "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+          "titulo": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-29T01:44:59.000Z",
+          "data": "2026-12-30T15:32:19.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
+          "link": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
+          "fonte": "The Guardian",
+          "data": "2026-12-30T15:00:24.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+          "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-30T13:00:27.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+          "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+          "fonte": "Ars Technica",
+          "data": "2026-12-30T12:00:04.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-28T03:37:58.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "US and China agree to extend trade truce by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-24T14:25:11.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
-          "link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
-          "fonte": "NPR",
-          "data": "2026-12-26T00:01:13.000Z",
+          "data": "2026-12-30T16:27:31.000Z",
           "fontes": 1
         },
         {
-          "titulo": "How AI companies can avoid paying their fair share",
-          "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-          "fonte": "NPR",
-          "data": "2026-12-25T12:00:00.000Z",
+          "titulo": "Google says cutting-edge AI code stolen in Christmas hack",
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2026-12-30T10:47:35.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Man who sofa surfed for two years calls for housing action",
-          "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+          "titulo": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+          "fonte": "NPR",
+          "data": "2026-12-30T10:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Why are there so many Yemeni coffeeshops popping up?",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
+          "fonte": "NPR",
+          "data": "2026-12-29T21:44:59.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Young people have 'important part' in politics",
+          "link": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-29T07:10:17.000Z",
+          "data": "2026-12-30T06:38:21.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Live updates: Waltz defends Cuba strikes amid criticism at UN Security Council emergency meeting",
-          "link": "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/",
+          "titulo": "Cuba strikes spark debate over Trump’s war power authority: Join the live discussion",
+          "link": "https://thehill.com/newsletters/the-gavel/the-gavel-live-briefing/6308111-cuba-strikes-legal-questions-trump-war-powers-live-discussion/",
           "fonte": "The Hill",
-          "data": "2026-12-29T16:38:21.000Z",
-          "fontes": 3
+          "data": "2026-12-30T16:25:28.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
-          "link": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
-          "fonte": "Politico",
-          "data": "2026-12-29T01:30:00.000Z",
-          "fontes": 3
+          "titulo": "Strike near Strait of Hormuz leaves vessel on fire",
+          "link": "https://thehill.com/policy/international/6308184-projectile-hit-vehicle-carrier/",
+          "fonte": "The Hill",
+          "data": "2026-12-30T16:48:06.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
-          "link": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes",
+          "titulo": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
+          "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument",
           "fonte": "PBS NewsHour",
-          "data": "2026-12-29T16:27:04.000Z",
+          "data": "2026-12-30T16:22:17.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Trump announces 'final' prisoner exchange between Ukraine, Russia",
-          "link": "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/",
-          "fonte": "The Hill",
-          "data": "2026-12-29T16:14:35.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+          "titulo": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
           "fonte": "NPR",
-          "data": "2026-12-29T15:52:49.000Z",
+          "data": "2026-12-30T12:19:32.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
+          "fonte": "NPR",
+          "data": "2026-12-30T12:02:54.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
-          "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+          "titulo": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
+          "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
           "fonte": "The Guardian",
-          "data": "2026-12-29T11:00:50.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "London has had biggest exodus of residents among global capitals, says OECD",
-          "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-          "fonte": "The Guardian",
-          "data": "2026-12-29T15:24:45.000Z",
+          "data": "2026-12-30T16:40:58.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
-          "fonte": "NPR",
-          "data": "2026-12-28T09:50:07.000Z",
+          "titulo": "‘Used the resources and cooked the planet’: views on the UK’s postwar generation",
+          "link": "https://www.theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
+          "fonte": "The Guardian",
+          "data": "2026-12-30T12:10:13.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
-          "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+          "titulo": "Forget the corporate ladder: gen Zers are building careers through content creation",
+          "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
           "fonte": "The Guardian",
-          "data": "2026-12-29T15:00:02.000Z",
+          "data": "2026-12-30T11:00:18.000Z",
           "fontes": 1
         },
         {
-          "titulo": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-          "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+          "titulo": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
           "fonte": "The Guardian",
-          "data": "2026-12-29T10:09:46.000Z",
+          "data": "2026-12-30T08:00:15.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+          "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+          "fonte": "The Guardian",
+          "data": "2026-12-30T06:00:13.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "What’s next after the Cuba strikes",
-          "link": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
-          "fonte": "Politico",
-          "data": "2026-12-29T10:45:00.000Z",
-          "fontes": 2,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
-          "link": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
-          "fonte": "Smithsonian",
-          "data": "2026-12-29T14:34:45.000Z",
-          "fontes": 1,
-          "tema": "economia"
-        },
-        {
-          "titulo": "What we know about the U.S. military strike on Cuba",
-          "link": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-28T18:36:25.000Z",
+          "titulo": "How an 'America First' roster cap hurts American college athletes",
+          "link": "https://thehill.com/opinion/congress-blog/6306344-protect-college-sports-act-controversy/",
+          "fonte": "The Hill",
+          "data": "2026-12-30T15:30:00.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "Why zombie-ant corpses linger longer",
-          "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-          "fonte": "Ars Technica",
-          "data": "2026-12-28T17:05:07.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-          "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+          "titulo": "Everything everywhere not all at once: why scientists are working to redefine the second",
+          "link": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
           "fonte": "The Guardian",
-          "data": "2026-12-28T14:15:21.000Z",
+          "data": "2026-12-30T14:00:26.000Z",
           "fontes": 1,
           "tema": "tecnologia"
+        },
+        {
+          "titulo": "How the social safety net has shrunk under Trump",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+          "fonte": "NPR",
+          "data": "2026-12-30T10:00:00.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+          "link": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+          "fonte": "The Guardian",
+          "data": "2026-12-30T08:00:16.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "How deportees from U.S. overpowered guards and escaped plane in Ecuador",
+          "link": "https://www.pbs.org/newshour/show/how-deportees-from-u-s-overpowered-guards-and-escaped-plane-in-ecuador",
+          "fonte": "PBS NewsHour",
+          "data": "2026-12-29T23:35:39.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
         }
       ]
     }
