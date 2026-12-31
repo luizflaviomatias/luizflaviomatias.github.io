@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-30T16:49:37.573Z",
+  "atualizadoEm": "2026-12-31T16:58:55.068Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
-          "link": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
-          "fonte": "El País",
-          "data": "2026-12-29T17:20:33.000Z",
+          "titulo": "Las mejores películas de ciencia ficción que celebran el fin de año (sí, existen)",
+          "link": "https://hipertextual.com/cine-television/las-mejores-peliculas-de-ciencia-ficcion-que-celebran-el-fin-de-ano-si-existen/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-31T10:00:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Las 10 mejores películas de 2026 (y dónde puedes verlas)",
-          "link": "https://hipertextual.com/cine-television/las-10-mejores-peliculas-de-2026-y-donde-puedes-verlas/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-30T16:31:12.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Marvel prepara un mapa del canon del UCM: ya no puede seguir su propia historia de memoria",
-          "link": "https://hipertextual.com/cine-television/kevin-feige-marvel-mapa-del-canon-ucm/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-30T16:30:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Si asaltas la nevera de madrugada y te saltas el desayuno, la ciencia tiene malas noticias para tu hígado",
-          "link": "https://www.xataka.com/medicina-y-salud/asaltas-nevera-madrugada-te-saltas-desayuno-ciencia-tiene-malas-noticias-para-tu-higado",
+          "titulo": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
+          "link": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
           "fonte": "Xataka",
-          "data": "2026-12-30T16:00:53.000Z",
+          "data": "2026-12-31T16:00:49.000Z",
           "fontes": 1
         },
         {
-          "titulo": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
-          "link": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+          "titulo": "OpenAI dice haber demostrado la conjetura de Beal, otro problema matemático de un millón de dólares",
+          "link": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
+          "fonte": "Genbeta",
+          "data": "2026-12-31T16:00:49.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "XTEINK X4 Classic, análisis: quién me iba a decir que el accesorio perfecto para leer venía pegado al móvil",
+          "link": "https://www.xataka.com/analisis/xteink-x4-classic-analisis-caracteristicas-precio-especificaciones",
           "fonte": "Xataka",
-          "data": "2026-12-30T15:13:48.000Z",
+          "data": "2026-12-31T15:00:48.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+          "link": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+          "fonte": "El País",
+          "data": "2026-12-31T12:00:56.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Enagás alcanza el 49,5% de la francesa Teréga al comprar un 18% a EDF por 311 millones",
-          "link": "https://www.expansion.com/empresas/energia/2026/12/30/enagas-alcanza-49-5-francesa-terega-comprar-18-edf-311-millones.html",
-          "fonte": "Expansión",
-          "data": "2026-12-30T13:17:43.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Aedas nombra a Jordi Argemí nuevo consejero delegado tras la salida de Borja García-Egotxeaga",
-          "link": "https://cincodias.elpais.com/companias/2026-12-30/aedas-nombra-a-jordi-argemi-nuevo-consejero-delegado-tras-la-salida-de-borja-garcia-egotxeaga.html",
+          "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-30T13:12:09.000Z",
+          "data": "2026-12-31T13:03:19.000Z",
           "fontes": 1
         },
         {
-          "titulo": "España oficializa su candidatura para acoger la gigafactoría de IA",
-          "link": "https://www.expansion.com/catalunya/2026/12/30/espana-oficializa-candidatura-acoger-gigafactoria-ia.html",
+          "titulo": "Mercadona, Lidl, Aldi o Dia: ¿qué supermercado ha abierto más tiendas en España en 2026?",
+          "link": "https://www.expansion.com/empresas/distribucion/2026/12/31/mercadona-lidl-aldi-dia-supermercado-abierto-tiendas-espana-2026.html",
           "fonte": "Expansión",
-          "data": "2026-12-30T11:43:20.000Z",
+          "data": "2026-12-31T09:33:27.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Telefónica, Stellantis, PowerCo y Orange lideraron las ayudas públicas en 2024",
-          "link": "https://cincodias.elpais.com/companias/2026-12-29/telefonica-stellantis-powerco-y-orange-lideraron-las-ayudas-publicas-en-2024.html",
+          "titulo": "Creuers del Port de Barcelona reduce ingresos y ganancias por la mayor competencia",
+          "link": "https://www.expansion.com/catalunya/2026/12/31/creuers-port-barcelona-reduce-ingresos-ganancias-mayor-competencia.html",
+          "fonte": "Expansión",
+          "data": "2026-12-31T07:48:20.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
+          "link": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-29T13:55:12.000Z",
+          "data": "2026-12-31T04:30:01.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Ferrovial, Elecnor y Rover se disputan electrificar el AVE polaco",
-          "link": "https://www.expansion.com/empresas/transporte/2026/12/30/ferrovial-elecnor-rover-disputan-electrificar-ave-polaco.html",
-          "fonte": "Expansión",
-          "data": "2026-12-30T08:32:41.000Z",
+          "titulo": "Si quiere sacar brillo a sus ahorros, mire lo que hacen los maoríes en Nueva Zelanda: “Hemos pasado de gestionar cada uno su dinero a una empresa multimillonaria”",
+          "link": "https://elpais.com/economia/negocios/2026-12-31/si-quiere-sacar-brillo-a-sus-ahorros-mire-lo-que-hacen-los-maories-en-nueva-zelanda-hemos-pasado-de-gestionar-cada-uno-su-dinero-a-una-empresa-multimillonaria.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-31T04:30:01.000Z",
           "fontes": 1
         }
       ]
@@ -86,39 +86,39 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Sánchez despide el año con un homenaje en la tumba de Manuel Azaña en Francia",
-          "link": "https://www.abc.es/espana/sanchez-despide-ano-homenaje-tumba-manuel-azana-20261230114703-nt.html",
+          "titulo": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura de la que excluye a Bildu",
+          "link": "https://www.abc.es/espana/feijoo-arrancara-enero-ronda-contactos-investidura-excluye-20261231102128-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-30T16:12:27.000Z",
-          "fontes": 4
-        },
-        {
-          "titulo": "Interior traslada a Sito Miñanco desde la cárcel pontevedresa de A Lama a la de Córdoba",
-          "link": "https://elpais.com/espana/2026-12-30/interior-traslada-a-sito-minanco-desde-la-carcel-pontevedresa-de-a-lama-a-la-de-cordoba.html",
-          "fonte": "El País",
-          "data": "2026-12-30T10:09:09.000Z",
+          "data": "2026-12-31T13:00:02.000Z",
           "fontes": 2
         },
         {
-          "titulo": "España y Francia acuerdan con la aseguradora del ‘Prestige’ zanjar las reclamaciones 24 años después",
-          "link": "https://elpais.com/espana/galicia/2026-12-30/espana-y-francia-acuerdan-con-la-aseguradora-del-prestige-zanjar-las-reclamaciones-24-anos-despues.html",
-          "fonte": "El País",
-          "data": "2026-12-30T09:05:50.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "La presidenta del Congreso anuncia la designación de Feijóo como candidato a la investidura aún sin fecha de celebración pero \"cuanto antes\"",
-          "link": "https://www.elmundo.es/espana/2026/12/29/6b33b269fdddff34458b4585.html",
+          "titulo": "Sánchez viaja a Francia para hacer una simbólica ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
+          "link": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
           "fonte": "El Mundo",
-          "data": "2026-12-29T16:22:04.000Z",
+          "data": "2026-12-30T12:21:11.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
-          "link": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
+          "titulo": "El origen de las uvas 'auténticas' para Nochevieja: el secreto de su maduración",
+          "link": "https://www.abc.es/espana/comunidad-valenciana/alicante/origen-uvas-autenticas-nochevieja-secreto-maduracion-20261231173821-nt.html",
+          "fonte": "ABC",
+          "data": "2026-12-31T16:39:21.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"",
+          "link": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
           "fonte": "El Mundo",
-          "data": "2026-12-29T15:56:16.000Z",
-          "fontes": 2
+          "data": "2026-12-31T13:16:46.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+          "link": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+          "fonte": "elDiario.es",
+          "data": "2026-12-31T12:04:22.000Z",
+          "fontes": 1
         }
       ]
     },
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "La Agencia Tributaria alerta de un segundo acceso no autorizado a datos de los contribuyentes en menos de diez días",
-          "link": "https://www.eldiario.es/economia/agencia-tributaria-alerta-segundo-acceso-no-autorizado-datos-contribuyentes-diez-dias_1_13765177.html",
+          "titulo": "Doce meses de récords pese a las guerras y la burbuja de la IA: el Ibex cierra su cuarto año en verde y sube un 13%",
+          "link": "https://www.eldiario.es/economia/doce-meses-records-pese-guerras-burbuja-ia-ibex-cierra-cuarto-ano-verde-sube-13_1_13768223.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-29T17:27:06.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "\"Vacas lecheras\": la filtración de los insultos del CEO de la dueña de Gucci a sus mejores clientes provoca un descalabro en Bolsa",
-          "link": "https://www.eldiario.es/economia/vacas-lecheras-filtracion-insultos-ceo-gucci-mejores-clientes-provoca-descalabro-bolsa_1_13766887.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-30T14:41:00.000Z",
+          "data": "2026-12-31T13:23:51.000Z",
           "fontes": 1
         },
         {
-          "titulo": "La tasa de ahorro de los hogares cae al 9,9%, su nivel más bajo desde 2022",
-          "link": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
+          "titulo": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
+          "link": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
           "fonte": "El País",
-          "data": "2026-12-30T10:47:20.000Z",
+          "data": "2026-12-31T12:14:14.000Z",
           "fontes": 1
         },
         {
-          "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-          "link": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+          "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
+          "link": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
           "fonte": "El País",
-          "data": "2026-12-30T08:44:28.000Z",
+          "data": "2026-12-31T12:06:15.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El gas y la falta de viento suben el precio mayorista de la luz a su máximo en cuatro años",
-          "link": "https://www.eldiario.es/economia/gas-falta-viento-suben-precio-mayorista-luz-maximo-cuatro-anos_1_13766584.html",
+          "titulo": "Adif limita a 120 km/h un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
+          "link": "https://www.eldiario.es/economia/adif-limita-velocidad-120-km-h-20-kilometros-linea-alta-velocidad-madrid-andalucia_1_13768193.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-30T12:52:36.000Z",
+          "data": "2026-12-31T11:22:56.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
+          "link": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
+          "fonte": "El País",
+          "data": "2026-12-31T11:09:22.000Z",
           "fontes": 1
         }
       ]
@@ -166,44 +166,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "Unas extrañas piezas de madera recuperadas hace más de un siglo en Dinamarca podrían revelar una tecnología olvidada de la Edad de Piedra",
-          "link": "https://muyinteresante.okdiario.com/historia/armas-caza-mesolitico-dinamarca-bumeran-prehistorico.html",
-          "fonte": "Muy Interesante",
-          "data": "2026-12-30T10:14:41.000Z",
+          "titulo": "150 millones de euros, tres plantas y cuatro horas de autonomía: así es el gran complejo de baterías que Sungrow prepara en Castellón",
+          "link": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
+          "fonte": "Xataka",
+          "data": "2026-12-31T11:00:52.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
-          "link": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC Mundo",
-          "data": "2026-12-30T04:58:22.000Z",
+          "titulo": "El negocio (millonario) del sueño: cómo nos han convencido para pagar por dispositivos que controlan el descanso, cuando las alternativas más efectivas son gratis",
+          "link": "https://elpais.com/estilo-de-vida/2026-12-31/el-negocio-del-sueno-por-que-es-mejor-cambiar-de-habitos-para-favorecerlo-antes-que-tratar-de-controlarlo-con-el-uso-de-tecnologia.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-31T04:30:00.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "negocios"
         },
         {
-          "titulo": "Masculinidad fragmentada: ¿qué significa ser hombre en 2027?",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-30/masculinidad-fragmentada-que-significa-ser-hombre-en-2027.html",
-          "fonte": "El País",
-          "data": "2026-12-30T04:40:00.000Z",
+          "titulo": "Más de 200 portátiles Asus sufren un fallo de seguridad grave que no será corregido: ¿está el tuyo en la lista?",
+          "link": "https://hipertextual.com/hardware/vulnerabilidad-touchpad-portatiles-asus/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-30T18:40:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Xiaomi sigue ganando terreno y hunde hasta el mínimo el precio de su monitor A27Qi 2026",
+          "link": "https://muyinteresante.okdiario.com/bazar/xiaomi-sigue-ganando-terreno-y-hunde-hasta-el-minimo-el-precio-de-su-monitor-a27qi-2026.html",
+          "fonte": "Muy Interesante",
+          "data": "2026-12-30T17:36:10.000Z",
           "fontes": 1,
           "tema": "economia"
         },
         {
-          "titulo": "¿Por qué la batería del móvil dura cada vez menos si los teléfonos son más inteligentes?",
-          "link": "https://elpais.com/tecnologia/2026-12-30/por-que-la-bateria-del-movil-dura-cada-vez-menos-si-los-telefonos-son-mas-inteligentes.html",
-          "fonte": "El País",
-          "data": "2026-12-30T04:30:01.000Z",
+          "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+          "link": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC Mundo",
+          "data": "2026-12-30T17:30:49.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Google da el último sorpasso del año mediante la liquidación de su smartphone Pixel 11 Pro",
-          "link": "https://muyinteresante.okdiario.com/bazar/google-da-el-ultimo-sorpasso-del-ano-mediante-la-liquidacion-de-su-smartphone-pixel-11-pro.html",
-          "fonte": "Muy Interesante",
-          "data": "2026-12-29T19:15:00.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "economia"
         }
       ]
     }

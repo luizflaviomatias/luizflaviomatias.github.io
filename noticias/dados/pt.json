@@ -1,43 +1,43 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-30T16:49:37.573Z",
+  "atualizadoEm": "2026-12-31T16:58:55.068Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Anthropic admite que Claude também coletava dados de celulares",
-          "link": "https://tecnoblog.net/noticias/anthropic-admite-que-claude-tambem-coletava-dados-de-celulares/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-30T12:16:45.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Galaxy S27 Ultra pode perder câmera com zoom óptico de 3x",
-          "link": "https://tecnoblog.net/noticias/galaxy-s27-ultra-pode-perder-camera-com-zoom-optico-de-3x/",
-          "fonte": "Tecnoblog",
-          "data": "2026-12-29T17:03:17.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Abrir a geladeira para refrescar a cozinha funciona? Ciência explica",
-          "link": "https://canaltech.com.br/eletro/abrir-a-geladeira-para-refrescar-a-cozinha-funciona-ciencia-explica/",
-          "fonte": "Canaltech",
-          "data": "2026-12-30T16:08:12.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Pelo Retrovisor 2026: os fatos que marcaram o ano das big techs",
-          "link": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-2026-big-techs/",
+          "titulo": "Os jogos mais aguardados de 2027: confira os principais lançamentos previstos",
+          "link": "https://olhardigital.com.br/2026/12/31/games-e-consoles/jogos-mais-aguardados-2027-calendario-lancamentos/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-30T16:07:18.000Z",
+          "data": "2026-12-31T14:00:00.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "iPhone 16e: quanto vale pagar depois em 2027?",
+          "link": "https://canaltech.com.br/smartphone/iphone-16e-quanto-vale-pagar-depois-em-2027/",
+          "fonte": "Canaltech",
+          "data": "2026-12-31T16:00:04.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Farol amarelado no carro pode dar multa? Veja o que diz a lei",
-          "link": "https://canaltech.com.br/carros/farol-amarelado-no-carro-da-multa-veja-o-que-diz-a-lei/",
+          "titulo": "Mega da virada: até que horas posso apostar?",
+          "link": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mega-da-virada-ate-que-horas-posso-apostar/",
+          "fonte": "Olhar Digital",
+          "data": "2026-12-31T16:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Noventiq lança SOC no Brasil com tecnologia Microsoft e monitoramento de ameaças 24 horas por dia",
+          "link": "https://tecnoblog.net/publieditoriais/noventiq-lanca-soc-no-brasil-com-tecnologia-microsoft-e-monitoramento-de-ameacas-24-horas-por-dia/",
+          "fonte": "Tecnoblog",
+          "data": "2026-12-31T15:31:54.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "5 tecnologias para carros que marcaram o ano de 2026",
+          "link": "https://canaltech.com.br/carros/5-tecnologias-para-carros-que-marcaram-o-ano-de-2026/",
           "fonte": "Canaltech",
-          "data": "2026-12-30T16:00:00.000Z",
+          "data": "2026-12-31T15:01:00.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "GPA fecha acordo bilionário com o Fisco e muda a agenda para 2027",
-          "link": "https://neofeed.com.br/negocios/gpa-fecha-acordo-bilionario-com-o-fisco-e-muda-a-agenda-para-2027/",
-          "fonte": "NeoFeed",
-          "data": "2026-12-30T16:48:52.000Z",
+          "titulo": "Cerca de 4 milhões de MEI terão as dívidas com a União perdoadas nesta sexta-feira (1º)",
+          "link": "https://agenciasebrae.com.br/economia-e-politica/cerca-de-4-milhoes-de-mei-terao-as-dividas-com-a-uniao-perdoadas-nesta-sexta-feira-1o/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-12-31T15:55:02.000Z",
           "fontes": 1
         },
         {
-          "titulo": "O que vem a seguir para a CSN após alívio de R$ 6,6 bilhões",
-          "link": "https://neofeed.com.br/negocios/o-que-vem-a-seguir-para-a-csn-apos-alivio-de-r-66-bilhoes/",
-          "fonte": "NeoFeed",
-          "data": "2026-12-30T16:19:29.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Conheça os três vencedores do Startup Sprint, o hackathon de startups com IA",
-          "link": "https://startups.com.br/negocios/conheca-os-tres-vencedores-do-startup-sprint-o-hackathon-de-startups-com-ia/",
-          "fonte": "Startups",
-          "data": "2026-12-30T15:26:07.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Marvee contrata Bruno Silva como CTO",
-          "link": "https://startups.com.br/danca-das-cadeiras/marvee-contrata-bruno-silva-como-cto/",
-          "fonte": "Startups",
-          "data": "2026-12-30T13:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "2026, o ano em que o Brasil bateu recorde de alertas de desastres climáticos",
-          "link": "https://exame.com/esg/2026-o-ano-em-que-o-brasil-bateu-recorde-de-alertas-de-desastres-climaticos/",
+          "titulo": "Millennials acumulam cursos e contatos, mas constroem pouco com eles. Veja 4 formas de começar",
+          "link": "https://exame.com/carreira/millennials-acumulam-cursos-e-contatos-mas-constroem-pouco-com-eles-veja-4-formas-de-comecar/",
           "fonte": "Exame",
-          "data": "2026-12-30T12:00:17.000Z",
+          "data": "2026-12-31T11:26:45.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Como a Granola AI criou uma legião de fãs para um app de anotações e multiplicou a receita por 10",
+          "link": "https://exame.com/carreira/como-a-granola-ai-criou-uma-legiao-de-fas-para-um-app-de-anotacoes-e-multiplicou-a-receita-por-10/",
+          "fonte": "Exame",
+          "data": "2026-12-31T11:04:11.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Feira do Empreendedor 2027 abre pré-inscrições para mais de mil reuniões de negócios",
+          "link": "https://agenciasebrae.com.br/economia-e-politica/feira-do-empreendedor-2027-abre-pre-inscricoes-para-mais-de-mil-reunioes-de-negocios/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-12-30T22:43:21.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "A próxima fronteira da liderança: como gerir equipes de pessoas e agentes de IA",
+          "link": "https://startups.com.br/artigo/a-proxima-fronteira-da-lideranca-como-gerir-equipes-de-pessoas-e-agentes-de-ia/",
+          "fonte": "Startups",
+          "data": "2026-12-30T20:16:00.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Comissão de Constituição e Justiça analisou quase 300 matérias em 2026",
-          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-constituicao-e-justica-analisou-quase-300-materias-em-2026",
-          "fonte": "Agência Senado",
-          "data": "2026-12-30T14:17:48.000Z",
+          "titulo": "Lula diz que buscará posto para Marina Silva a nível internacional",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-31T00:45:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Pessoas com visão monocular ganham símbolo de acessibilidade",
-          "link": "https://www12.senado.leg.br/noticias/audios/2026/12/pessoas-com-visao-monocular-ganham-simbolo-de-acessibilidade",
-          "fonte": "Agência Senado",
-          "data": "2026-12-30T11:39:49.000Z",
+          "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-30T22:51:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Lula assume seu quarto mandato em 5 de janeiro com festa na Esplanada dos Ministérios",
-          "link": "https://www.camara.leg.br/noticias/1332451-lula-assume-seu-quarto-mandato-em-5-de-janeiro-com-festa-na-esplanada-dos-ministerios",
+          "titulo": "Lei prorroga até 2030 incentivo à inovação pelo BNDES",
+          "link": "https://www.camara.leg.br/noticias/1333336-lei-prorroga-ate-2030-incentivo-a-inovacao-pelo-bndes",
           "fonte": "Agência Câmara",
-          "data": "2026-12-29T18:37:00.000Z",
+          "data": "2026-12-30T18:18:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Lei inclui educação financeira no currículo das escolas",
-          "link": "https://www.camara.leg.br/noticias/1333218-lei-inclui-educacao-financeira-no-curriculo-das-escolas",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-30T15:55:00.000Z",
+          "titulo": "Fachin diz que confiança do povo no Judiciário depende da conduta de magistrados, defende ética e regras claras de remuneração",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/31/em-mensagem-de-fim-de-ano-fachin-diz-que-confianca-da-sociedade-no-judiciario-depende-da-conduta-de-juizes.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-31T14:45:45.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Trump decide enviar representante para posse de Lula",
-          "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/trump-decide-enviar-representante-para-posse-de-lula.ghtml",
+          "titulo": "Decisão de Moraes dá fôlego a candidaturas de Marinho e Tereza na disputa contra Alcolumbre no Senado",
+          "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/decisao-de-moraes-da-folego-a-candidaturas-de-marinho-e-tereza-na-disputa-contra-alcolumbre-no-senado.ghtml",
           "fonte": "g1",
-          "data": "2026-12-30T15:51:17.000Z",
+          "data": "2026-12-31T13:38:29.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Juristas dizem que ataque dos EUA a Cuba viola direito internacional",
-          "link": "https://www.dw.com/pt-br/juristas-dizem-que-ataque-dos-eua-a-cuba-viola-direito-internacional/a-80312134?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-29T19:57:00.000Z",
-          "fontes": 3
-        },
-        {
-          "titulo": "Milei e Bukele apoiam Trump no ataque a Cuba",
-          "link": "https://www.dw.com/pt-br/milei-e-bukele-apoiam-trump-no-ataque-a-cuba/a-80319338?maca=bra-rss-br-all-1030-xml-mrss",
-          "fonte": "DW Brasil",
-          "data": "2026-12-30T10:32:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-29T12:19:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-30T12:28:00.000Z",
+          "titulo": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
+          "link": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-31T16:44:57.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Unicef: após cheias no Equador, crianças correm risco de doenças",
-          "link": "https://news.un.org/feed/view/pt/story/2026/12/1855272",
-          "fonte": "ONU News",
-          "data": "2026-12-30T12:00:00.000Z",
+          "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-31T15:46:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Parte da obra de Bertolt Brecht entra em domínio público na Alemanha",
+          "link": "https://www.dw.com/pt-br/parte-da-obra-de-bertolt-brecht-entra-em-domínio-público-na-alemanha/a-80325320?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2026-12-31T13:07:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
+          "link": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-31T12:02:18.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Após ataque a Cuba, Trump reúne apoio de aliados latino-americanos",
+          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-30T22:17:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,6 +166,13 @@
       "id": "economia",
       "itens": [
         {
+          "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+          "fonte": "Agência Brasil",
+          "data": "2026-12-31T14:52:00.000Z",
+          "fontes": 2
+        },
+        {
           "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
           "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
           "fonte": "Agência Brasil",
@@ -173,31 +180,24 @@
           "fontes": 2
         },
         {
-          "titulo": "BC abre concurso e adota medida que amplia participação feminina",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-30T16:15:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
+          "titulo": "Pedidos de auxílio-desemprego nos EUA sobem 6 mil e chegam a 188 mil",
+          "link": "https://www.infomoney.com.br/mercados/pedidos-de-auxilio-desemprego-nos-eua-sobem-6-mil-e-chegam-a-188-mil/",
           "fonte": "InfoMoney",
-          "data": "2026-12-30T16:03:41.000Z",
+          "data": "2026-12-31T16:19:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Seguro-viagem do cartão é suficiente? Veja o que conferir antes de embarcar",
-          "link": "https://www.infomoney.com.br/minhas-financas/seguro-viagem-do-cartao-de-credito-e-suficiente-entenda/",
+          "titulo": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
+          "link": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
           "fonte": "InfoMoney",
-          "data": "2026-12-30T16:00:00.000Z",
+          "data": "2026-12-31T15:35:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
+          "titulo": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
           "fonte": "g1",
-          "data": "2026-12-30T15:20:55.000Z",
+          "data": "2026-12-31T10:19:44.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "O que se sabe sobre a Stara Capital, fundo de US$ 500 milhões de ex-gestor da Millennium",
-          "link": "https://exame.com/carreira/o-que-se-sabe-sobre-a-stara-capital-fundo-de-us-500-milhoes-de-ex-gestor-da-millennium/",
-          "fonte": "Exame",
-          "data": "2026-12-30T11:56:45.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
-          "titulo": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
-          "link": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-30T11:46:01.000Z",
-          "fontes": 1,
-          "tema": "politica-internacional"
-        },
-        {
-          "titulo": "Para onde a IA vai em 2027? As tendências que podem marcar o ano que se aproxima",
-          "link": "https://super.abril.com.br/tecnologia/para-onde-a-ia-vai-em-2027-as-tendencias-que-podem-marcar-o-ano-que-se-aproxima/",
-          "fonte": "Superinteressante",
-          "data": "2026-12-30T10:00:49.000Z",
+          "titulo": "O que esteve em alta no Google no Brasil em cada dia de 2026",
+          "link": "https://www.nexojornal.com.br/grafico/2026/12/31/buscas-google-brasil-2026-dia-a-dia",
+          "fonte": "Nexo",
+          "data": "2026-12-31T15:31:59.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "O governo Lula 4 terá apoio para seu ajuste fiscal?",
-          "link": "https://www.nexojornal.com.br/colunistas/2026/12/29/o-que-e-ajuste-fiscal-lula-4-governo-lula-2027",
-          "fonte": "Nexo",
-          "data": "2026-12-30T02:40:26.000Z",
+          "titulo": "7 motivos para usar o agente de IA Muse",
+          "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
+          "fonte": "Canaltech",
+          "data": "2026-12-31T14:00:05.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "Há 128 anos, os EUA apoiaram a independência de Cuba",
-          "link": "https://super.abril.com.br/historia/ha-128-anos-os-eua-apoiaram-a-independencia-de-cuba/",
-          "fonte": "Superinteressante",
-          "data": "2026-12-29T22:00:43.000Z",
+          "titulo": "4º mandato de Lula. IA e El Niño em alta. O que esperar de 2027",
+          "link": "https://www.nexojornal.com.br/podcast/2026/12/31/como-vai-ser-2027-inteligencia-artificial-governo-lula-el-nino",
+          "fonte": "Nexo",
+          "data": "2026-12-31T10:17:38.000Z",
           "fontes": 1,
-          "tema": "politica-internacional"
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "5 motivos para você NÃO atualizar o sistema da sua smart TV",
+          "link": "https://canaltech.com.br/tv/5-motivos-para-voce-nao-atualizar-o-sistema-da-sua-smart-tv/",
+          "fonte": "Canaltech",
+          "data": "2026-12-31T09:00:00.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Google confirma ataque hacker e roubo de códigos de dois modelos de IA. O que isso significa?",
+          "link": "https://super.abril.com.br/tecnologia/google-confirma-ataque-hacker-e-roubo-de-codigos-de-dois-modelos-de-ia-o-que-isso-significa/",
+          "fonte": "Superinteressante",
+          "data": "2026-12-30T22:00:58.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
         }
       ]
     }
