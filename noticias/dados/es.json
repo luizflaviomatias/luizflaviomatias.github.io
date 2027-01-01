@@ -1,6 +1,6 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2026-12-31T16:58:55.068Z",
+  "atualizadoEm": "2027-01-01T17:07:22.350Z",
   "categorias": [
     {
       "id": "tecnologia",
@@ -13,10 +13,24 @@
           "fontes": 2
         },
         {
-          "titulo": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
-          "link": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
+          "titulo": "Los ingleses llevan 600 años utilizando un sendero. La primera regla es saber cuándo salir corriendo: equivocarse de hora puede salir muy caro",
+          "link": "https://www.xataka.com/magnet/ingleses-llevan-600-anos-utilizando-sendero-primera-regla-saber-cuando-salir-corriendo-equivocarse-hora-puede-salir-muy-caro",
           "fonte": "Xataka",
-          "data": "2026-12-31T16:00:49.000Z",
+          "data": "2027-01-01T17:00:47.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "China está construyendo aerogeneradores gigantes y hay algo que preocupa a los científicos: alterar el clima local",
+          "link": "https://www.xataka.com/energia/china-esta-construyendo-aerogeneradores-gigantes-hay-algo-que-preocupa-a-cientificos-pueden-alterar-clima-local",
+          "fonte": "Xataka",
+          "data": "2027-01-01T16:02:47.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "‘INK. El escándalo es noticia’ (★★★½☆): Danny Boyle retrata sin piedad el periodismo de clickbait",
+          "link": "https://hipertextual.com/cine-television/ink-el-escandalo-es-noticia-critica/",
+          "fonte": "Hipertextual",
+          "data": "2027-01-01T09:00:00.000Z",
           "fontes": 1
         },
         {
@@ -25,20 +39,6 @@
           "fonte": "Genbeta",
           "data": "2026-12-31T16:00:49.000Z",
           "fontes": 1
-        },
-        {
-          "titulo": "XTEINK X4 Classic, análisis: quién me iba a decir que el accesorio perfecto para leer venía pegado al móvil",
-          "link": "https://www.xataka.com/analisis/xteink-x4-classic-analisis-caracteristicas-precio-especificaciones",
-          "fonte": "Xataka",
-          "data": "2026-12-31T15:00:48.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
-          "link": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
-          "fonte": "El País",
-          "data": "2026-12-31T12:00:56.000Z",
-          "fontes": 1
         }
       ]
     },
@@ -46,10 +46,10 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
-          "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-31T13:03:19.000Z",
+          "titulo": "Los vehículos ‘pick-up’ conquistan España",
+          "link": "https://www.expansion.com/empresas/motor/2026/12/31/vehiculos-pick-up-conquistan-espana.html",
+          "fonte": "Expansión",
+          "data": "2026-12-31T16:53:22.000Z",
           "fontes": 1
         },
         {
@@ -60,24 +60,24 @@
           "fontes": 1
         },
         {
+          "titulo": "El negocio (millonario) del sueño: cómo nos han convencido para pagar por dispositivos que controlan el descanso, cuando las alternativas más efectivas son gratis",
+          "link": "https://elpais.com/estilo-de-vida/2026-12-31/el-negocio-del-sueno-por-que-es-mejor-cambiar-de-habitos-para-favorecerlo-antes-que-tratar-de-controlarlo-con-el-uso-de-tecnologia.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-31T04:30:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Las fusiones verticales vuelven, pero convencen poco",
+          "link": "https://cincodias.elpais.com/opinion/2026-12-29/las-fusiones-verticales-vuelven-pero-convencen-poco.html",
+          "fonte": "Cinco Días",
+          "data": "2026-12-29T04:40:00.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Creuers del Port de Barcelona reduce ingresos y ganancias por la mayor competencia",
           "link": "https://www.expansion.com/catalunya/2026/12/31/creuers-port-barcelona-reduce-ingresos-ganancias-mayor-competencia.html",
           "fonte": "Expansión",
           "data": "2026-12-31T07:48:20.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
-          "link": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-31T04:30:01.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Si quiere sacar brillo a sus ahorros, mire lo que hacen los maoríes en Nueva Zelanda: “Hemos pasado de gestionar cada uno su dinero a una empresa multimillonaria”",
-          "link": "https://elpais.com/economia/negocios/2026-12-31/si-quiere-sacar-brillo-a-sus-ahorros-mire-lo-que-hacen-los-maories-en-nueva-zelanda-hemos-pasado-de-gestionar-cada-uno-su-dinero-a-una-empresa-multimillonaria.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-31T04:30:01.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura de la que excluye a Bildu",
-          "link": "https://www.abc.es/espana/feijoo-arrancara-enero-ronda-contactos-investidura-excluye-20261231102128-nt.html",
+          "titulo": "Primer joven acuchillado del año, a manos de un grupo en el Ensanche de Vallecas",
+          "link": "https://www.abc.es/espana/madrid/primer-joven-acuchillado-ano-manos-grupo-ensanche-20270101173634-nt.html",
           "fonte": "ABC",
-          "data": "2026-12-31T13:00:02.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Sánchez viaja a Francia para hacer una simbólica ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
-          "link": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-30T12:21:11.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "El origen de las uvas 'auténticas' para Nochevieja: el secreto de su maduración",
-          "link": "https://www.abc.es/espana/comunidad-valenciana/alicante/origen-uvas-autenticas-nochevieja-secreto-maduracion-20261231173821-nt.html",
-          "fonte": "ABC",
-          "data": "2026-12-31T16:39:21.000Z",
+          "data": "2027-01-01T16:53:19.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"",
-          "link": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
-          "fonte": "El Mundo",
-          "data": "2026-12-31T13:16:46.000Z",
+          "titulo": "Alma, la primera bebé de 2027 en Castilla y León, nace en Segovia",
+          "link": "https://www.abc.es/espana/castilla-leon/sara-primera-bebe-2027-provincia-burgos-20270101105238-nt.html",
+          "fonte": "ABC",
+          "data": "2027-01-01T16:47:03.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
-          "link": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
-          "fonte": "elDiario.es",
-          "data": "2026-12-31T12:04:22.000Z",
+          "titulo": "La madrileña Vera y la valenciana Aitana, primeras bebés del 2027 en España",
+          "link": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html",
+          "fonte": "El Mundo",
+          "data": "2027-01-01T15:59:55.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El PP denuncia la reducción de agentes de Policía y Guardia Civil en Ceuta",
+          "link": "https://www.elmundo.es/espana/2027/01/01/6b3798bd21efa0f77b8b45ab.html",
+          "fonte": "El Mundo",
+          "data": "2027-01-01T12:44:28.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El Supremo absuelve a un capitán al que denunciaron por acoso cinco mujeres soldado",
+          "link": "https://elpais.com/espana/2027-01-01/el-supremo-absuelve-a-un-capitan-al-que-denunciaron-por-acoso-cinco-mujeres-soldado.html",
+          "fonte": "El País",
+          "data": "2027-01-01T04:30:01.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Doce meses de récords pese a las guerras y la burbuja de la IA: el Ibex cierra su cuarto año en verde y sube un 13%",
-          "link": "https://www.eldiario.es/economia/doce-meses-records-pese-guerras-burbuja-ia-ibex-cierra-cuarto-ano-verde-sube-13_1_13768223.html",
+          "titulo": "El calendario laboral de 2027: nueve festivos para todas las comunidades y cuatro puentes en toda España",
+          "link": "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-31T13:23:51.000Z",
-          "fontes": 1
+          "data": "2027-01-01T08:27:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
-          "link": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
-          "fonte": "El País",
-          "data": "2026-12-31T12:14:14.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-          "link": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
-          "fonte": "El País",
-          "data": "2026-12-31T12:06:15.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Adif limita a 120 km/h un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-          "link": "https://www.eldiario.es/economia/adif-limita-velocidad-120-km-h-20-kilometros-linea-alta-velocidad-madrid-andalucia_1_13768193.html",
+          "titulo": "Así quedan las cuantías del ingreso mínimo vital en 2027",
+          "link": "https://www.eldiario.es/economia/quedan-cuantias-ingreso-minimo-vital-2027_1_13757848.html",
           "fonte": "elDiario.es",
-          "data": "2026-12-31T11:22:56.000Z",
+          "data": "2027-01-01T13:01:36.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
-          "link": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
+          "titulo": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+          "link": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
           "fonte": "El País",
-          "data": "2026-12-31T11:09:22.000Z",
+          "data": "2027-01-01T04:45:01.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
+          "link": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
+          "fonte": "El País",
+          "data": "2027-01-01T04:45:01.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "¿Un Estatuto del Contribuyente fuera de la Ley General Tributaria?",
+          "link": "https://cincodias.elpais.com/opinion/2027-01-01/un-estatuto-del-contribuyente-fuera-de-la-ley-general-tributaria.html",
+          "fonte": "El País",
+          "data": "2027-01-01T04:40:00.000Z",
           "fontes": 1
         }
       ]
@@ -174,14 +174,6 @@
           "tema": "tecnologia"
         },
         {
-          "titulo": "El negocio (millonario) del sueño: cómo nos han convencido para pagar por dispositivos que controlan el descanso, cuando las alternativas más efectivas son gratis",
-          "link": "https://elpais.com/estilo-de-vida/2026-12-31/el-negocio-del-sueno-por-que-es-mejor-cambiar-de-habitos-para-favorecerlo-antes-que-tratar-de-controlarlo-con-el-uso-de-tecnologia.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-31T04:30:00.000Z",
-          "fontes": 1,
-          "tema": "negocios"
-        },
-        {
           "titulo": "Más de 200 portátiles Asus sufren un fallo de seguridad grave que no será corregido: ¿está el tuyo en la lista?",
           "link": "https://hipertextual.com/hardware/vulnerabilidad-touchpad-portatiles-asus/",
           "fonte": "Hipertextual",
@@ -190,20 +182,28 @@
           "tema": "tecnologia"
         },
         {
-          "titulo": "Xiaomi sigue ganando terreno y hunde hasta el mínimo el precio de su monitor A27Qi 2026",
-          "link": "https://muyinteresante.okdiario.com/bazar/xiaomi-sigue-ganando-terreno-y-hunde-hasta-el-minimo-el-precio-de-su-monitor-a27qi-2026.html",
-          "fonte": "Muy Interesante",
-          "data": "2026-12-30T17:36:10.000Z",
+          "titulo": "Público y crítica se enfrentan: ¿Qué ocurre exactamente con ‘Avengers: Doomsday’ y la brecha en la puntuación de los expertos?",
+          "link": "https://hipertextual.com/cine-television/publico-y-critica-se-enfrentan-que-ocurre-exactamente-con-avengers-doomsday-y-la-brecha-en-la-puntuacion-de-los-expertos/",
+          "fonte": "Hipertextual",
+          "data": "2026-12-30T17:22:27.000Z",
           "fontes": 1,
-          "tema": "economia"
+          "tema": "tecnologia"
         },
         {
-          "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
-          "link": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
+          "link": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC Mundo",
-          "data": "2026-12-30T17:30:49.000Z",
+          "data": "2026-12-30T04:58:22.000Z",
           "fontes": 1,
-          "tema": "economia"
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "¿Por qué la batería del móvil dura cada vez menos si los teléfonos son más inteligentes?",
+          "link": "https://elpais.com/tecnologia/2026-12-30/por-que-la-bateria-del-movil-dura-cada-vez-menos-si-los-telefonos-son-mas-inteligentes.html",
+          "fonte": "El País",
+          "data": "2026-12-30T04:30:01.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
         }
       ]
     }

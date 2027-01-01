@@ -1,29 +1,36 @@
 {
   "idioma": "pt",
-  "atualizadoEm": "2026-12-31T16:58:55.068Z",
+  "atualizadoEm": "2027-01-01T17:07:22.350Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Os jogos mais aguardados de 2027: confira os principais lançamentos previstos",
-          "link": "https://olhardigital.com.br/2026/12/31/games-e-consoles/jogos-mais-aguardados-2027-calendario-lancamentos/",
-          "fonte": "Olhar Digital",
-          "data": "2026-12-31T14:00:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "iPhone 16e: quanto vale pagar depois em 2027?",
-          "link": "https://canaltech.com.br/smartphone/iphone-16e-quanto-vale-pagar-depois-em-2027/",
+          "titulo": "8 remakes de jogos mais aguardados para 2027",
+          "link": "https://canaltech.com.br/games/remakes-jogos-mais-aguardados-2027/",
           "fonte": "Canaltech",
-          "data": "2026-12-31T16:00:04.000Z",
+          "data": "2027-01-01T17:00:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Mega da virada: até que horas posso apostar?",
-          "link": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mega-da-virada-ate-que-horas-posso-apostar/",
+          "titulo": "China propõe lei para controlar riscos extremos da IA",
+          "link": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/china-propoe-lei-para-controlar-riscos-extremos-da-ia/",
           "fonte": "Olhar Digital",
-          "data": "2026-12-31T16:00:00.000Z",
+          "data": "2027-01-01T16:23:41.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Galaxy S25 ou Galaxy S26: qual comprar em 2027?",
+          "link": "https://canaltech.com.br/smartphone/galaxy-s25-ou-galaxy-s26-qual-comprar-em-2027/",
+          "fonte": "Canaltech",
+          "data": "2027-01-01T16:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Humanoides? Que nada! Robôs gigantes estão revolucionando a construção civil",
+          "link": "https://olhardigital.com.br/2027/01/01/robotica/humanoides-que-nada-robos-gigantes-estao-revolucionando-a-construcao-civil/",
+          "fonte": "Olhar Digital",
+          "data": "2027-01-01T15:28:42.000Z",
           "fontes": 1
         },
         {
@@ -32,13 +39,6 @@
           "fonte": "Tecnoblog",
           "data": "2026-12-31T15:31:54.000Z",
           "fontes": 1
-        },
-        {
-          "titulo": "5 tecnologias para carros que marcaram o ano de 2026",
-          "link": "https://canaltech.com.br/carros/5-tecnologias-para-carros-que-marcaram-o-ano-de-2026/",
-          "fonte": "Canaltech",
-          "data": "2026-12-31T15:01:00.000Z",
-          "fontes": 1
         }
       ]
     },
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
+          "titulo": "'Rei do Bolão' que organizou R$ 60 milhões em apostas ganha Mega da Virada e divide R$ 130 milhões",
+          "link": "https://exame.com/negocios/rei-do-bolao-que-organizou-r-60-milhoes-em-apostas-ganha-mega-da-virada-e-divide-r-130-milhoes/",
+          "fonte": "Exame",
+          "data": "2027-01-01T12:44:03.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Com 500 drones, Johnnie Walker leva espetáculo à virada de ano em Recife",
+          "link": "https://exame.com/marketing/com-500-drones-johnnie-walker-leva-espetaculo-a-virada-de-ano-em-recife/",
+          "fonte": "Exame",
+          "data": "2027-01-01T12:00:51.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Sustentabilidade e inclusão: Sebrae apoia cooperativas de catadores na gestão de resíduos da Posse Presidencial",
+          "link": "https://agenciasebrae.com.br/arquivo/sustentabilidade-e-inclusao-sebrae-apoia-cooperativas-de-catadores-na-gestao-de-residuos-da-posse-presidencial/",
+          "fonte": "Agência Sebrae",
+          "data": "2026-12-31T19:22:28.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "A mensagem de esperança do CEO da Microsoft AI sobre a inteligência artificial",
+          "link": "https://neofeed.com.br/inovacao/a-mensagem-de-esperanca-do-ceo-da-microsoft-ai-sobre-a-inteligencia-artificial/",
+          "fonte": "NeoFeed",
+          "data": "2026-12-31T17:00:12.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Cerca de 4 milhões de MEI terão as dívidas com a União perdoadas nesta sexta-feira (1º)",
           "link": "https://agenciasebrae.com.br/economia-e-politica/cerca-de-4-milhoes-de-mei-terao-as-dividas-com-a-uniao-perdoadas-nesta-sexta-feira-1o/",
           "fonte": "Agência Sebrae",
           "data": "2026-12-31T15:55:02.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Millennials acumulam cursos e contatos, mas constroem pouco com eles. Veja 4 formas de começar",
-          "link": "https://exame.com/carreira/millennials-acumulam-cursos-e-contatos-mas-constroem-pouco-com-eles-veja-4-formas-de-comecar/",
-          "fonte": "Exame",
-          "data": "2026-12-31T11:26:45.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Como a Granola AI criou uma legião de fãs para um app de anotações e multiplicou a receita por 10",
-          "link": "https://exame.com/carreira/como-a-granola-ai-criou-uma-legiao-de-fas-para-um-app-de-anotacoes-e-multiplicou-a-receita-por-10/",
-          "fonte": "Exame",
-          "data": "2026-12-31T11:04:11.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Feira do Empreendedor 2027 abre pré-inscrições para mais de mil reuniões de negócios",
-          "link": "https://agenciasebrae.com.br/economia-e-politica/feira-do-empreendedor-2027-abre-pre-inscricoes-para-mais-de-mil-reunioes-de-negocios/",
-          "fonte": "Agência Sebrae",
-          "data": "2026-12-30T22:43:21.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "A próxima fronteira da liderança: como gerir equipes de pessoas e agentes de IA",
-          "link": "https://startups.com.br/artigo/a-proxima-fronteira-da-lideranca-como-gerir-equipes-de-pessoas-e-agentes-de-ia/",
-          "fonte": "Startups",
-          "data": "2026-12-30T20:16:00.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Lula diz que buscará posto para Marina Silva a nível internacional",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-31T00:45:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-30T22:51:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Lei prorroga até 2030 incentivo à inovação pelo BNDES",
-          "link": "https://www.camara.leg.br/noticias/1333336-lei-prorroga-ate-2030-incentivo-a-inovacao-pelo-bndes",
-          "fonte": "Agência Câmara",
-          "data": "2026-12-30T18:18:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Fachin diz que confiança do povo no Judiciário depende da conduta de magistrados, defende ética e regras claras de remuneração",
-          "link": "https://g1.globo.com/politica/noticia/2026/12/31/em-mensagem-de-fim-de-ano-fachin-diz-que-confianca-da-sociedade-no-judiciario-depende-da-conduta-de-juizes.ghtml",
+          "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
+          "link": "https://g1.globo.com/politica/noticia/2027/01/01/lula-veta-regra-que-pouparia-congresso-e-judiciario-de-cortar-gastos-para-atingir-meta-fiscal.ghtml",
           "fonte": "g1",
-          "data": "2026-12-31T14:45:45.000Z",
+          "data": "2027-01-01T16:07:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Decisão de Moraes dá fôlego a candidaturas de Marinho e Tereza na disputa contra Alcolumbre no Senado",
-          "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/decisao-de-moraes-da-folego-a-candidaturas-de-marinho-e-tereza-na-disputa-contra-alcolumbre-no-senado.ghtml",
+          "titulo": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
+          "fonte": "Agência Brasil",
+          "data": "2027-01-01T15:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
           "fonte": "g1",
-          "data": "2026-12-31T13:38:29.000Z",
+          "data": "2027-01-01T00:05:37.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-31T18:39:08.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
+          "link": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml",
+          "fonte": "g1",
+          "data": "2026-12-31T18:35:35.000Z",
           "fontes": 1
         }
       ]
@@ -126,38 +126,38 @@
       "id": "politica-internacional",
       "itens": [
         {
-          "titulo": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
-          "link": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC News Brasil",
-          "data": "2026-12-31T16:44:57.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-31T15:46:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Parte da obra de Bertolt Brecht entra em domínio público na Alemanha",
-          "link": "https://www.dw.com/pt-br/parte-da-obra-de-bertolt-brecht-entra-em-domínio-público-na-alemanha/a-80325320?maca=bra-rss-br-all-1030-xml-mrss",
+          "titulo": "União Europeia proíbe importação de gás natural liquefeito da Rússia",
+          "link": "https://www.dw.com/pt-br/união-europeia-proíbe-importação-de-gás-natural-liquefeito-da-rússia/a-80332259?maca=bra-rss-br-all-1030-xml-mrss",
           "fonte": "DW Brasil",
-          "data": "2026-12-31T13:07:00.000Z",
+          "data": "2027-01-01T16:24:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
-          "link": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Raúl Castro afirma que Cuba 'superará os obstáculos', enquanto Trump diz que os Castros podem deixar o país",
+          "link": "https://www.bbc.com/portuguese/articles/cmgjj82nz1wyo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC News Brasil",
-          "data": "2026-12-31T12:02:18.000Z",
+          "data": "2027-01-01T14:52:46.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Após ataque a Cuba, Trump reúne apoio de aliados latino-americanos",
-          "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-30T22:17:00.000Z",
+          "titulo": "Ataques israelenses deixam mais de dez mortos em Gaza no 1° dia do ano",
+          "link": "https://www.dw.com/pt-br/ataques-israelenses-deixam-mais-de-dez-mortos-em-gaza-no-1°-dia-do-ano/a-80331868?maca=bra-rss-br-all-1030-xml-mrss",
+          "fonte": "DW Brasil",
+          "data": "2027-01-01T14:49:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+          "link": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2027-01-01T12:15:25.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "No Conselho de Segurança, Portugal promoverá diálogo e parcerias",
+          "link": "https://news.un.org/feed/view/pt/story/2027/01/1855295",
+          "fonte": "ONU News",
+          "data": "2027-01-01T12:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -166,6 +166,13 @@
       "id": "economia",
       "itens": [
         {
+          "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+          "fonte": "Agência Brasil",
+          "data": "2027-01-01T14:17:00.000Z",
+          "fontes": 2
+        },
+        {
           "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
           "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
           "fonte": "Agência Brasil",
@@ -173,31 +180,24 @@
           "fontes": 2
         },
         {
-          "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
-          "fonte": "Agência Brasil",
-          "data": "2026-12-30T15:08:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Pedidos de auxílio-desemprego nos EUA sobem 6 mil e chegam a 188 mil",
-          "link": "https://www.infomoney.com.br/mercados/pedidos-de-auxilio-desemprego-nos-eua-sobem-6-mil-e-chegam-a-188-mil/",
+          "titulo": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje",
+          "link": "https://www.infomoney.com.br/mercados/petrobras-reduz-em-209-preco-medio-do-querosene-de-aviacao-a-partir-de-hoje/",
           "fonte": "InfoMoney",
-          "data": "2026-12-31T16:19:00.000Z",
+          "data": "2027-01-01T16:33:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
-          "link": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
+          "titulo": "Quem é o ‘Rei do Bolão’? Empresário tornou bolão da Mega em negócio de R$ 57 milhões",
+          "link": "https://www.infomoney.com.br/minhas-financas/rei-do-bolao-o-homem-que-transformou-bolao-da-mega-em-negocio-de-r-57-milhoes/",
           "fonte": "InfoMoney",
-          "data": "2026-12-31T15:35:00.000Z",
+          "data": "2027-01-01T16:08:03.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
+          "titulo": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
+          "link": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml",
           "fonte": "g1",
-          "data": "2026-12-31T10:19:44.000Z",
+          "data": "2027-01-01T03:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -206,44 +206,44 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "O que esteve em alta no Google no Brasil em cada dia de 2026",
-          "link": "https://www.nexojornal.com.br/grafico/2026/12/31/buscas-google-brasil-2026-dia-a-dia",
+          "titulo": "Como a IA achou uma dívida de Shakespeare quando jovem",
+          "link": "https://www.nexojornal.com.br/expresso/2027/01/01/william-shakespeare-divida-ia-1593-benjamin-breen",
           "fonte": "Nexo",
-          "data": "2026-12-31T15:31:59.000Z",
+          "data": "2027-01-01T15:20:37.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "7 motivos para usar o agente de IA Muse",
-          "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
+          "titulo": "O que o Muse pode fazer pelo WhatsApp?",
+          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/",
           "fonte": "Canaltech",
-          "data": "2026-12-31T14:00:05.000Z",
+          "data": "2027-01-01T14:00:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "4º mandato de Lula. IA e El Niño em alta. O que esperar de 2027",
-          "link": "https://www.nexojornal.com.br/podcast/2026/12/31/como-vai-ser-2027-inteligencia-artificial-governo-lula-el-nino",
+          "titulo": "BIOS vs. UEFI: entenda as diferenças entre os firmwares e saiba qual seu PC usa",
+          "link": "https://canaltech.com.br/hardware/bios-vs-uefi-entenda-as-diferencas/",
+          "fonte": "Canaltech",
+          "data": "2027-01-01T12:00:08.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Qual balanço António Guterres faz do seu mandato na ONU",
+          "link": "https://www.nexojornal.com.br/externo/2026/12/31/antonio-guterres-onu-secretario-geral-cuba-guerras-conflitos",
           "fonte": "Nexo",
-          "data": "2026-12-31T10:17:38.000Z",
+          "data": "2026-12-31T20:07:18.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "politica-internacional"
         },
         {
-          "titulo": "5 motivos para você NÃO atualizar o sistema da sua smart TV",
-          "link": "https://canaltech.com.br/tv/5-motivos-para-voce-nao-atualizar-o-sistema-da-sua-smart-tv/",
-          "fonte": "Canaltech",
-          "data": "2026-12-31T09:00:00.000Z",
+          "titulo": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
+          "link": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC News Brasil",
+          "data": "2026-12-31T16:44:57.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Google confirma ataque hacker e roubo de códigos de dois modelos de IA. O que isso significa?",
-          "link": "https://super.abril.com.br/tecnologia/google-confirma-ataque-hacker-e-roubo-de-codigos-de-dois-modelos-de-ia-o-que-isso-significa/",
-          "fonte": "Superinteressante",
-          "data": "2026-12-30T22:00:58.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "politica-internacional"
         }
       ]
     }

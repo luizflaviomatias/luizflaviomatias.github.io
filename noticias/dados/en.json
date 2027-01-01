@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2026-12-31T16:58:55.068Z",
+  "atualizadoEm": "2027-01-01T17:07:22.350Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-          "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-          "fonte": "The Guardian",
-          "data": "2026-12-30T19:53:28.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-          "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-          "fonte": "The Guardian",
-          "data": "2026-12-31T15:45:21.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-          "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "titulo": "Bacterial debris can reset cells' internal clocks",
+          "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
           "fonte": "Ars Technica",
-          "data": "2026-12-31T13:00:55.000Z",
+          "data": "2027-01-01T17:01:02.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Trump signs legislation to ban Chinese cars from US market",
-          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-31T07:20:23.000Z",
+          "titulo": "Meet the NSA's top secret hidden figures: the Queens of Code",
+          "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+          "fonte": "Ars Technica",
+          "data": "2027-01-01T16:21:15.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-          "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-31T01:52:39.000Z",
+          "titulo": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+          "link": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+          "fonte": "The Guardian",
+          "data": "2027-01-01T15:00:23.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Inside the lobbying war over the US AI laws",
+          "link": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+          "fonte": "The Guardian",
+          "data": "2027-01-01T15:00:22.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "2026 was the year that AI became impossible to ignore",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+          "fonte": "NPR",
+          "data": "2026-12-31T17:31:03.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Why has the US banned Chinese cars?",
-          "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-31T15:16:36.000Z",
+          "data": "2027-01-01T04:10:27.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Energy bills rise for millions as price cap jumps by 26%",
+          "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2027-01-01T10:43:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-          "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2026-12-31T12:06:55.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+          "titulo": "How is AI adoption impacting jobs?",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs",
           "fonte": "NPR",
-          "data": "2026-12-30T10:00:00.000Z",
+          "data": "2027-01-01T09:12:44.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Household energy bills forecast to fall in spring - but by just 1%",
-          "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Energy bills are soaring - here are four things you can do",
+          "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-31T09:21:59.000Z",
+          "data": "2027-01-01T09:15:44.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Bet365 boss gets £276m payout but profits fall",
-          "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+          "titulo": "It's now easier to end a subscription - here's how to do it",
+          "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2026-12-31T08:11:04.000Z",
+          "data": "2027-01-01T08:59:50.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "WATCH LIVE: Federal planning commission votes on Trump's embattled D.C. construction projects",
-          "link": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects",
-          "fonte": "PBS NewsHour",
-          "data": "2026-12-31T14:56:47.000Z",
+          "titulo": "Cuba says 'responsible dialogue' possible after Trump strikes",
+          "link": "https://thehill.com/policy/international/6311517-cuba-dialogue-possible-trump-strikes/",
+          "fonte": "The Hill",
+          "data": "2027-01-01T15:29:01.000Z",
           "fontes": 2
         },
         {
-          "titulo": "DC's new mayor talks with Trump, ready for Union Station makeover",
-          "link": "https://thehill.com/homenews/state-watch/6309978-janeese-lewis-george-washington-dc-union-station-makeover-trump-administration/",
+          "titulo": "Live updates: Trump warns Iran is 'misbehaving'; panel advances East Potomac Park, Lincoln Memorial plans",
+          "link": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
           "fonte": "The Hill",
-          "data": "2026-12-31T16:41:09.000Z",
-          "fontes": 1
+          "data": "2027-01-01T13:30:00.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Former Trump adviser: El-Sayed could 'pull an Obama' and run for president in 2028",
-          "link": "https://thehill.com/homenews/campaign/6309897-david-sacks-all-in-podcast-el-sayed/",
-          "fonte": "The Hill",
-          "data": "2026-12-31T16:32:34.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "26 Wuerker cartoons that defined 2026",
-          "link": "https://www.politico.com/cartoons/2026/12/30/matt-wuerker-cartoons-year-in-review-2026-01224260",
-          "fonte": "Politico",
-          "data": "2026-12-31T02:03:23.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
-          "link": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+          "titulo": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
+          "link": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
           "fonte": "PBS NewsHour",
-          "data": "2026-12-31T00:47:30.000Z",
+          "data": "2027-01-01T16:31:27.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "The nation’s cartoonists on the week in politics",
+          "link": "https://www.politico.com/gallery/2027/01/01/the-nations-cartoonists-on-the-week-in-politics-01231920",
+          "fonte": "Politico",
+          "data": "2027-01-01T10:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "EPA head to serve as acting U.S. ambassador to the U.N.",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+          "fonte": "NPR",
+          "data": "2027-01-01T09:16:06.000Z",
           "fontes": 1
         }
       ]
@@ -125,6 +125,20 @@
     {
       "id": "economia",
       "itens": [
+        {
+          "titulo": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+          "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+          "fonte": "The Guardian",
+          "data": "2027-01-01T05:00:10.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Stocks had a volatile ride in 2026. Will things change in the new year?",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
+          "fonte": "NPR",
+          "data": "2026-12-31T22:17:39.000Z",
+          "fontes": 1
+        },
         {
           "titulo": "FTSE 100 equals its best annual streak ever; oil price jumps 6% as Trump ‘weighs fresh attacks on Iran’ – as it happened",
           "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
@@ -140,24 +154,10 @@
           "fontes": 1
         },
         {
-          "titulo": "China's factory activity contracts for a third straight month",
-          "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-          "fonte": "CNBC",
-          "data": "2026-12-31T02:42:53.000Z",
-          "fontes": 1
-        },
-        {
           "titulo": "US housing market is in a slump – and next year might not be much better",
           "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
           "fonte": "The Guardian",
           "data": "2026-12-31T11:00:48.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-          "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
-          "fonte": "The Guardian",
-          "data": "2026-12-31T00:01:34.000Z",
           "fontes": 1
         }
       ]
@@ -166,42 +166,42 @@
       "id": "curiosidades",
       "itens": [
         {
+          "titulo": "What's open and closed on New Year's Day? Most retailers open, but hours may change",
+          "link": "https://thehill.com/homenews/state-watch/6311555-new-years-day-open-closed/",
+          "fonte": "The Hill",
+          "data": "2027-01-01T15:38:24.000Z",
+          "fontes": 1,
+          "tema": "politica-nacional"
+        },
+        {
+          "titulo": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
+          "link": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
+          "fonte": "The Guardian",
+          "data": "2027-01-01T14:00:20.000Z",
+          "fontes": 1,
+          "tema": "tecnologia"
+        },
+        {
+          "titulo": "Why it's getting easier to end your subscriptions",
+          "link": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2027-01-01T06:41:47.000Z",
+          "fontes": 1,
+          "tema": "negocios"
+        },
+        {
+          "titulo": "Could you be entitled to a £100 energy payment?",
+          "link": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+          "fonte": "BBC",
+          "data": "2027-01-01T06:18:08.000Z",
+          "fontes": 1,
+          "tema": "negocios"
+        },
+        {
           "titulo": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
           "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
           "fonte": "The Guardian",
           "data": "2026-12-31T12:00:50.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
-          "link": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
-          "fonte": "The Guardian",
-          "data": "2026-12-31T10:00:48.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "The Constitution’s framers all agreed on one thing: A president shouldn’t have the power to start a war",
-          "link": "https://theconversation.com/the-constitutions-framers-all-agreed-on-one-thing-a-president-shouldnt-have-the-power-to-start-a-war-299678",
-          "fonte": "The Conversation",
-          "data": "2026-12-30T16:37:15.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "How the social safety net has shrunk under Trump",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-          "fonte": "NPR",
-          "data": "2026-12-30T10:00:00.000Z",
-          "fontes": 1,
-          "tema": "politica-nacional"
-        },
-        {
-          "titulo": "Monkey see, monkey tee: how internet memes become merch ‘within minutes’",
-          "link": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
-          "fonte": "The Guardian",
-          "data": "2026-12-31T02:25:54.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         }
