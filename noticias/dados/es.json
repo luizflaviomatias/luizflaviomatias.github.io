@@ -1,43 +1,43 @@
 {
   "idioma": "es",
-  "atualizadoEm": "2027-01-01T17:07:22.350Z",
+  "atualizadoEm": "2027-01-02T15:58:51.166Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
-          "titulo": "Las mejores películas de ciencia ficción que celebran el fin de año (sí, existen)",
-          "link": "https://hipertextual.com/cine-television/las-mejores-peliculas-de-ciencia-ficcion-que-celebran-el-fin-de-ano-si-existen/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-31T10:00:00.000Z",
-          "fontes": 2
-        },
-        {
-          "titulo": "Los ingleses llevan 600 años utilizando un sendero. La primera regla es saber cuándo salir corriendo: equivocarse de hora puede salir muy caro",
-          "link": "https://www.xataka.com/magnet/ingleses-llevan-600-anos-utilizando-sendero-primera-regla-saber-cuando-salir-corriendo-equivocarse-hora-puede-salir-muy-caro",
+          "titulo": "Cada vez más adultos están volviendo a los juguetes. La ciencia empieza a preguntarse si ayudan contra el estrés",
+          "link": "https://www.xataka.com/medicina-y-salud/cada-vez-adultos-estan-volviendo-a-juguetes-ciencia-empieza-a-preguntarse-ayudan-estres",
           "fonte": "Xataka",
-          "data": "2027-01-01T17:00:47.000Z",
+          "data": "2027-01-02T15:30:50.000Z",
           "fontes": 1
         },
         {
-          "titulo": "China está construyendo aerogeneradores gigantes y hay algo que preocupa a los científicos: alterar el clima local",
-          "link": "https://www.xataka.com/energia/china-esta-construyendo-aerogeneradores-gigantes-hay-algo-que-preocupa-a-cientificos-pueden-alterar-clima-local",
+          "titulo": "Boox Note Mini C, análisis: tiene el tamaño perfecto para leer manga, pantalla a color y un problema llamado “su precio”",
+          "link": "https://www.xataka.com/analisis/boox-note-mini-c-analisis-review-caracteristicas-precio-especificaciones",
           "fonte": "Xataka",
-          "data": "2027-01-01T16:02:47.000Z",
+          "data": "2027-01-02T15:00:48.000Z",
           "fontes": 1
         },
         {
-          "titulo": "‘INK. El escándalo es noticia’ (★★★½☆): Danny Boyle retrata sin piedad el periodismo de clickbait",
-          "link": "https://hipertextual.com/cine-television/ink-el-escandalo-es-noticia-critica/",
-          "fonte": "Hipertextual",
-          "data": "2027-01-01T09:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "OpenAI dice haber demostrado la conjetura de Beal, otro problema matemático de un millón de dólares",
-          "link": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
+          "titulo": "Microsoft explica cómo Windows XP casi todos los programas antiguos ejecutaba y contra las aplicaciones ‘mentía’",
+          "link": "https://www.genbeta.com/sistemas-operativos/microsoft-explica-como-windows-xp-casi-todos-programas-antiguos-ejecutaba-aplicaciones-mentia",
           "fonte": "Genbeta",
-          "data": "2026-12-31T16:00:49.000Z",
+          "data": "2027-01-02T11:00:54.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Cinco premisas locas de películas que fueron un éxito",
+          "link": "https://hipertextual.com/cine-television/cinco-premisas-locas-de-peliculas-que-fueron-un-exito/",
+          "fonte": "Hipertextual",
+          "data": "2027-01-02T09:00:00.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Lo más leído en Tecnología en 2026 y qué desastres podría traer el 2027",
+          "link": "https://elpais.com/tecnologia/2027-01-02/lo-mas-leido-en-tecnologia-en-2026-y-que-desastres-podria-traer-el-2027.html",
+          "fonte": "El País",
+          "data": "2027-01-02T04:30:01.000Z",
           "fontes": 1
         }
       ]
@@ -46,38 +46,38 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Los vehículos ‘pick-up’ conquistan España",
-          "link": "https://www.expansion.com/empresas/motor/2026/12/31/vehiculos-pick-up-conquistan-espana.html",
-          "fonte": "Expansión",
-          "data": "2026-12-31T16:53:22.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Mercadona, Lidl, Aldi o Dia: ¿qué supermercado ha abierto más tiendas en España en 2026?",
-          "link": "https://www.expansion.com/empresas/distribucion/2026/12/31/mercadona-lidl-aldi-dia-supermercado-abierto-tiendas-espana-2026.html",
-          "fonte": "Expansión",
-          "data": "2026-12-31T09:33:27.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El negocio (millonario) del sueño: cómo nos han convencido para pagar por dispositivos que controlan el descanso, cuando las alternativas más efectivas son gratis",
-          "link": "https://elpais.com/estilo-de-vida/2026-12-31/el-negocio-del-sueno-por-que-es-mejor-cambiar-de-habitos-para-favorecerlo-antes-que-tratar-de-controlarlo-con-el-uso-de-tecnologia.html",
+          "titulo": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto",
+          "link": "https://elpais.com/economia/2027-01-02/las-100-mayores-empresas-del-mundo-la-caida-de-nvidia-devuelve-a-apple-a-lo-mas-alto.html",
           "fonte": "Cinco Días",
-          "data": "2026-12-31T04:30:00.000Z",
+          "data": "2027-01-02T04:45:00.000Z",
           "fontes": 1
         },
         {
-          "titulo": "Las fusiones verticales vuelven, pero convencen poco",
-          "link": "https://cincodias.elpais.com/opinion/2026-12-29/las-fusiones-verticales-vuelven-pero-convencen-poco.html",
-          "fonte": "Cinco Días",
-          "data": "2026-12-29T04:40:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Creuers del Port de Barcelona reduce ingresos y ganancias por la mayor competencia",
-          "link": "https://www.expansion.com/catalunya/2026/12/31/creuers-port-barcelona-reduce-ingresos-ganancias-mayor-competencia.html",
+          "titulo": "Las cotizadas revolucionan sus cúpulas con nuevos CEO",
+          "link": "https://www.expansion.com/empresas/2027/01/02/cotizadas-revolucionan-cupulas-nuevos-ceo.html",
           "fonte": "Expansión",
-          "data": "2026-12-31T07:48:20.000Z",
+          "data": "2027-01-01T23:00:47.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Disney, HP, Apple, Pay Pal y BP abrieron nueva etapa",
+          "link": "https://www.expansion.com/empresas/2027/01/02/disney-hp-apple-pay-pal-bp-abrieron-nueva-etapa.html",
+          "fonte": "Expansión",
+          "data": "2027-01-01T23:00:43.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "China diseña un nuevo plan para sortear el cupo a los coches híbridos fabricados fuera de la UE",
+          "link": "https://www.expansion.com/empresas/motor/2027/01/01/china-disena-nuevo-plan-sortear-cupo-coches-hibridos-fabricados-fuera-ue.html",
+          "fonte": "Expansión",
+          "data": "2027-01-01T22:34:07.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Covadonga Capital entra en la empresa de espacios modulares Alquibarsa",
+          "link": "https://www.expansion.com/empresas/2027/01/01/covadonga-capital-entra-empresa-espacios-modulares-alquibarsa.html",
+          "fonte": "Expansión",
+          "data": "2027-01-01T20:11:53.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Primer joven acuchillado del año, a manos de un grupo en el Ensanche de Vallecas",
-          "link": "https://www.abc.es/espana/madrid/primer-joven-acuchillado-ano-manos-grupo-ensanche-20270101173634-nt.html",
+          "titulo": "Sánchez vuelve a desentenderse del ataque de Trump a Irán",
+          "link": "https://www.abc.es/espana/sanchez-vuelve-desentenderse-ataque-trump-iran-20270102163656-nt.html",
           "fonte": "ABC",
-          "data": "2027-01-01T16:53:19.000Z",
-          "fontes": 1
+          "data": "2027-01-02T15:40:45.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "Alma, la primera bebé de 2027 en Castilla y León, nace en Segovia",
-          "link": "https://www.abc.es/espana/castilla-leon/sara-primera-bebe-2027-provincia-burgos-20270101105238-nt.html",
+          "titulo": "Feijóo pide «contención» para «evitar una nueva escalada regional» ante la ofensiva de EE.UU. en Irán",
+          "link": "https://www.abc.es/espana/armengol-critica-ofensiva-eeuu-iran-podemos-aceptar-20270102113535-nt.html",
           "fonte": "ABC",
-          "data": "2027-01-01T16:47:03.000Z",
-          "fontes": 1
+          "data": "2027-01-02T14:36:44.000Z",
+          "fontes": 2
         },
         {
-          "titulo": "La madrileña Vera y la valenciana Aitana, primeras bebés del 2027 en España",
-          "link": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html",
+          "titulo": "Ceuta reclama al Gobierno la vuelta de \"todos los efectivos\" de Guardia Civil y Policía Nacional \"retirados\" en los últimos días tras los incidentes de Nochevieja",
+          "link": "https://www.elmundo.es/espana/2027/01/02/6b391938fc6c83363c8b4570.html",
           "fonte": "El Mundo",
-          "data": "2027-01-01T15:59:55.000Z",
+          "data": "2027-01-02T15:39:09.000Z",
           "fontes": 1
         },
         {
-          "titulo": "El PP denuncia la reducción de agentes de Policía y Guardia Civil en Ceuta",
-          "link": "https://www.elmundo.es/espana/2027/01/01/6b3798bd21efa0f77b8b45ab.html",
-          "fonte": "El Mundo",
-          "data": "2027-01-01T12:44:28.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "El Supremo absuelve a un capitán al que denunciaron por acoso cinco mujeres soldado",
-          "link": "https://elpais.com/espana/2027-01-01/el-supremo-absuelve-a-un-capitan-al-que-denunciaron-por-acoso-cinco-mujeres-soldado.html",
+          "titulo": "La intensa agenda judicial marca el arranque de la nueva legislatura con el PSOE en el disparadero",
+          "link": "https://elpais.com/espana/2027-01-02/la-intensa-agenda-judicial-marca-el-arranque-de-la-nueva-legislatura-con-el-psoe-en-el-disparadero.html",
           "fonte": "El País",
-          "data": "2027-01-01T04:30:01.000Z",
+          "data": "2027-01-02T04:30:01.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El veto del PP a Bildu enfrenta al PSOE con sus antiguos socios",
+          "link": "https://elpais.com/espana/2027-01-02/el-veto-del-pp-a-bildu-enfrenta-al-psoe-con-sus-antiguos-socios.html",
+          "fonte": "El País",
+          "data": "2027-01-02T04:30:01.000Z",
           "fontes": 1
         }
       ]
@@ -133,31 +133,31 @@
           "fontes": 2
         },
         {
-          "titulo": "Así quedan las cuantías del ingreso mínimo vital en 2027",
-          "link": "https://www.eldiario.es/economia/quedan-cuantias-ingreso-minimo-vital-2027_1_13757848.html",
+          "titulo": "Los ataques sobre Irán amenazan con una nueva escalada del precio del petróleo",
+          "link": "https://elpais.com/economia/2027-01-02/los-ataques-sobre-iran-amenazan-con-una-nueva-escalada-del-precio-del-petroleo.html",
+          "fonte": "El País",
+          "data": "2027-01-02T11:17:11.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "El relevo en la cúpula del cava no da tregua a las tensiones: fugas y acusaciones de “insolidaridad”",
+          "link": "https://elpais.com/espana/catalunya/2027-01-02/el-relevo-en-la-cupula-del-cava-no-da-tregua-a-las-tensiones-fugas-y-acusaciones-de-insolidaridad.html",
+          "fonte": "El País",
+          "data": "2027-01-02T04:45:01.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "La IA abandona su espacio de confort: la euforia bursátil cede el paso al riesgo por su factura billonaria",
+          "link": "https://www.eldiario.es/economia/ia-abandona-espacio-confort-euforia-bursatil-cede-paso-riesgo-factura-billonaria_129_13762465.html",
           "fonte": "elDiario.es",
-          "data": "2027-01-01T13:01:36.000Z",
+          "data": "2027-01-01T20:54:36.000Z",
           "fontes": 1
         },
         {
-          "titulo": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
-          "link": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+          "titulo": "¿Qué nos pasaría sin el euro?",
+          "link": "https://elpais.com/economia/2027-01-02/que-nos-pasaria-sin-el-euro.html",
           "fonte": "El País",
-          "data": "2027-01-01T04:45:01.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
-          "link": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
-          "fonte": "El País",
-          "data": "2027-01-01T04:45:01.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "¿Un Estatuto del Contribuyente fuera de la Ley General Tributaria?",
-          "link": "https://cincodias.elpais.com/opinion/2027-01-01/un-estatuto-del-contribuyente-fuera-de-la-ley-general-tributaria.html",
-          "fonte": "El País",
-          "data": "2027-01-01T04:40:00.000Z",
+          "data": "2027-01-02T04:45:01.000Z",
           "fontes": 1
         }
       ]
@@ -166,42 +166,42 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "150 millones de euros, tres plantas y cuatro horas de autonomía: así es el gran complejo de baterías que Sungrow prepara en Castellón",
-          "link": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
+          "titulo": "Cómo puedes maximizar tu protección ante ataques de IA: las passkeys como solución",
+          "link": "https://www.xataka.com/seguridad/como-puedes-maximizar-tu-proteccion-ataques-ia-passkeys-como-solucion",
           "fonte": "Xataka",
-          "data": "2026-12-31T11:00:52.000Z",
+          "data": "2027-01-02T10:00:51.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         },
         {
-          "titulo": "Más de 200 portátiles Asus sufren un fallo de seguridad grave que no será corregido: ¿está el tuyo en la lista?",
-          "link": "https://hipertextual.com/hardware/vulnerabilidad-touchpad-portatiles-asus/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-30T18:40:00.000Z",
+          "titulo": "Las claves: quizá podamos ser Noruega",
+          "link": "https://cincodias.elpais.com/opinion/2027-01-02/las-claves-quiza-podamos-ser-noruega.html",
+          "fonte": "El País",
+          "data": "2027-01-02T04:40:00.000Z",
           "fontes": 1,
-          "tema": "tecnologia"
+          "tema": "economia"
         },
         {
-          "titulo": "Público y crítica se enfrentan: ¿Qué ocurre exactamente con ‘Avengers: Doomsday’ y la brecha en la puntuación de los expertos?",
-          "link": "https://hipertextual.com/cine-television/publico-y-critica-se-enfrentan-que-ocurre-exactamente-con-avengers-doomsday-y-la-brecha-en-la-puntuacion-de-los-expertos/",
-          "fonte": "Hipertextual",
-          "data": "2026-12-30T17:22:27.000Z",
-          "fontes": 1,
-          "tema": "tecnologia"
-        },
-        {
-          "titulo": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
-          "link": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC Mundo",
-          "data": "2026-12-30T04:58:22.000Z",
+          "titulo": "Cómo han ido cambiando las reglas de juego del Congreso",
+          "link": "https://elpais.com/espana/2027-01-02/como-han-ido-cambiando-las-reglas-del-poder-en-el-congreso.html",
+          "fonte": "El País",
+          "data": "2027-01-02T04:30:01.000Z",
           "fontes": 1,
           "tema": "politica-nacional"
         },
         {
-          "titulo": "¿Por qué la batería del móvil dura cada vez menos si los teléfonos son más inteligentes?",
-          "link": "https://elpais.com/tecnologia/2026-12-30/por-que-la-bateria-del-movil-dura-cada-vez-menos-si-los-telefonos-son-mas-inteligentes.html",
-          "fonte": "El País",
-          "data": "2026-12-30T04:30:01.000Z",
+          "titulo": "Por qué las empresas deben prepararse ya para una amenaza cuántica que aún no ha llegado",
+          "link": "https://www.expansion.com/tecnologia/2027/01/01/empresas-deben-prepararse-amenaza-cuantica-aun-llegado.html",
+          "fonte": "Expansión",
+          "data": "2027-01-01T19:45:29.000Z",
+          "fontes": 1,
+          "tema": "negocios"
+        },
+        {
+          "titulo": "Un experimento conecta con luz dos chips cuánticos sin cavidades ópticas",
+          "link": "https://muyinteresante.okdiario.com/tecnologia/experimento-conecta-chips-cuanticos-sin-cavidades-opticas.html",
+          "fonte": "Muy Interesante",
+          "data": "2027-01-01T17:30:00.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         }

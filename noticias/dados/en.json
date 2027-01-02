@@ -1,43 +1,43 @@
 {
   "idioma": "en",
-  "atualizadoEm": "2027-01-01T17:07:22.350Z",
+  "atualizadoEm": "2027-01-02T15:58:51.166Z",
   "categorias": [
     {
       "id": "tecnologia",
       "itens": [
         {
+          "titulo": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+          "link": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+          "fonte": "The Guardian",
+          "data": "2027-01-02T13:00:49.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
+          "link": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+          "fonte": "The Guardian",
+          "data": "2027-01-02T12:00:48.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Machine Gods: The biggest tech story of 2026",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6087784/machine-gods-the-biggest-tech-story-of-2026",
+          "fonte": "NPR",
+          "data": "2027-01-01T21:33:47.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "fonte": "Ars Technica",
+          "data": "2027-01-01T19:01:50.000Z",
+          "fontes": 1
+        },
+        {
           "titulo": "Bacterial debris can reset cells' internal clocks",
           "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
           "fonte": "Ars Technica",
           "data": "2027-01-01T17:01:02.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Meet the NSA's top secret hidden figures: the Queens of Code",
-          "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
-          "fonte": "Ars Technica",
-          "data": "2027-01-01T16:21:15.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
-          "link": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
-          "fonte": "The Guardian",
-          "data": "2027-01-01T15:00:23.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Inside the lobbying war over the US AI laws",
-          "link": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
-          "fonte": "The Guardian",
-          "data": "2027-01-01T15:00:22.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "2026 was the year that AI became impossible to ignore",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-          "fonte": "NPR",
-          "data": "2026-12-31T17:31:03.000Z",
           "fontes": 1
         }
       ]
@@ -46,17 +46,24 @@
       "id": "negocios",
       "itens": [
         {
-          "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Surge in heating oil prices after strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2027-01-01T04:10:27.000Z",
-          "fontes": 2
+          "data": "2027-01-02T14:39:18.000Z",
+          "fontes": 1
         },
         {
-          "titulo": "Energy bills rise for millions as price cap jumps by 26%",
-          "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "titulo": "B-Stock CEO Marcus Shen on what happens to returned holiday presents",
+          "link": "https://www.npr.org/2027/01/02/nx-s1-6096227/b-stock-ceo-marcus-shen-on-what-happens-to-returned-holiday-presents",
+          "fonte": "NPR",
+          "data": "2027-01-02T12:40:29.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Middle East conflict could tip world closer to recession, economist warns",
+          "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2027-01-01T10:43:50.000Z",
+          "data": "2027-01-02T10:51:56.000Z",
           "fontes": 1
         },
         {
@@ -67,17 +74,10 @@
           "fontes": 1
         },
         {
-          "titulo": "Energy bills are soaring - here are four things you can do",
-          "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+          "titulo": "How Pepsi lost its fizz in the soda wars",
+          "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
           "fonte": "BBC",
-          "data": "2027-01-01T09:15:44.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "It's now easier to end a subscription - here's how to do it",
-          "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
-          "fonte": "BBC",
-          "data": "2027-01-01T08:59:50.000Z",
+          "data": "2027-01-02T01:07:52.000Z",
           "fontes": 1
         }
       ]
@@ -86,38 +86,38 @@
       "id": "politica-nacional",
       "itens": [
         {
-          "titulo": "Cuba says 'responsible dialogue' possible after Trump strikes",
-          "link": "https://thehill.com/policy/international/6311517-cuba-dialogue-possible-trump-strikes/",
+          "titulo": "Live updates: Trump defends strikes, blames Democrats for Iran's ability to fight",
+          "link": "https://thehill.com/homenews/administration/6312494-live-updates-trump-iran-strikes-new-congress/",
           "fonte": "The Hill",
-          "data": "2027-01-01T15:29:01.000Z",
+          "data": "2027-01-02T15:30:00.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Live updates: Trump warns Iran is 'misbehaving'; panel advances East Potomac Park, Lincoln Memorial plans",
-          "link": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
+          "titulo": "EU condemns 'escalation' after US strikes Iran: 'A threat to peace and stability'",
+          "link": "https://thehill.com/policy/defense/6312714-us-resumed-iran-strikes/",
           "fonte": "The Hill",
-          "data": "2027-01-01T13:30:00.000Z",
+          "data": "2027-01-02T14:02:55.000Z",
           "fontes": 2
         },
         {
-          "titulo": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
-          "link": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
-          "fonte": "PBS NewsHour",
-          "data": "2027-01-01T16:31:27.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "The nation’s cartoonists on the week in politics",
-          "link": "https://www.politico.com/gallery/2027/01/01/the-nations-cartoonists-on-the-week-in-politics-01231920",
-          "fonte": "Politico",
-          "data": "2027-01-01T10:00:00.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "EPA head to serve as acting U.S. ambassador to the U.N.",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+          "titulo": "Trump holds news conference on renewed attacks on Iran",
+          "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
           "fonte": "NPR",
-          "data": "2027-01-01T09:16:06.000Z",
+          "data": "2027-01-02T13:06:16.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "Week in Politics: Democratic-led Congress; Iran strikes; Trump tariffs; high costs",
+          "link": "https://www.npr.org/2027/01/02/nx-s1-6095303/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs",
+          "fonte": "NPR",
+          "data": "2027-01-02T12:40:27.000Z",
+          "fontes": 1
+        },
+        {
+          "titulo": "‘A cancer’: The Groyper movement can no longer be ignored, Republicans say",
+          "link": "https://www.politico.com/news/2027/01/02/groypers-fuentes-gop-young-men-2028-01231672",
+          "fonte": "Politico",
+          "data": "2027-01-02T12:00:00.000Z",
           "fontes": 1
         }
       ]
@@ -126,10 +126,24 @@
       "id": "economia",
       "itens": [
         {
-          "titulo": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-          "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+          "titulo": "Homebuilder sentiment about the housing market has reached a 15-year low",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
+          "fonte": "NPR",
+          "data": "2027-01-01T21:52:35.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+          "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
           "fonte": "The Guardian",
-          "data": "2027-01-01T05:00:10.000Z",
+          "data": "2026-12-29T11:00:50.000Z",
+          "fontes": 2
+        },
+        {
+          "titulo": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+          "link": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+          "fonte": "The Guardian",
+          "data": "2027-01-02T13:00:48.000Z",
           "fontes": 1
         },
         {
@@ -140,24 +154,10 @@
           "fontes": 1
         },
         {
-          "titulo": "FTSE 100 equals its best annual streak ever; oil price jumps 6% as Trump ‘weighs fresh attacks on Iran’ – as it happened",
-          "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-          "fonte": "The Guardian",
-          "data": "2026-12-31T16:02:23.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-          "link": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-          "fonte": "The Guardian",
-          "data": "2026-12-31T15:51:05.000Z",
-          "fontes": 1
-        },
-        {
-          "titulo": "US housing market is in a slump – and next year might not be much better",
-          "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
-          "fonte": "The Guardian",
-          "data": "2026-12-31T11:00:48.000Z",
+          "titulo": "China's factory activity contracts for a third straight month",
+          "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+          "fonte": "CNBC",
+          "data": "2026-12-31T02:42:53.000Z",
           "fontes": 1
         }
       ]
@@ -166,12 +166,12 @@
       "id": "curiosidades",
       "itens": [
         {
-          "titulo": "What's open and closed on New Year's Day? Most retailers open, but hours may change",
-          "link": "https://thehill.com/homenews/state-watch/6311555-new-years-day-open-closed/",
-          "fonte": "The Hill",
-          "data": "2027-01-01T15:38:24.000Z",
+          "titulo": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+          "link": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+          "fonte": "The Guardian",
+          "data": "2027-01-01T15:00:23.000Z",
           "fontes": 1,
-          "tema": "politica-nacional"
+          "tema": "tecnologia"
         },
         {
           "titulo": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
@@ -198,10 +198,10 @@
           "tema": "negocios"
         },
         {
-          "titulo": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-          "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+          "titulo": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+          "link": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
           "fonte": "The Guardian",
-          "data": "2026-12-31T12:00:50.000Z",
+          "data": "2027-01-01T12:00:19.000Z",
           "fontes": 1,
           "tema": "tecnologia"
         }
